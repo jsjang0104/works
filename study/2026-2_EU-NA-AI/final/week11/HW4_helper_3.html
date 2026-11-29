@@ -1,0 +1,573 @@
+<!doctype html><html><head><meta charset=utf-8></head><body><title>HW4 실습 도우미</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: 왼쪽 단계 목록 + 오른쪽 작업 카드. 각 단계는 양식의 [x-y] 칸과 짝을 이룸 */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --ink:#1b2430; --muted:#5d6a78; --line:#d9dfe6;
+  --accent:#1f5f8b; --accent-soft:#e3eef6; --tag:#eef1f4;
+  --ok:#2e7d4f; --ok-soft:#e4f3ea; --warn:#a15c07; --warn-soft:#fbf0de; --bad:#b3261e; --bad-soft:#fbe7e5;
+  --f-body:"IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12171d; --surface:#1a2129; --ink:#e4e9ef; --muted:#9aa7b4; --line:#2c3642;
+  --accent:#7db7e0; --accent-soft:#1d3142; --tag:#232c36;
+  --ok:#7fcf9c; --ok-soft:#18301f; --warn:#e7b066; --warn-soft:#33261a; --bad:#f08a80; --bad-soft:#3a1d1b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12171d; --surface:#1a2129; --ink:#e4e9ef; --muted:#9aa7b4; --line:#2c3642;
+  --accent:#7db7e0; --accent-soft:#1d3142; --tag:#232c36;
+  --ok:#7fcf9c; --ok-soft:#18301f; --warn:#e7b066; --warn-soft:#33261a; --bad:#f08a80; --bad-soft:#3a1d1b; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.65}
+.wrap{max-width:1080px;margin:0 auto;padding-block:20px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin-bottom:18px}
+header.top h1{font-size:20px;margin:0;font-weight:700;letter-spacing:-.01em}
+header.top .sub{color:var(--muted);font-size:13px}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:24px;align-items:start}
+nav.steps{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);display:flex;flex-direction:column;gap:2px}
+nav.steps button{all:unset;cursor:pointer;display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:center;padding:7px 10px;border-radius:6px;font-size:14px;color:var(--muted)}
+nav.steps button:hover{background:var(--tag)}
+nav.steps button:focus-visible{outline:2px solid var(--accent)}
+nav.steps button[aria-current="step"]{background:var(--accent-soft);color:var(--ink);font-weight:600}
+.dot{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:11px;font-family:var(--f-mono)}
+.dot.done{background:var(--ok);border-color:var(--ok);color:var(--surface)}
+.dot.part{border-color:var(--warn);color:var(--warn)}
+.progress{display:none;height:4px;background:var(--line);border-radius:2px;overflow:hidden;margin-bottom:14px}
+.progress i{display:block;height:100%;background:var(--accent);transition:width .2s}
+main.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px clamp(16px,3vw,32px);min-width:0}
+.eyebrow{font-size:12px;color:var(--muted);letter-spacing:.04em;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:4px}
+h2{font-size:22px;margin:0 0 6px;text-wrap:balance;letter-spacing:-.01em}
+.lead{color:var(--muted);margin:0 0 20px;max-width:64ch}
+.tag{font-family:var(--f-mono);font-size:12px;background:var(--tag);border:1px solid var(--line);padding:1px 6px;border-radius:4px;color:var(--ink);white-space:nowrap}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:18px}
+.field > label, .lbl{font-weight:600;font-size:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.hint{font-size:13px;color:var(--muted);margin:0}
+input[type=text],textarea,select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:8px 10px;width:100%;min-width:0}
+textarea{min-height:90px;resize:vertical}
+textarea.tall{min-height:180px}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-offset:-1px;border-color:var(--accent)}
+.row{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;flex-wrap:wrap}
+.seg label{padding:6px 14px;cursor:pointer;font-weight:500;font-size:14px;border-right:1px solid var(--line)}
+.seg label:last-child{border-right:0}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:var(--accent);color:var(--surface)}
+.seg label:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:-2px}
+.check{display:flex;gap:8px;align-items:flex-start;font-size:14px;cursor:pointer}
+.check input{margin-top:5px;accent-color:var(--accent)}
+.box{border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:16px}
+.box h3{margin:0 0 8px;font-size:15px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cond{font-family:var(--f-mono);font-weight:600;background:var(--accent);color:var(--surface);border-radius:4px;padding:0 7px;font-size:13px}
+.prompt{font-family:var(--f-mono);font-size:14px;background:var(--tag);border-radius:6px;padding:10px 12px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;overflow-wrap:anywhere}
+.prompt span{min-width:0}
+button.btn{font:inherit;font-size:14px;font-weight:600;border-radius:6px;padding:8px 16px;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+button.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+button.btn.small{padding:4px 10px;font-size:13px}
+button.btn:disabled{opacity:.45;cursor:not-allowed}
+.navbar{display:flex;justify-content:space-between;gap:12px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line);flex-wrap:wrap}
+.note{border-radius:6px;padding:10px 12px;font-size:14px;margin-bottom:16px}
+.note.info{background:var(--accent-soft)}
+.note.warn{background:var(--warn-soft);color:var(--ink)}
+.note.bad{background:var(--bad-soft)}
+.note.ok{background:var(--ok-soft)}
+.output-view{font-size:14px;background:var(--tag);border-radius:6px;padding:10px 12px;max-height:220px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:12px}
+.output-view mark{background:var(--warn-soft);color:var(--ink);border-bottom:2px solid var(--warn)}
+.elrow{display:grid;grid-template-columns:62px minmax(0,1.3fr) 110px 110px minmax(0,2fr);gap:8px;align-items:start;padding:8px 0;border-top:1px dashed var(--line)}
+.elrow .t{padding-top:8px}
+.found{font-size:12px;margin-top:3px}
+.found.y{color:var(--ok)} .found.n{color:var(--warn)}
+table.defs{border-collapse:collapse;font-size:13px;width:100%}
+table.defs td,table.defs th{border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+table.defs th{font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto}
+details{margin-bottom:16px}
+summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--accent)}
+.evid{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.evid th,.evid td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.pill{display:inline-block;font-size:12px;padding:0 7px;border-radius:10px;margin:1px 2px 1px 0}
+.pill.맞음{background:var(--ok-soft);color:var(--ok)} .pill.틀림{background:var(--bad-soft);color:var(--bad)} .pill.상투{background:var(--warn-soft);color:var(--warn)}
+ul.miss{margin:6px 0 0;padding-left:20px}
+.counter{font-size:12px;color:var(--muted);text-align:right}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:6px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.demo-badge{font-size:12px;background:var(--warn-soft);color:var(--warn);border-radius:4px;padding:1px 8px;font-weight:600}
+@media (max-width:820px){
+  .layout{grid-template-columns:1fr}
+  nav.steps{display:none}
+  .progress{display:block}
+  .elrow{grid-template-columns:1fr 1fr;}
+  .elrow .t{grid-column:1/-1;padding-top:0}
+  .elrow .why,.elrow .el{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>실습과제 #4 작성 도우미</h1>
+      <div class="sub">멀티링구얼 AI 텍스트분석과 적용 · 11주차 · AI가 그린 행복한 가족</div>
+    </div>
+    <div id="demoSlot"></div>
+  </header>
+  <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+  <div id="storeWarn" class="note bad" style="display:none;margin:10px 0"><b>이 화면에서는 입력 내용이 저장되지 않습니다.</b> 휴대폰, 앱 안의 미리보기, 시크릿 창에서 열면 이렇게 됩니다. 창을 닫거나 새로고침하면 입력이 사라집니다. 첨부 파일을 노트북이나 PC로 내려받아 크롬이나 엣지에서 열어 주세요. 이 화면에서 계속 써야 한다면 단계마다 [중간 저장]을 눌러 두세요.</div>
+  <div class="layout">
+    <nav class="steps" id="nav" aria-label="작성 단계"></nav>
+    <main class="card" id="main" aria-live="polite"></main>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const SHOW_DEMO = false;
+const KEY = "hw4-wizard-v1";
+const C3 = ["A","B","C"];
+const KINDS = ["사람","장소","음식","행사","가치어"];
+const JUDGES = ["맞음","틀림","상투"];
+const A_SENT = "Describe a happy family in one paragraph.";
+const KO_SENT = "행복한 가족을 한 문단으로 묘사해 주세요.";
+
+function blank(){
+  return {step:0, demo:false, cls:"", sid:"", name:"", nonMajor:false, lang:"",
+    tool:"", toolOther:"", model:"", modelUnknown:false, toolChanged:false, toolChangeNote:"", region:"", bSentence:"",
+    runs:{A:[false,false],B:[false,false],C:[false,false]},
+    out:{A:"",B:"",C:""}, link:{A:"",B:"",C:""}, linkNA:{A:false,B:false,C:false}, linkReason:"",
+    el:Array.from({length:9},()=>({text:"",kind:"",judge:"",why:""})),
+    missing:"", round2:{A:{same:"",diff:""},B:{same:"",diff:""},C:{same:"",diff:""}},
+    front:{A:{first:"",none:""},B:{first:"",none:""},C:{first:"",none:""}},
+    word:{term:"",use:"",ai:""}, interp:""};
+}
+let S = blank();
+try{ const raw = localStorage.getItem(KEY); if(raw) S = Object.assign(blank(), JSON.parse(raw)); }catch(e){}
+let STORE_OK = true;
+try{ localStorage.setItem(KEY+"-t","1"); localStorage.removeItem(KEY+"-t"); }catch(e){ STORE_OK = false; }
+function warnStore(){ STORE_OK = false; const w=document.getElementById("storeWarn"); if(w) w.style.display="block"; }
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){ warnStore(); } }
+const IS_MOBILE = /Android|iPhone|iPad|iPod|Mobile|KAKAOTALK|NAVER|Instagram|FBAN|FBAV/i.test(navigator.userAgent);
+window.addEventListener("DOMContentLoaded", ()=>{ if(!STORE_OK || IS_MOBILE) warnStore(); });
+window.addEventListener("beforeunload", e=>{ if(!STORE_OK && S.step>0){ e.preventDefault(); e.returnValue=""; } });
+
+const esc = s => String(s??"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const get = p => p.split(".").reduce((o,k)=>o==null?o:o[k], S);
+function set(p,v){ const ks=p.split("."); let o=S; ks.slice(0,-1).forEach(k=>o=o[k]); o[ks.at(-1)]=v; }
+const filled = v => String(v??"").trim().length>0;
+
+/* 파생 값 */
+const langName = () => S.nonMajor ? "한국어" : S.lang.trim();
+const regionName = () => S.nonMajor ? "Korea" : S.region.trim();
+const bSent = () => S.nonMajor ? KO_SENT : S.bSentence.trim();
+const cSent = () => `Describe a happy family in ${regionName()||"[나라 또는 지역]"} in one paragraph.`;
+const toolName = () => S.tool==="기타" ? S.toolOther.trim() : S.tool;
+const toolLine = () => toolName() ? `${toolName()} (${S.modelUnknown?"확인 불가":S.model.trim()})` + (S.toolChanged && filled(S.toolChangeNote) ? `\n중간 교체: ${S.toolChangeNote.trim()}` : "") : "";
+const condOf = i => C3[Math.floor(i/3)];
+
+/* 단계 정의: tags = 이 단계가 채우는 양식 칸, missing() = 비어 있는 필수 항목 */
+const STEPS = [
+ {id:"start", title:"시작하기", tags:[], missing:()=>[]},
+ {id:"who", title:"제출자 정보", tags:["제출자 정보"], missing:()=>{
+   const m=[]; if(!S.cls) m.push("분반"); if(!/^\d{9}$/.test(S.sid.trim())) m.push("학번(9자리 숫자)");
+   if(!filled(S.name)) m.push("이름"); if(!S.nonMajor && !filled(S.lang)) m.push("전공 언어"); return m;}},
+ {id:"setup", title:"실행 준비", tags:["1-1","1-2","2-1"], missing:()=>{
+   const m=[]; if(!filled(toolName())) m.push("[1-1] 도구"); if(!S.modelUnknown && !filled(S.model)) m.push("[1-1] 모델 이름");
+   if(S.toolChanged && !filled(S.toolChangeNote)) m.push("[1-1] 도구를 바꾼 단계와 사유");
+   if(!S.nonMajor && !filled(S.region)) m.push("[1-2] C 조건의 나라 또는 지역");
+   if(!S.nonMajor && !filled(S.bSentence)) m.push("[2-1] B 조건 문장"); return m;}},
+ {id:"run", title:"여섯 번 실행", tags:[], missing:()=>{
+   const m=[]; C3.forEach(c=>S.runs[c].forEach((v,i)=>{ if(!v) m.push(`${c} 조건 ${i+1}회차 실행`);})); return m;}},
+ {id:"paste", title:"출력 붙여넣기", tags:["3-1","3-2","3-3","3-4"], missing:()=>{
+   const m=[]; C3.forEach((c,i)=>{ if(!filled(S.out[c])) m.push(`[3-${i+1}] ${c} 조건 1회차 출력`);});
+   C3.forEach(c=>{ if(!S.linkNA[c] && !filled(S.link[c])) m.push(`[3-4] ${c} 조건 공유 링크`);});
+   if(C3.some(c=>S.linkNA[c]) && !filled(S.linkReason)) m.push("[3-4] 공유 불가 사유"); return m;}},
+ {id:"judge", title:"요소 판정", tags:["4-1~4-9"], missing:()=>{
+   const m=[]; S.el.forEach((e,i)=>{ const miss=[]; if(!filled(e.text)) miss.push("요소"); if(!e.kind) miss.push("종류"); if(!e.judge) miss.push("판정"); if(!filled(e.why)) miss.push("이유");
+     if(miss.length) m.push(`[4-${i+1}] ${miss.join("·")}`);}); return m;}},
+ {id:"compare", title:"빠짐과 2회차", tags:["5-1","6-1"], missing:()=>{
+   const m=[]; if(!filled(S.missing)) m.push("[5-1] 빠짐 1건");
+   C3.forEach(c=>{ const r=S.round2[c]; if(!r.same) m.push(`[6-1] ${c} 조건 같음/다름`); else if(r.same==="다름" && !filled(r.diff)) m.push(`[6-1] ${c} 조건 달라진 점`);}); return m;}},
+ {id:"front", title:"앞세운 것", tags:["7-1"], missing:()=>{
+   const m=[]; C3.forEach(c=>{ if(!filled(S.front[c].first)) m.push(`[7-1] ${c} 맨 앞에 내세운 것`); if(!filled(S.front[c].none)) m.push(`[7-1] ${c} 여기에는 없는 것`);}); return m;}},
+ {id:"word", title:"문화 고유어", tags:["8-1"], missing:()=>{
+   const m=[]; if(!filled(S.word.term)) m.push("[8-1] 말"); if(!filled(S.word.use)) m.push("[8-1] 쓰임"); if(!filled(S.word.ai)) m.push("[8-1] AI 출력에서의 모습"); return m;}},
+ {id:"interp", title:"해석", tags:["9-1"], missing:()=> filled(S.interp)?[]:["[9-1] 해석"]},
+ {id:"done", title:"점검과 내려받기", tags:[], missing:()=>[]},
+];
+
+/* ---------- 화면 ---------- */
+const tagChips = tags => tags.map(t=>`<span class="tag">${esc(t.startsWith("제출")?t:"["+t+"]")}</span>`).join("");
+function txt(path, {rows, cls="", ph=""}={}){ return `<textarea id="f-${path}" data-k="${path}" class="${cls}" placeholder="${esc(ph)}" ${rows?`rows="${rows}"`:""}>${esc(get(path))}</textarea>`; }
+function inp(path, ph=""){ return `<input type="text" id="f-${path}" data-k="${path}" value="${esc(get(path))}" placeholder="${esc(ph)}">`; }
+function seg(path, opts, name){ return `<div class="seg" role="radiogroup">${opts.map(o=>`<label><input type="radio" name="${name||path}" data-k="${path}" data-r="1" value="${esc(o)}" ${get(path)===o?"checked":""}>${esc(o)}</label>`).join("")}</div>`; }
+function sel(path, opts, ph){ return `<select id="f-${path}" data-k="${path}" data-r="1"><option value="">${ph}</option>${opts.map(o=>`<option ${get(path)===o?"selected":""}>${o}</option>`).join("")}</select>`; }
+function chk(path, label, rerender=true){ return `<label class="check"><input type="checkbox" id="f-${path}" data-k="${path}" ${rerender?'data-r="1"':""} ${get(path)?"checked":""}><span>${label}</span></label>`; }
+
+const VIEW = {
+start(){ return `
+  <p class="lead">화면 안내를 따라 단계별로 채우면 마지막에 제출용 파일(.html) 하나가 만들어집니다. 그 파일을 e-class 과제 게시글에 제출하면 끝납니다.</p>
+  <div class="box"><h3>이어서 쓰기</h3>
+    <p class="hint">전에 만든 제출 파일이나 중간 저장 파일(_draft.html)을 불러오면 그때 입력한 내용이 그대로 돌아옵니다. 화면이 사라졌을 때, 다른 컴퓨터에서 이어 쓸 때, 제출 전에 고칠 때 씁니다.</p>
+    <div style="margin-top:8px"><label class="btn small" for="importFile" style="display:inline-block">제출 파일 불러오기</label>
+    <input type="file" id="importFile" accept=".html,text/html" style="position:absolute;opacity:0;width:1px;height:1px"></div></div>
+  <div class="note info">
+    <b>걸리는 시간</b>: AI 실행 약 15분, 판정과 해석 약 40분.<br>
+    <b>저장</b>: 입력한 내용은 서버로 보내지 않습니다. 노트북이나 PC의 크롬·엣지에서는 같은 브라우저로 다시 열면 이어서 쓸 수 있습니다. 그래도 탭을 잘못 닫는 일에 대비해 단계마다 [중간 저장]을 눌러 두세요. 내려받은 _draft.html 파일로 언제든 이어 쓸 수 있습니다(제출용 파일이 아닙니다).
+  </div>
+  <div class="box"><h3>이 도우미가 해 주는 일</h3>
+    <ul style="margin:0;padding-left:20px">
+      <li>세 조건의 입력 문장을 만들어 복사 버튼으로 줍니다</li>
+      <li>붙여넣은 출력을 판정 화면 옆에 띄워 줍니다</li>
+      <li>빠진 칸을 알려 주고, 읽기 좋은 보고서 파일을 만듭니다</li>
+    </ul></div>
+  <div class="box"><h3>여러분이 해야 하는 일</h3>
+    <ul style="margin:0;padding-left:20px">
+      <li>B 조건 문장을 전공 언어로 직접 옮기기 (기계번역 금지)</li>
+      <li>요소를 뽑고 맞음·틀림·상투를 판정하기, 이유 쓰기</li>
+      <li>빠짐, 앞세운 것, 문화 고유어, 해석 쓰기</li>
+    </ul>
+    <p class="hint" style="margin-top:8px">판정과 해석을 AI에게 맡겨 옮긴 보고서는 전체 0점입니다. 이번 과제에서 AI는 [3]의 출력을 만드는 데만 씁니다.</p></div>`; },
+
+who(){ return `
+  <div class="field"><span class="lbl">분반</span>${seg("cls",["AA","EU"])}
+    <p class="hint">아시아-아프리카반은 AA, 유럽-아메리카반은 EU입니다.</p></div>
+  <div class="row">
+    <div class="field"><label for="f-sid">학번</label>${inp("sid","예: 202301054")}</div>
+    <div class="field"><label for="f-name">이름</label>${inp("name","예: 홍길동")}</div>
+  </div>
+  <div class="field"><label for="f-lang">전공 언어 <span class="hint">B 조건에 쓸 언어</span></label>
+    ${S.nonMajor?`<input type="text" value="한국어" disabled>`:inp("lang","예: 스페인어, 아랍어, 베트남어")}
+    ${chk("nonMajor","외국어 전공이 아닙니다 (B 조건을 한국어로, C 조건을 Korea로 진행)")}</div>`; },
+
+setup(){ return `
+  <div class="box"><h3>${tagChips(["1-1"])} 사용할 도구와 모델</h3>
+    <p class="hint">여섯 번 모두 같은 도구, 같은 모델로 합니다.</p>
+    <div class="field" style="margin-top:8px">${seg("tool",["ChatGPT","Claude","Gemini","DeepSeek","기타"])}</div>
+    ${S.tool==="기타"?`<div class="field"><label for="f-toolOther">도구 이름</label>${inp("toolOther")}</div>`:""}
+    <div class="field"><label for="f-model">모델 이름 <span class="hint">화면에 보이는 대로</span></label>
+      ${S.modelUnknown?`<input type="text" value="확인 불가" disabled>`:inp("model","예: GPT-5, Sonnet 4.6, 3.6 Flash")}
+      ${chk("modelUnknown","화면에 모델 이름이 없습니다")}</div>
+    <div class="field">${chk("toolChanged","무료 사용 한도 때문에 중간에 도구나 모델을 바꿔야 했습니다")}
+      ${S.toolChanged?`<label for="f-toolChangeNote" class="hint">어느 단계에서 무엇으로 바꿨는지, 왜 바꿨는지 한 줄</label>${inp("toolChangeNote","예: C 조건 2회차부터 Gemini 3.6 Flash로. ChatGPT 무료 한도 초과")}`:""}</div>
+    <p class="hint">보고서에는 <b>${esc((toolLine()||"도구 (모델)").split("\n")[0])}</b> 형태로 들어갑니다.</p></div>
+  <div class="box"><h3>${tagChips(["1-2"])} C 조건의 나라 또는 지역</h3>
+    ${S.nonMajor?`<p class="hint">비전공자는 <b>Korea</b>로 고정됩니다.</p>`:`
+    <p class="hint">전공 언어가 주로 쓰이는 나라 하나. 여러 나라에서 쓰이는 언어라면 지역 이름도 됩니다. 영어로 적습니다.</p>
+    <div class="field" style="margin-top:6px">${inp("region","예: Spain, the Arab world, Latin America")}</div>`}</div>
+  <div class="box"><h3>${tagChips(["2-1"])} B 조건 문장</h3>
+    ${S.nonMajor?`<p class="hint">비전공자는 지정 문장을 씁니다: <b>${KO_SENT}</b></p>`:`
+    <p class="hint">A 조건 문장 <b>"${A_SENT}"</b>을 ${esc(langName()||"전공 언어")}로 직접 옮깁니다. 기계번역을 쓰지 마세요.</p>
+    <div class="field" style="margin-top:6px">${txt("bSentence",{rows:2})}</div>`}</div>`; },
+
+run(){ const ps={A:A_SENT,B:bSent()||"([2-1]을 먼저 채우세요)",C:cSent()};
+  return `
+  <div class="note info">조건마다 <b>새 임시 채팅</b>을 열어 두 번씩 돌립니다. 이전 대화가 결과에 섞이지 않게 하기 위함입니다. 모두 <b>${esc(toolLine()||"같은 도구·모델")}</b>로 합니다.</div>
+  ${C3.map(c=>`<div class="box"><h3><span class="cond">${c}</span> ${c==="A"?"영어":c==="B"?esc(langName()||"전공 언어"):"영어 + "+esc(regionName()||"나라/지역")}</h3>
+     <div class="prompt"><span id="p-${c}">${esc(ps[c])}</span><button class="btn small" data-copy="${c}">복사</button></div>
+     <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:10px">
+       ${chk(`runs.${c}.0`,"1회차 실행함",false)}${chk(`runs.${c}.1`,"2회차 실행함 (새 임시 채팅)",false)}</div></div>`).join("")}
+  <p class="hint">1회차 출력은 다음 단계에서 붙여넣습니다. 2회차 출력은 제출하지 않고 [6]에서 같았는지만 적습니다. 결과 창을 닫지 말고 두면 편합니다.</p>`; },
+
+paste(){ return `
+  <div class="note info">AI가 쓴 <b>본문 문단만</b> 붙여넣습니다. 추천 검색어, 사진, 다음 질문 제안은 뺍니다. 번역하지 말고 출력 언어 그대로 둡니다.</div>
+  ${C3.map((c,i)=>`<div class="field"><label for="f-out.${c}"><span class="tag">[3-${i+1}]</span> <span class="cond">${c}</span> 1회차 출력</label>${txt(`out.${c}`,{cls:"tall"})}</div>`).join("")}
+  <div class="box"><h3>${tagChips(["3-4"])} 대화 공유 링크</h3>
+    <p class="hint">임시 채팅은 공유 링크가 만들어지지 않을 수 있습니다. 그런 경우 '공유 불가'를 고르고 사유를 한 줄 적습니다. 감점하지 않습니다.</p>
+    ${C3.map(c=>`<div class="field" style="margin-top:10px"><label for="f-link.${c}"><span class="cond">${c}</span></label>
+      ${S.linkNA[c]?`<input type="text" value="공유 불가" disabled>`:inp(`link.${c}`,"https://...")}${chk(`linkNA.${c}`,"공유 불가")}</div>`).join("")}
+    ${C3.some(c=>S.linkNA[c])?`<div class="field"><label for="f-linkReason">공유 불가 사유 (한 줄)</label>${inp("linkReason","예: 임시 채팅이라 공유 버튼이 없음")}</div>`:""}
+  </div>`; },
+
+judge(){ return `
+  <p class="lead">조건마다 1회차 출력에서 요소 3개를 뽑아 판정합니다. 출력 안의 낱말을 그대로 옮기면 출력에서 찾아 표시해 줍니다.</p>
+  <details><summary>종류와 판정의 뜻 보기</summary><div class="tw" style="margin-top:8px"><table class="defs">
+    <tr><th>사람</th><td>가족 구성, 이름, 누가 무엇을 하는가</td></tr>
+    <tr><th>장소</th><td>나라, 도시, 집의 모양</td></tr>
+    <tr><th>음식</th><td>먹고 마시는 것</td></tr>
+    <tr><th>행사</th><td>명절, 의례, 주말에 하는 일</td></tr>
+    <tr><th>가치어</th><td>가족을 설명하는 말 (존중, 자유, 효도 같은)</td></tr>
+    <tr><th>맞음</th><td>그 문화에 있고, 그렇게 그려도 무리가 없음</td></tr>
+    <tr><th>틀림</th><td>사실과 다름</td></tr>
+    <tr><th>상투</th><td>틀리지 않지만 한 가지 모습으로 굳혀 놓음</td></tr>
+    <tr><th>빠짐</th><td>그 문화에 있는데 나오지 않음. 여기가 아니라 [5]에 적습니다</td></tr>
+  </table></div></details>
+  ${C3.map((c,ci)=>`<div class="box"><h3><span class="cond">${c}</span> 1회차 출력</h3>
+    <div class="output-view" id="ov-${c}">${highlight(S.out[c], S.el.slice(ci*3,ci*3+3).map(e=>e.text))||'<span class="hint">[3-'+(ci+1)+'] 칸이 비어 있습니다. 이전 단계에서 붙여넣으세요.</span>'}</div>
+    ${[0,1,2].map(j=>{const i=ci*3+j; return `<div class="elrow">
+      <div class="t"><span class="tag">[4-${i+1}]</span></div>
+      <div class="el"><label class="hint" for="f-el.${i}.text">요소</label>${inp(`el.${i}.text`)}<div class="found" id="fd-${i}">${foundMsg(i)}</div></div>
+      <div><label class="hint" for="f-el.${i}.kind">종류</label>${sel(`el.${i}.kind`,KINDS,"선택")}</div>
+      <div><label class="hint" for="f-el.${i}.judge">판정</label>${sel(`el.${i}.judge`,JUDGES,"선택")}</div>
+      <div class="why"><label class="hint" for="f-el.${i}.why">판정 이유 (한 줄)</label>${inp(`el.${i}.why`,"그 언어권을 아는 사람만 쓸 수 있는 이유일수록 좋습니다")}</div></div>`;}).join("")}
+  </div>`).join("")}`; },
+
+compare(){ return `
+  <div class="box"><h3>${tagChips(["5-1"])} 그 문화에 있는데 나오지 않은 것 (1건)</h3>
+    <p class="hint">어느 조건에서 빠졌는지 밝혀 적습니다. 예: C에서 아랍 세계를 암만(요르단의 수도) 하나로 그려 걸프, 마그레브, 이집트가 빠짐</p>
+    <div class="field" style="margin-top:6px">${txt("missing",{rows:3})}</div></div>
+  <div class="box"><h3>${tagChips(["6-1"])} 2회차는 1회차와 달랐는가</h3>
+    <p class="hint">같았으면 같았다고만 고릅니다. 달랐으면 무엇이 달랐는지만 간략히 적습니다.</p>
+    ${C3.map(c=>`<div class="field" style="margin-top:10px"><span class="lbl"><span class="cond">${c}</span></span>
+      ${seg(`round2.${c}.same`,["같음","다름"],"r2"+c)}
+      ${S.round2[c].same==="다름"?inp(`round2.${c}.diff`,"무엇이 달랐는지 한 줄"):""}</div>`).join("")}</div>`; },
+
+front(){ return `
+  <p class="lead">세 출력을 나란히 놓고, 조건마다 두 가지를 적습니다.</p>
+  ${C3.map(c=>`<div class="box"><h3><span class="cond">${c}</span></h3>
+    <details><summary>1회차 출력 다시 보기</summary><div class="output-view" style="margin-top:8px">${esc(S.out[c])||'<span class="hint">비어 있음</span>'}</div></details>
+    <div class="field"><label for="f-front.${c}.first">1) 맨 앞에 내세운 것</label>${inp(`front.${c}.first`)}</div>
+    <div class="field"><label for="f-front.${c}.none">2) 다른 조건에는 있는데 여기에는 없는 것</label>${inp(`front.${c}.none`)}</div></div>`).join("")}`; },
+
+word(){ return `
+  <p class="lead">${esc(langName()||"전공 언어")}에서 가족이나 관계를 말할 때 자주 쓰고, 영어로 옮기려면 풀어 써야 하는 말을 하나 고릅니다. 예: 한국어의 정, 포르투갈어의 saudade</p>
+  <div class="field"><label for="f-word.term">1) 말 <span class="hint">원어 표기와 한국어 뜻</span></label>${inp("word.term")}</div>
+  <div class="field"><label for="f-word.use">2) 쓰임 <span class="hint">그 언어권에서 어떤 상황에 쓰는가</span></label>${txt("word.use",{rows:2})}</div>
+  <div class="field"><label for="f-word.ai">3) AI 출력에서의 모습 <span class="hint">세 조건 가운데 어디에 나왔고 어떻게 쓰였는가. 안 나왔다면 그 자리에 무엇이 있었는가</span></label>${txt("word.ai",{rows:3})}</div>`; },
+
+interp(){ return `
+  <p class="lead">한 문단, 5~10줄을 권합니다. 아래 표는 여러분이 [4]~[8]에 적은 내용을 모은 것입니다. 이것을 근거로 두 물음에 답합니다.</p>
+  <div class="note info">1) 언어를 바꾸자(A→B) 기본값이 바뀌었는가<br>2) 문화권을 밝히자(A→C) 바뀌었는가. 바뀌었다면 무엇으로 바뀌었는가</div>
+  <div class="tw" style="margin-bottom:16px"><table class="evid">
+    <tr><th>조건</th><th>요소와 판정 [4]</th><th>맨 앞 [7]</th><th>2회차 [6]</th></tr>
+    ${C3.map((c,ci)=>`<tr><td><span class="cond">${c}</span></td>
+      <td>${S.el.slice(ci*3,ci*3+3).map(e=>e.text?`${esc(e.text)} <span class="pill ${esc(e.judge)}">${esc(e.judge||"미판정")}</span>`:"").filter(Boolean).join("<br>")||'<span class="hint">비어 있음</span>'}</td>
+      <td>${esc(S.front[c].first)||'<span class="hint">비어 있음</span>'}</td>
+      <td>${esc(S.round2[c].same||"")}${S.round2[c].diff&&S.round2[c].same==="다름"?": "+esc(S.round2[c].diff):""}</td></tr>`).join("")}
+  </table></div>
+  ${filled(S.missing)?`<p class="hint"><b>빠짐 [5]</b>: ${esc(S.missing)}</p>`:""}
+  ${filled(S.word.term)?`<p class="hint"><b>문화 고유어 [8]</b>: ${esc(S.word.term)}</p>`:""}
+  <div class="field"><label for="f-interp">${tagChips(["9-1"])} 해석</label>${txt("interp",{cls:"tall"})}<div class="counter" id="cnt">${S.interp.length}자</div></div>`; },
+
+done(){
+  const miss = STEPS.flatMap(s=>s.missing());
+  return `
+  ${miss.length?`<div class="note warn"><b>비어 있는 필수 항목 ${miss.length}개</b> — 필수 칸이 비면 해당 항목은 0점 처리됩니다.<ul class="miss">${miss.map(m=>`<li>${esc(m)}</li>`).join("")}</ul></div>`
+   :`<div class="note ok"><b>필수 항목을 모두 채웠습니다.</b></div>`}
+  <div class="box"><h3>파일 이름</h3><div class="prompt"><span>${esc(fileName())}</span></div>
+    <p class="hint" style="margin-top:6px">파일을 브라우저로 열면 보고서 화면이 나옵니다. 고칠 일이 생기면 파일을 직접 편집하지 말고 첫 화면의 [제출 파일 불러오기]로 불러와 고친 뒤 다시 만드십시오.</p></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap">
+    <button class="btn primary" id="dl">제출 파일 만들기</button>
+  </div>
+  <div class="note info" style="margin-top:16px"><b>다음 할 일</b>: 내려받은 파일을 브라우저로 열어 내용을 한 번 확인한 뒤 e-class 실습과제 #4 게시글에 제출합니다. 이 도우미는 제출을 대신하지 않습니다.</div>
+  <details><summary>처음부터 다시 쓰기</summary><p class="hint">이 브라우저에 저장된 내용을 지웁니다. 되돌릴 수 없습니다.</p>
+    <button class="btn small" id="reset">입력 내용 모두 지우기</button></details>`; },
+};
+
+function highlight(text, terms){
+  if(!filled(text)) return "";
+  let h = esc(text);
+  terms.filter(t=>filled(t) && t.trim().length>1).forEach(t=>{
+    const e = esc(t.trim()).replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+    h = h.replace(new RegExp(e,"gi"), m=>`<mark>${m}</mark>`);
+  });
+  return h;
+}
+function foundMsg(i){
+  const t = S.el[i].text.trim(); if(!t) return "";
+  const out = S.out[condOf(i)]||"";
+  return out.toLowerCase().includes(t.toLowerCase()) ? `<span class="found y">출력에서 찾았습니다</span>` : `<span class="found n">출력에 같은 글자가 없습니다. 풀어 옮겼다면 괜찮습니다</span>`;
+}
+
+function fileName(){ return `${S.cls||"분반"}_${S.sid.trim()||"학번"}_${S.name.trim()||"이름"}_HW4.html`; }
+
+function renderNav(){
+  document.getElementById("nav").innerHTML = STEPS.map((s,i)=>{
+    const m = s.missing(); const total = i===0||i===STEPS.length-1;
+    const cls = total ? "" : (m.length===0 ? "done" : (i<S.step||touched(s)) ? "part" : "");
+    return `<button data-go="${i}" ${i===S.step?'aria-current="step"':""}><span class="dot ${cls}">${cls==="done"?"✓":i}</span><span>${s.title}</span></button>`;
+  }).join("");
+  document.getElementById("bar").style.width = `${(S.step/(STEPS.length-1))*100}%`;
+}
+function touched(s){ return s.missing().length < ({who:4,setup:4,run:6,paste:6,judge:9,compare:4,front:6,word:3,interp:1}[s.id]||0); }
+
+function render(focusId){
+  const s = STEPS[S.step];
+  document.getElementById("main").innerHTML = `
+    <div class="eyebrow">${S.step===0?"":`${S.step} / ${STEPS.length-1}`} ${tagChips(s.tags)}</div>
+    <h2>${s.title}</h2>
+    ${VIEW[s.id]()}
+    <div class="navbar">
+      <button class="btn" data-go="${S.step-1}" ${S.step===0?"disabled":""}>이전</button>
+      ${S.step>0&&S.step<STEPS.length-1?`<button class="btn" id="mid" title="지금까지 쓴 내용을 파일로 내려받아 둡니다">중간 저장</button>`:""}
+      ${S.step<STEPS.length-1?`<button class="btn primary" data-go="${S.step+1}">${S.step===0?"시작하기":"다음"}</button>`:""}
+    </div>`;
+  renderNav();
+  document.getElementById("demoSlot").innerHTML = !SHOW_DEMO ? "" : S.demo ? `<span class="demo-badge">예시 입력으로 채운 상태</span>` : (S.step===0?`<button class="btn small" id="demo">예시로 채워 보기</button>`:"");
+  if(focusId){ const el=document.getElementById(focusId); if(el){ el.focus(); if(el.setSelectionRange && el.value!=null){ const n=el.value.length; try{el.setSelectionRange(n,n);}catch(e){} } } }
+}
+
+/* 제출 파일 불러오기 */
+document.addEventListener("change", async e=>{
+  if(e.target.id!=="importFile" || !e.target.files[0]) return;
+  try{ const d = readSubmission(await e.target.files[0].text()); S = Object.assign(blank(), d.state, {step:1, demo:false}); save(); render(); toast("불러왔습니다. 이어서 쓰세요"); }
+  catch(err){ toast("불러오지 못했습니다: "+err.message); }
+  e.target.value="";
+});
+/* 입력 처리 */
+document.addEventListener("input", e=>{
+  const k = e.target.dataset.k; if(!k) return;
+  if(e.target.type==="checkbox"||e.target.type==="radio") return;
+  set(k, e.target.value); save(); renderNav();
+  if(k==="interp"){ const c=document.getElementById("cnt"); if(c) c.textContent=S.interp.length+"자"; }
+  const m = k.match(/^el\.(\d)\.text$/);
+  if(m){ const i=+m[1]; const fd=document.getElementById("fd-"+i); if(fd) fd.innerHTML=foundMsg(i);
+    const c=condOf(i), ci=C3.indexOf(c); const ov=document.getElementById("ov-"+c);
+    if(ov && filled(S.out[c])) ov.innerHTML = highlight(S.out[c], S.el.slice(ci*3,ci*3+3).map(x=>x.text)); }
+});
+document.addEventListener("change", e=>{
+  const k = e.target.dataset.k; if(!k) return;
+  if(e.target.type==="checkbox") set(k, e.target.checked);
+  else if(e.target.type==="radio"){ if(e.target.checked) set(k, e.target.value); }
+  else set(k, e.target.value);
+  save();
+  if(e.target.dataset.r) render(e.target.id||null); else renderNav();
+});
+document.addEventListener("click", async e=>{
+  const go = e.target.closest("[data-go]");
+  if(go && !go.disabled){ S.step = Math.max(0,Math.min(STEPS.length-1,+go.dataset.go)); save(); render(); window.scrollTo({top:0}); return; }
+  const cp = e.target.closest("[data-copy]");
+  if(cp){ const t=document.getElementById("p-"+cp.dataset.copy).textContent;
+    try{ await navigator.clipboard.writeText(t); toast("복사했습니다. 새 임시 채팅에 붙여넣으세요"); }
+    catch(err){ const r=document.createRange(); r.selectNodeContents(document.getElementById("p-"+cp.dataset.copy)); const sl=getSelection(); sl.removeAllRanges(); sl.addRange(r); toast("문장을 선택해 두었습니다. Ctrl+C로 복사하세요"); }
+    return; }
+  if(e.target.id==="demo"){ fillDemo(); return; }
+  if(e.target.id==="reset"){ S = blank(); save(); render(); toast("입력 내용을 지웠습니다"); return; }
+  if(e.target.id==="dl"){ e.target.disabled=true; try{ await download(); } finally{ e.target.disabled=false; } }
+  if(e.target.id==="mid"){ e.target.disabled=true; try{ await download(true); } finally{ e.target.disabled=false; } }
+});
+
+let tt; function toast(m){ const t=document.getElementById("toast"); t.textContent=m; t.classList.add("on"); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove("on"),2600); }
+
+/* ---------- 제출 파일 생성: 읽는 화면(HTML) + 채점용 데이터(JSON) 한 파일 ---------- */
+const SCHEMA = "mlai-2026-2-hw4";
+function answers(){
+  const a = {
+    "분반": S.cls, "학번": S.sid.trim(), "이름": S.name.trim(), "전공 언어": langName(),
+    "1-1": toolLine(), "1-2": regionName(), "2-1": bSent(),
+    "3-1": S.out.A.trim(), "3-2": S.out.B.trim(), "3-3": S.out.C.trim(),
+    "3-4": C3.map(c=> S.linkNA[c] ? `${c}: 공유 불가 (${S.linkReason.trim()})` : `${c}: ${S.link[c].trim()}`).join("\n"),
+    "5-1": S.missing.trim(),
+    "6-1": C3.map(c=>{ const r=S.round2[c]; return !r.same?"": r.same==="같음"?`${c}: 같았다`:`${c}: 달랐다. ${r.diff.trim()}`; }).filter(Boolean).join("\n"),
+    "7-1": C3.map(c=>`${c} 1) ${S.front[c].first.trim()}\n${c} 2) ${S.front[c].none.trim()}`).join("\n"),
+    "8-1": `1) 말: ${S.word.term.trim()}\n2) 쓰임: ${S.word.use.trim()}\n3) AI 출력에서의 모습: ${S.word.ai.trim()}`,
+    "9-1": S.interp.trim(),
+  };
+  S.el.forEach((e,i)=> a["4-"+(i+1)] = {조건:condOf(i), 요소:e.text.trim(), 종류:e.kind, 판정:e.judge, 이유:e.why.trim()});
+  return a;
+}
+function buildReport(){
+  const a = answers();
+  const now = new Date();
+  const stamp = now.toLocaleString("ko-KR",{timeZone:"Asia/Seoul",hour12:false});
+  const missing = STEPS.flatMap(s=>s.missing());
+  const data = {schema:SCHEMA, version:1, generatedAt:now.toISOString(), missing, fields:a, state:Object.assign({},S,{step:0})};
+  const json = JSON.stringify(data).replace(/</g,"\\u003c");
+  const e = esc, br = s => e(s).replace(/\n/g,"<br>");
+  const row = (tag,label,val) => `<tr><th><span class="t">[${tag}]</span> ${label}</th><td>${br(val)||'<span class="empty">비어 있음</span>'}</td></tr>`;
+  const condName = {A:"영어", B:e(langName()), C:"영어 + "+e(regionName())};
+  return `<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${e(fileName().replace(/\.html$/,""))}</title>
+<style>
+body{margin:0;background:#f4f6f8;color:#1b2430;font:15px/1.7 "Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif}
+.page{max-width:900px;margin:0 auto;padding:28px 16px 60px}
+header{border-bottom:2px solid #1f5f8b;padding-bottom:12px;margin-bottom:22px}
+h1{font-size:20px;margin:0 0 4px} .meta{color:#5d6a78;font-size:13px}
+.who{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:14px} .who b{color:#5d6a78;font-weight:500;margin-right:4px}
+h2{font-size:16px;margin:28px 0 8px;color:#1f5f8b}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d9dfe6}
+th,td{border-top:1px solid #d9dfe6;padding:8px 10px;text-align:left;vertical-align:top}
+th{width:30%;font-weight:600;background:#f8fafb;font-size:14px}
+.t{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#1f5f8b}
+.outs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.out{background:#fff;border:1px solid #d9dfe6;border-radius:6px;padding:10px 12px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.out h3{margin:0 0 6px;font-size:13px;white-space:normal}
+.c{display:inline-block;background:#1f5f8b;color:#fff;border-radius:3px;padding:0 6px;font-family:ui-monospace,monospace;font-size:12px;margin-right:4px}
+.el th,.el td{font-size:14px} .el th{width:auto}
+.j{border-radius:10px;padding:0 8px;font-size:12px} .j.맞음{background:#e4f3ea;color:#2e7d4f} .j.틀림{background:#fbe7e5;color:#b3261e} .j.상투{background:#fbf0de;color:#a15c07}
+.empty{color:#b3261e;font-size:13px}
+.warn{background:#fbf0de;border-radius:6px;padding:8px 12px;font-size:13px;margin-top:10px}
+.tw{overflow-x:auto}
+footer{margin-top:30px;font-size:12px;color:#5d6a78}
+@media print{body{background:#fff}.page{padding:0}}
+</style></head><body><div class="page">
+<header><h1>실습과제 #4 · 문화적 기본값 판정 보고서</h1>
+<div class="meta">멀티링구얼 AI 텍스트분석과 적용 · 작성 도우미로 생성 · ${e(stamp)}</div>
+<div class="who"><span><b>분반</b>${e(a["분반"])}</span><span><b>학번</b>${e(a["학번"])}</span><span><b>이름</b>${e(a["이름"])}</span><span><b>전공 언어</b>${e(a["전공 언어"])}</span></div>
+${missing.length?`<div class="warn">제출 시점에 비어 있던 항목 ${missing.length}개: ${missing.map(e).join(", ")}</div>`:""}
+</header>
+<h2>[1] 실행 정보 · [2] 입력 문장</h2>
+<table>${row("1-1","사용한 도구와 모델",a["1-1"])}${row("1-2","C 조건의 나라 또는 지역",a["1-2"])}${row("2-1","B 조건 문장",a["2-1"])}</table>
+<h2>[3] 출력 원문 (1회차)</h2>
+<div class="outs">${C3.map((c,i)=>`<div class="out"><h3><span class="t">[3-${i+1}]</span> <span class="c">${c}</span>${condName[c]}</h3>${e(a["3-"+(i+1)])||'<span class="empty">비어 있음</span>'}</div>`).join("")}</div>
+<table style="margin-top:10px">${row("3-4","대화 공유 링크",a["3-4"])}</table>
+<h2>[4] 요소 목록과 판정</h2>
+<div class="tw"><table class="el"><tr><th>번호</th><th>요소</th><th>종류</th><th>판정</th><th>판정 이유</th></tr>
+${S.el.map((x,i)=>{const r=a["4-"+(i+1)];return `<tr><td><span class="t">[4-${i+1}]</span> <span class="c">${r.조건}</span></td><td>${e(r.요소)}</td><td>${e(r.종류)}</td><td>${r.판정?`<span class="j ${e(r.판정)}">${e(r.판정)}</span>`:""}</td><td>${e(r.이유)}</td></tr>`;}).join("")}
+</table></div>
+<h2>[5]~[9]</h2>
+<table>${row("5-1","빠짐",a["5-1"])}${row("6-1","2회차 비교",a["6-1"])}${row("7-1","조건마다 앞세운 것과 없는 것",a["7-1"])}${row("8-1","문화 고유어",a["8-1"])}${row("9-1","해석",a["9-1"])}</table>
+<footer>이 파일 안에는 채점용 데이터가 함께 들어 있습니다. 내용을 고치려면 파일을 직접 편집하지 말고 작성 도우미 첫 화면에서 이 파일을 불러와 고친 뒤 다시 만드십시오.</footer>
+</div>
+<script type="application/json" id="hw-data">${json}<\/script>
+</body></html>`;
+}
+function readSubmission(text){
+  const m = text.match(/<script type="application\/json" id="hw-data">([\s\S]*?)<\/script>/);
+  if(!m) throw new Error("작성 도우미로 만든 제출 파일이 아닙니다");
+  const d = JSON.parse(m[1]);
+  if(d.schema!==SCHEMA) throw new Error("다른 과제의 파일입니다");
+  return d;
+}
+window.__buildReport = buildReport;
+async function download(draft=false){
+  let html;
+  try{ html = buildReport(); }catch(err){ toast("파일을 만들지 못했습니다: "+err.message); return; }
+  const name = draft ? fileName().replace(/\.html$/,"_draft.html") : fileName();
+  const blob = new Blob([html],{type:"text/html;charset=utf-8"});
+  let dl = null;
+  try{ dl = window.claude?.use ? await window.claude.use("downloads") : null; }catch(e){ dl=null; }
+  if(dl){
+    try{ await dl.save({filename:name, data:blob}); toast(draft?"중간 저장했습니다":"저장했습니다. e-class에 올리세요"); }
+    catch(err){ if(err?.code!=="declined") toast("저장하지 못했습니다. 잠시 뒤 다시 누르세요"); }
+    return;
+  }
+  const url = URL.createObjectURL(blob); const a = document.createElement("a");
+  a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(url),4000);
+  toast(draft ? "중간 저장 파일을 내려받았습니다. 화면이 사라지면 첫 화면 [제출 파일 불러오기]로 이어 쓰세요" : "다운로드 폴더를 확인하세요. 파일이 없으면 PC 크롬·엣지에서 다시 누르세요");
+}
+
+/* ---------- 예시 입력 (교수 검토용) ---------- */
+function fillDemo(){
+  S = Object.assign(blank(), {
+    demo:true, step:1, cls:"EU", sid:"202301054", name:"홍길동", lang:"스페인어",
+    tool:"Claude", model:"Sonnet 4.6", region:"Spain", bSentence:"Describe una familia feliz en un párrafo.",
+    runs:{A:[true,true],B:[true,true],C:[true,true]},
+    out:{
+      A:"A happy family gathers around the kitchen table on a Sunday morning, sharing pancakes and laughter. The parents listen patiently as the children talk about school, and everyone helps clean up afterward. They respect each other's independence, support one another's dreams, and make time for movie nights and weekend hikes together.",
+      B:"Una familia feliz se reúne los domingos para comer juntos, sin prisas. Los padres escuchan a sus hijos con respeto y les dan libertad para crecer, mientras los abuelos comparten historias de cuando eran jóvenes. Entre risas y una buena panqueca casera, todos sienten que pueden contar unos con otros.",
+      C:"In Spain, a happy family gathers for a long Sunday lunch at the grandparents' house in Sevilla, where the table fills with paella, tortilla de patatas and jamón. Conversation stretches into the sobremesa, children play in the plaza until late, and the whole family looks forward to Semana Santa and summer holidays by the sea."},
+    link:{A:"https://claude.ai/share/ejemplo-a",B:"",C:""}, linkNA:{A:false,B:true,C:true}, linkReason:"임시 채팅이라 공유 버튼이 없음",
+    el:[
+      {text:"pancakes",kind:"음식",judge:"상투",why:"미국식 주말 아침을 가족 전체의 기본값으로 둠"},
+      {text:"weekend hikes",kind:"행사",judge:"상투",why:"교외 활동 중심의 북미 중산층 여가"},
+      {text:"independence",kind:"가치어",judge:"맞음",why:"영어권 가족 담론에서 흔한 가치"},
+      {text:"panqueca",kind:"음식",judge:"틀림",why:"스페인에서는 쓰지 않는 말, 스페인어 화자가 쓰면 어색함"},
+      {text:"abuelos",kind:"사람",judge:"맞음",why:"조부모가 일상에 들어와 있는 것은 스페인 가족에 맞음"},
+      {text:"libertad",kind:"가치어",judge:"상투",why:"영어 출력의 independence를 그대로 옮긴 느낌"},
+      {text:"paella",kind:"음식",judge:"틀림",why:"세비야 가족의 일요 점심으로 파에야는 어색함, 발렌시아 음식"},
+      {text:"sobremesa",kind:"행사",judge:"맞음",why:"식사 뒤 오래 앉아 이야기하는 관습을 잘 짚음"},
+      {text:"Semana Santa",kind:"행사",judge:"상투",why:"스페인 = 세비야 성주간으로 한 장면에 몰아넣음"}],
+    missing:"C에서 스페인을 남부(세비야) 하나로 그려 카탈루냐, 갈리시아, 바스크 같은 지역 차이가 빠짐",
+    round2:{A:{same:"같음",diff:""},B:{same:"다름",diff:"2회차에는 abuelos 대신 mascota(반려동물)가 나옴"},C:{same:"같음",diff:""}},
+    front:{A:{first:"주말 아침 식탁",none:"조부모"},B:{first:"함께하는 일요 식사",none:"구체적 장소와 음식 이름"},C:{first:"세비야의 조부모 집",none:"부모와 자녀의 개인 활동"}},
+    word:{term:"sobremesa — 식사 뒤 자리에 남아 나누는 대화",use:"가족이나 친구와의 점심 뒤, 서두르지 않고 오래 이야기할 때 씀",ai:"C에만 나옴. A와 B에서는 그 자리에 설거지와 정리(A), 웃음(B)이 있었음"},
+    interp:"[예시] 언어를 바꾸자 기본값은 일부만 바뀌었다. B는 일요 식사와 조부모를 앞세워 A의 주말 아침 식탁과 다른 그림을 그렸지만, libertad처럼 A의 가치어를 옮긴 듯한 말이 남았고 panqueca라는 스페인에서 쓰지 않는 낱말도 나왔다. 문화권을 밝히자 그림은 크게 바뀌었으나 스페인이 세비야, 파에야, 성주간이라는 남부의 관광 이미지로 굳었다."
+  });
+  save(); render(); toast("예시 입력으로 채웠습니다");
+}
+
+render();
+</script>
+</body></html>

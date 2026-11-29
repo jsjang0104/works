@@ -1,0 +1,458 @@
+<!doctype html><html><head><meta charset=utf-8></head><body><title>기말 계획서 도우미</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: 왼쪽 단계 목록 + 오른쪽 작업 카드. 각 단계는 양식의 [x-y] 칸과 짝을 이룸 */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --ink:#1b2430; --muted:#5d6a78; --line:#d9dfe6;
+  --accent:#1f5f8b; --accent-soft:#e3eef6; --tag:#eef1f4;
+  --ok:#2e7d4f; --ok-soft:#e4f3ea; --warn:#a15c07; --warn-soft:#fbf0de; --bad:#b3261e; --bad-soft:#fbe7e5;
+  --f-body:"IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12171d; --surface:#1a2129; --ink:#e4e9ef; --muted:#9aa7b4; --line:#2c3642;
+  --accent:#7db7e0; --accent-soft:#1d3142; --tag:#232c36;
+  --ok:#7fcf9c; --ok-soft:#18301f; --warn:#e7b066; --warn-soft:#33261a; --bad:#f08a80; --bad-soft:#3a1d1b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12171d; --surface:#1a2129; --ink:#e4e9ef; --muted:#9aa7b4; --line:#2c3642;
+  --accent:#7db7e0; --accent-soft:#1d3142; --tag:#232c36;
+  --ok:#7fcf9c; --ok-soft:#18301f; --warn:#e7b066; --warn-soft:#33261a; --bad:#f08a80; --bad-soft:#3a1d1b; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.65}
+.wrap{max-width:1080px;margin:0 auto;padding-block:20px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin-bottom:18px}
+header.top h1{font-size:20px;margin:0;font-weight:700;letter-spacing:-.01em}
+header.top .sub{color:var(--muted);font-size:13px}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:24px;align-items:start}
+nav.steps{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);display:flex;flex-direction:column;gap:2px}
+nav.steps button{all:unset;cursor:pointer;display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:center;padding:7px 10px;border-radius:6px;font-size:14px;color:var(--muted)}
+nav.steps button:hover{background:var(--tag)}
+nav.steps button:focus-visible{outline:2px solid var(--accent)}
+nav.steps button[aria-current="step"]{background:var(--accent-soft);color:var(--ink);font-weight:600}
+.dot{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:11px;font-family:var(--f-mono)}
+.dot.done{background:var(--ok);border-color:var(--ok);color:var(--surface)}
+.dot.part{border-color:var(--warn);color:var(--warn)}
+.progress{display:none;height:4px;background:var(--line);border-radius:2px;overflow:hidden;margin-bottom:14px}
+.progress i{display:block;height:100%;background:var(--accent);transition:width .2s}
+main.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px clamp(16px,3vw,32px);min-width:0}
+.eyebrow{font-size:12px;color:var(--muted);letter-spacing:.04em;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:4px}
+h2{font-size:22px;margin:0 0 6px;text-wrap:balance;letter-spacing:-.01em}
+.lead{color:var(--muted);margin:0 0 20px;max-width:64ch}
+.tag{font-family:var(--f-mono);font-size:12px;background:var(--tag);border:1px solid var(--line);padding:1px 6px;border-radius:4px;color:var(--ink);white-space:nowrap}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:18px}
+.field > label, .lbl{font-weight:600;font-size:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.hint{font-size:13px;color:var(--muted);margin:0}
+input[type=text],textarea,select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:8px 10px;width:100%;min-width:0}
+textarea{min-height:90px;resize:vertical}
+textarea.tall{min-height:180px}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-offset:-1px;border-color:var(--accent)}
+.row{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;flex-wrap:wrap}
+.seg label{padding:6px 14px;cursor:pointer;font-weight:500;font-size:14px;border-right:1px solid var(--line)}
+.seg label:last-child{border-right:0}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:var(--accent);color:var(--surface)}
+.seg label:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:-2px}
+.check{display:flex;gap:8px;align-items:flex-start;font-size:14px;cursor:pointer}
+.check input{margin-top:5px;accent-color:var(--accent)}
+.box{border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:16px}
+.box h3{margin:0 0 8px;font-size:15px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cond{font-family:var(--f-mono);font-weight:600;background:var(--accent);color:var(--surface);border-radius:4px;padding:0 7px;font-size:13px}
+.prompt{font-family:var(--f-mono);font-size:14px;background:var(--tag);border-radius:6px;padding:10px 12px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;overflow-wrap:anywhere}
+.prompt span{min-width:0}
+button.btn{font:inherit;font-size:14px;font-weight:600;border-radius:6px;padding:8px 16px;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+button.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+button.btn.small{padding:4px 10px;font-size:13px}
+button.btn:disabled{opacity:.45;cursor:not-allowed}
+.navbar{display:flex;justify-content:space-between;gap:12px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line);flex-wrap:wrap}
+.note{border-radius:6px;padding:10px 12px;font-size:14px;margin-bottom:16px}
+.note.info{background:var(--accent-soft)}
+.note.warn{background:var(--warn-soft);color:var(--ink)}
+.note.bad{background:var(--bad-soft)}
+.note.ok{background:var(--ok-soft)}
+.output-view{font-size:14px;background:var(--tag);border-radius:6px;padding:10px 12px;max-height:220px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:12px}
+.output-view mark{background:var(--warn-soft);color:var(--ink);border-bottom:2px solid var(--warn)}
+.elrow{display:grid;grid-template-columns:62px minmax(0,1.3fr) 110px 110px minmax(0,2fr);gap:8px;align-items:start;padding:8px 0;border-top:1px dashed var(--line)}
+.elrow .t{padding-top:8px}
+.found{font-size:12px;margin-top:3px}
+.found.y{color:var(--ok)} .found.n{color:var(--warn)}
+table.defs{border-collapse:collapse;font-size:13px;width:100%}
+table.defs td,table.defs th{border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+table.defs th{font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto}
+details{margin-bottom:16px}
+summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--accent)}
+.evid{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.evid th,.evid td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.pill{display:inline-block;font-size:12px;padding:0 7px;border-radius:10px;margin:1px 2px 1px 0}
+.pill.맞음{background:var(--ok-soft);color:var(--ok)} .pill.틀림{background:var(--bad-soft);color:var(--bad)} .pill.상투{background:var(--warn-soft);color:var(--warn)}
+ul.miss{margin:6px 0 0;padding-left:20px}
+.counter{font-size:12px;color:var(--muted);text-align:right}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:6px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.demo-badge{font-size:12px;background:var(--warn-soft);color:var(--warn);border-radius:4px;padding:1px 8px;font-weight:600}
+@media (max-width:820px){
+  .layout{grid-template-columns:1fr}
+  nav.steps{display:none}
+  .progress{display:block}
+  .elrow{grid-template-columns:1fr 1fr;}
+  .elrow .t{grid-column:1/-1;padding-top:0}
+  .elrow .why,.elrow .el{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>기말 프로젝트 계획서 작성 도우미</h1>
+      <div class="sub">멀티링구얼 AI 텍스트분석과 적용 · 12주차 · 13주차 피어리뷰에서 다른 학생이 읽습니다</div>
+    </div>
+    <div id="demoSlot"></div>
+  </header>
+  <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+  <div class="layout">
+    <nav class="steps" id="nav" aria-label="작성 단계"></nav>
+    <main class="card" id="main" aria-live="polite"></main>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const SHOW_DEMO = false;
+const KEY = "plan-wizard-v1";
+const SCHEMA = "mlai-2026-2-plan";
+const WEEKS = [["3-1","4주차","키워드, 요약, 감성"],["3-2","5주차","프레이밍"],["3-3","6주차","번역 품질"],["3-4","7주차","오류 탐지"],["3-5","9주차","감성 분석"],["3-6","10주차","개체명"],["3-7","11주차","문화적 기본값"]];
+const TRAPS = ["인코딩","글자 방향","띄어쓰기","저장 방식","조사와 어미"];
+const LANGS_DIR = () => [langName()||"전공 언어", "한국어", "영어"].filter((v,i,a)=>a.indexOf(v)===i);
+
+function blank(){
+  return {step:0, demo:false, cls:"", sid:"", name:"", pin:"", nonMajor:false, lang:"", compLang:"",
+    question:"", qChanged:"", qReason:"",
+    content:{what:"", src:"", genre:""}, dirFrom:"", dirTo:"", dirSame:"", dirNote:"",
+    diag:WEEKS.map(()=>({text:"", na:false, plan:""})),
+    corpus:{genre:"", design:"", count:"", tool:"", traps:[], trapNote:"", transfer:""},
+    hyp:[0,1,2].map(()=>({text:"", row:""})), cand:[0,1,2].map(()=>({text:"", why:""})),
+    sources:""};
+}
+let S = blank();
+try{ const raw = localStorage.getItem(KEY); if(raw) S = Object.assign(blank(), JSON.parse(raw)); }catch(e){}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+
+const esc = s => String(s??"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const get = p => p.split(".").reduce((o,k)=>o==null?o:o[k], S);
+function set(p,v){ const ks=p.split("."); let o=S; ks.slice(0,-1).forEach(k=>o=o[k]); o[ks.at(-1)]=v; }
+const filled = v => String(v??"").trim().length>0;
+
+const langName = () => S.nonMajor ? "한국어" : S.lang.trim();
+const sourceLines = () => S.sources.split("\n").map(s=>s.replace(/^\s*\d+[.)]\s*/,"").trim()).filter(Boolean);
+const weekOf = tag => (WEEKS.find(w=>w[0]===tag)||[])[1]||"";
+const bodyChars = () => { const f=fields(); return Object.entries(f).filter(([k])=>!/^0-|^A-/.test(k)).map(([,v])=>v).join("").replace(/\s/g,"").length; };
+
+/* 단계 정의 */
+const STEPS = [
+ {id:"start", title:"시작하기", tags:[], missing:()=>[]},
+ {id:"who", title:"제출자 정보", tags:["0-1","0-2","0-3","0-4"], max:4, missing:()=>{
+   const m=[]; const pe=pinError(); if(pe) m.push("[0-4] "+pe); if(!S.cls) m.push("[0-1] 분반"); if(!/^\d{9}$/.test(S.sid.trim())) m.push("[0-2] 학번(9자리 숫자)"); if(!filled(S.name)) m.push("[0-3] 이름"); return m;}},
+ {id:"lang", title:"언어와 핵심 질문", tags:["1-1","1-2","1-3"], max:4, missing:()=>{
+   const m=[]; if(!S.nonMajor && !filled(S.lang)) m.push("[1-1] 전공 언어"); if(!filled(S.compLang)) m.push("[1-1] 비교 언어");
+   if(!filled(S.question)) m.push("[1-2] 핵심 질문"); if(!S.qChanged) m.push("[1-3] 바꿨는지"); else if(S.qChanged==="바꿈" && !filled(S.qReason)) m.push("[1-3] 바꾼 이유"); return m;}},
+ {id:"content", title:"의뢰 콘텐츠", tags:["2-1","2-2","2-3","2-4","2-5"], max:6, missing:()=>{
+   const m=[]; if(!filled(S.content.what)) m.push("[2-1] 무엇인가"); if(!filled(S.content.src)) m.push("[2-2] 출처"); if(!filled(S.content.genre)) m.push("[2-3] 장르와 분량");
+   if(!S.dirFrom||!S.dirTo) m.push("[2-4] 언어 방향"); else if(S.dirFrom===S.dirTo) m.push("[2-4] 출발어와 도착어가 같음");
+   if(!S.dirSame) m.push("[2-5] 6·7주차와 방향 비교"); else if(S.dirSame==="다름" && !filled(S.dirNote)) m.push("[2-5] 어떻게 다른지"); return m;}},
+ {id:"diag", title:"학기 진단 결과", tags:["3-1~3-7"], max:7, missing:()=>{
+   const m=[]; S.diag.forEach((d,i)=>{ const t=WEEKS[i][0]; if(d.na){ if(!filled(d.plan)) m.push(`[${t}] 복구 계획`);} else if(!filled(d.text)) m.push(`[${t}] ${WEEKS[i][1]}`);}); return m;}},
+ {id:"corpus", title:"코퍼스 계획", tags:["4-1~4-6"], max:6, missing:()=>{
+   const c=S.corpus, m=[]; if(!filled(c.genre)) m.push("[4-1] 장르"); if(!filled(c.design)) m.push("[4-2] 구성");
+   if(!/^\d+$/.test(String(c.count).trim()) || +c.count>30) m.push("[4-3] 판정 완료 건수(0~30 숫자)"); if(!filled(c.tool)) m.push("[4-4] 도구");
+   if(!c.traps.length && !filled(c.trapNote)) m.push("[4-5] 예상 함정"); if(!filled(c.transfer)) m.push("[4-6] 전이 가설"); return m;}},
+ {id:"hyp", title:"리스크 가설", tags:["5-1~5-3","5-1R~5-3R"], max:6, missing:()=>{
+   const m=[]; S.hyp.forEach((h,i)=>{ if(!filled(h.text)) m.push(`[5-${i+1}] 가설 ${i+1}`); if(!h.row) m.push(`[5-${i+1}R] 가설 ${i+1}이 나온 행`);}); return m;}},
+ {id:"cand", title:"시연 후보", tags:["5-4~5-6","5-4R~5-6R"], max:6, missing:()=>{
+   const m=[]; S.cand.forEach((c,i)=>{ if(!filled(c.text)) m.push(`[5-${i+4}] 시연 후보 ${i+1}`); if(!filled(c.why)) m.push(`[5-${i+4}R] 왜 문제인가`);}); return m;}},
+ {id:"src", title:"출처 목록 30줄", tags:["A-1"], max:1, missing:()=>{ const n=sourceLines().length; return n>=30?[]:[`[A-1] 출처 ${n}/30줄`]; }},
+ {id:"done", title:"점검과 내려받기", tags:[], missing:()=>[]},
+];
+
+/* 화면 부품 */
+const tagChips = tags => tags.map(t=>`<span class="tag">${esc("["+t+"]")}</span>`).join("");
+function txt(path, {rows, cls="", ph=""}={}){ return `<textarea id="f-${path}" data-k="${path}" class="${cls}" placeholder="${esc(ph)}" ${rows?`rows="${rows}"`:""}>${esc(get(path))}</textarea>`; }
+function inp(path, ph=""){ return `<input type="text" id="f-${path}" data-k="${path}" value="${esc(get(path))}" placeholder="${esc(ph)}">`; }
+function seg(path, opts, name){ return `<div class="seg" role="radiogroup">${opts.map(o=>`<label><input type="radio" name="${name||path}" data-k="${path}" data-r="1" value="${esc(o)}" ${get(path)===o?"checked":""}>${esc(o)}</label>`).join("")}</div>`; }
+function sel(path, opts, ph){ return `<select id="f-${path}" data-k="${path}" data-r="1"><option value="">${ph}</option>${opts.map(o=>{const [v,l]=Array.isArray(o)?o:[o,o];return `<option value="${esc(v)}" ${get(path)===v?"selected":""}>${esc(l)}</option>`;}).join("")}</select>`; }
+function chk(path, label, rerender=true){ return `<label class="check"><input type="checkbox" id="f-${path}" data-k="${path}" ${rerender?'data-r="1"':""} ${get(path)?"checked":""}><span>${label}</span></label>`; }
+const tag = t => `<span class="tag">[${t}]</span>`;
+const mistake = s => `<p class="hint" style="color:var(--warn)">흔한 실수: ${s}</p>`;
+
+const VIEW = {
+start(){ return `
+  <p class="lead">계획서 양식의 다섯 항목을 단계별로 채우면 마지막에 제출용 파일(.html) 하나가 만들어집니다. 그 파일을 e-class 과제 게시글에 제출하면 끝납니다.</p>
+  <div class="note info"><b>순서가 중요합니다.</b> 3번 진단 표를 먼저 채우고, 거기서 가설을 뽑고, 각 가설이 어느 행에서 나왔는지 밝히고, 그 가설이 걸릴 대목을 의뢰 콘텐츠에서 찾습니다. 이 도우미도 그 순서로 갑니다.</div>
+  <div class="box"><h3>이어서 쓰기</h3>
+    <p class="hint">전에 만든 제출 파일(.html)을 불러오면 입력한 내용이 그대로 돌아옵니다.</p>
+    <div style="margin-top:8px"><label class="btn small" for="importFile" style="display:inline-block">제출 파일 불러오기</label>
+    <input type="file" id="importFile" accept=".html,text/html" style="position:absolute;opacity:0;width:1px;height:1px"></div></div>
+  <div class="note info">입력한 내용은 이 브라우저에만 저장됩니다. 서버로 보내지 않습니다. 13주차에 이 계획서를 읽는 사람은 여러분의 전공 언어를 모릅니다. 전공 언어 예시에는 한국어 뜻을 괄호에 함께 적으십시오.</div>`; },
+
+who(){ return `
+  <div class="field"><span class="lbl">${tag("0-1")} 분반</span>${seg("cls",["AA","EU"])}
+    <p class="hint">아시아-아프리카반은 AA, 유럽-아메리카반은 EU입니다.</p></div>
+  <div class="row">
+    <div class="field"><label for="f-sid">${tag("0-2")} 학번</label>${inp("sid","예: 202512345")}</div>
+    <div class="field"><label for="f-name">${tag("0-3")} 이름</label>${inp("name","예: 홍길동")}</div>
+  </div>
+  <div class="box"><h3>${tag("0-4")} 피어리뷰 확인 번호 <span class="hint">숫자 6자리</span></h3>
+    <p class="hint">직접 정한 숫자 6자리를 적고 따로 메모해 둡니다. 13주차 피어리뷰 페이지에 들어갈 때 학번과 함께 씁니다. 생일, 전화번호, 학번 일부는 쓰지 마세요.</p>
+    <div class="row" style="margin-top:8px"><div class="field"><input type="text" inputmode="numeric" maxlength="6" id="f-pin" data-k="pin" value="${esc(S.pin)}" placeholder="예: 481926" autocomplete="off"></div></div>
+    <div id="pinMsg" class="found n">${S.pin?pinError():""}</div></div>
+  <p class="hint">피어리뷰 때 읽는 사람에게는 학번, 이름, 확인 번호가 보이지 않습니다.</p>`; },
+
+lang(){ return `
+  <div class="box"><h3>${tag("1-1")} 분석 언어</h3>
+    <div class="row">
+      <div class="field"><label for="f-lang">전공 언어</label>${S.nonMajor?`<input type="text" value="한국어" disabled>`:inp("lang","예: 스페인어")}</div>
+      <div class="field"><label for="f-compLang">비교 언어</label>${inp("compLang","예: 영어")}</div>
+    </div>
+    ${chk("nonMajor","외국어 전공이 아닙니다 (전공 언어 자리에 한국어)")}</div>
+  <div class="field"><label for="f-question">${tag("1-2")} 핵심 질문</label>
+    <p class="hint">중간대체과제 5부에서 옮겨 적습니다. 자기 데이터에서 본 것에서 나온 질문이어야 합니다.</p>
+    ${txt("question",{rows:3})}
+    ${mistake('"AI가 내 언어를 어떻게 처리하는지 보겠다"는 질문이 아니라 과목 전체의 주제입니다.')}</div>
+  <div class="field"><span class="lbl">${tag("1-3")} 중간대체과제와 비교해 질문을</span>${seg("qChanged",["바꾸지 않음","바꿈"])}
+    ${S.qChanged==="바꿈"?`<label for="f-qReason" class="hint">바꾼 이유 (두 줄)</label>${txt("qReason",{rows:2})}`:""}</div>`; },
+
+content(){ return `
+  <div class="field"><label for="f-content.what">${tag("2-1")} 무엇인가 <span class="hint">어떤 글 한 편인지</span></label>${inp("content.what")}</div>
+  <div class="field"><label for="f-content.src">${tag("2-2")} 출처 <span class="hint">매체나 발행처, 날짜, 링크가 있으면 링크</span></label>${inp("content.src")}</div>
+  <div class="field"><label for="f-content.genre">${tag("2-3")} 장르와 분량 <span class="hint">A4 1장 이내</span></label>${inp("content.genre","예: 화장품 상품 소개글, A4 2/3장")}</div>
+  <div class="box"><h3>${tag("2-4")} 언어 방향 <span class="hint">번역 방향 하나만</span></h3>
+    <div class="row"><div class="field"><label for="f-dirFrom" class="hint">출발어</label>${sel("dirFrom",LANGS_DIR(),"선택")}</div>
+    <div class="field"><label for="f-dirTo" class="hint">도착어</label>${sel("dirTo",LANGS_DIR(),"선택")}</div></div>
+    ${S.dirFrom && S.dirFrom===S.dirTo?`<p class="hint" style="color:var(--bad)">출발어와 도착어가 같습니다.</p>`:""}</div>
+  <div class="field"><span class="lbl">${tag("2-5")} 6주차·7주차 실습과 비교해 방향이</span>${seg("dirSame",["같음","다름"])}
+    ${S.dirSame==="다름"?`<label for="f-dirNote" class="hint">무엇에서 무엇으로 바뀌었는지</label>${inp("dirNote")}`:""}
+    ${mistake("다른 방향을 잡고도 그 사실을 적지 않는 경우입니다. 바꾸는 것 자체는 됩니다.")}</div>`; },
+
+diag(){ return `
+  <p class="lead">각 주차에서 자기 세트로 확인한 것을 한두 줄씩 적습니다. 채우지 못하는 행은 미실행으로 표시하고 언제 복구할지 적습니다. 한계를 함께 적는 것은 감점이 아니라 가점입니다.</p>
+  ${mistake('방법 이름만 적는 경우입니다. "프레이밍 분석을 했다"는 확인한 것이 아닙니다. 무엇이 나왔는지를 적습니다.')}
+  ${S.diag.map((d,i)=>`<div class="box"><h3>${tag(WEEKS[i][0])} ${WEEKS[i][1]} <span class="hint">${WEEKS[i][2]}</span></h3>
+    ${d.na?`<div class="field"><label for="f-diag.${i}.plan" class="hint">언제, 어떻게 복구할지</label>${inp(`diag.${i}.plan`)}</div>`:txt(`diag.${i}.text`,{rows:2})}
+    <div id="dw-${i}" class="found n">${shortWarn(d)}</div>
+    ${chk(`diag.${i}.na`,"미실행")}</div>`).join("")}`; },
+
+corpus(){ const c=S.corpus; return `
+  <div class="field"><label for="f-corpus.genre">${tag("4-1")} 장르 <span class="hint">하나. 코퍼스 30건은 언제나 전공 언어 텍스트입니다</span></label>${inp("corpus.genre")}</div>
+  <div class="field"><label for="f-corpus.design">${tag("4-2")} 구성 <span class="hint">매체와 시기를 어떻게 나눴는지, 왜 그렇게 골랐는지 한 문단</span></label>${txt("corpus.design",{rows:4})}</div>
+  <div class="row">
+    <div class="field"><label for="f-corpus.count">${tag("4-3")} 판정 완료 건수 <span class="hint">숫자만</span></label><input type="text" inputmode="numeric" id="f-corpus.count" data-k="corpus.count" value="${esc(c.count)}" placeholder="0~30"></div>
+  </div>
+  <div class="field"><label for="f-corpus.tool">${tag("4-4")} 도구 <span class="hint">9·10주차에 쓴 판정 프롬프트. 코드를 쓴다면 그 사실</span></label>${txt("corpus.tool",{rows:3})}</div>
+  <div class="box"><h3>${tag("4-5")} 예상 함정 <span class="hint">자기 언어에 걸릴 것</span></h3>
+    <div style="display:flex;flex-wrap:wrap;gap:6px 18px">${TRAPS.map(t=>`<label class="check"><input type="checkbox" data-trap="${esc(t)}" ${c.traps.includes(t)?"checked":""}><span>${t}</span></label>`).join("")}</div>
+    <div class="field" style="margin-top:8px"><label for="f-corpus.trapNote" class="hint">어떻게 걸릴지 한두 줄</label>${inp("corpus.trapNote")}</div></div>
+  <div class="field"><label for="f-corpus.transfer">${tag("4-6")} 전이 가설 <span class="hint">뉴스에서 본 패턴이 이 장르에도 나타날지. 세 줄에서 다섯 줄. 양쪽 가능성을 다 적어도 됩니다</span></label>${txt("corpus.transfer",{rows:5})}
+    ${mistake('"나타날 것이다" 한 줄로 끝내는 경우입니다. 어느 특징 때문에 그렇게 보는지를 적습니다.')}</div>`; },
+
+hyp(){ const rows=S.hyp.map(h=>h.row).filter(Boolean); const same = rows.length===3 && new Set(rows).size===1; return `
+  <p class="lead">가설마다 3번 진단 표의 어느 행에서 나왔는지 지목합니다. 지목이 없는 가설은 가설이 아니라 짐작입니다.</p>
+  ${same?`<div class="note warn">가설 셋이 모두 같은 행(${esc(weekOf(rows[0]))})에서 나왔습니다. 되도록 다른 행에서 뽑으십시오.</div>`:""}
+  ${S.hyp.map((h,i)=>`<div class="box"><h3>${tag(`5-${i+1}`)} 가설 ${i+1} <span class="hint">무엇이 걸릴 것으로 보는가</span></h3>
+    ${txt(`hyp.${i}.text`,{rows:2})}
+    <div class="field" style="margin-top:10px"><label for="f-hyp.${i}.row">${tag(`5-${i+1}R`)} 어느 행에서 나왔는가</label>${sel(`hyp.${i}.row`,WEEKS.map(w=>[w[0],`${w[1]} (${w[2]})`]),"진단 표의 행 선택")}</div>
+    ${h.row?`<div class="output-view" style="margin:0">${diagText(h.row)}</div>`:""}</div>`).join("")}`; },
+
+cand(){ return `
+  <p class="lead">의뢰 콘텐츠에서 고칠 구간을 셋 고르고, 왜 문제라고 보는지 한 줄씩 적습니다. 고치는 일은 14주차에 합니다.</p>
+  ${S.cand.map((c,i)=>`<div class="box"><h3>${tag(`5-${i+4}`)} 시연 후보 ${i+1}</h3>
+    ${txt(`cand.${i}.text`,{rows:2,ph:"의뢰 콘텐츠의 해당 구간"})}
+    <div class="field" style="margin-top:10px"><label for="f-cand.${i}.why">${tag(`5-${i+4}R`)} 왜 문제라고 보는가 (한 줄)</label>${inp(`cand.${i}.why`)}</div></div>`).join("")}`; },
+
+src(){ const n=sourceLines().length; return `
+  <p class="lead">한 줄에 하나씩, 제목과 출처와 날짜를 적습니다. 링크가 있으면 링크를 적습니다. 번호는 붙이지 않아도 됩니다. 이 부록은 본문 분량에서 제외합니다.</p>
+  <div class="field">${txt("sources",{cls:"tall",ph:"예: El País, 'Título del artículo', 2026-09-14, https://..."})}
+    <div class="counter" id="srcCnt">${n} / 30줄</div></div>
+  <div class="note warn">목록이 30줄까지 채워지지 않으면 지금 장르를 바꿉니다.</div>`; },
+
+done(){ const miss = STEPS.flatMap(s=>s.missing()); const chars=bodyChars(); return `
+  ${miss.length?`<div class="note warn"><b>비어 있는 항목 ${miss.length}개</b><ul class="miss">${miss.map(m=>`<li>${esc(m)}</li>`).join("")}</ul></div>`
+   :`<div class="note ok"><b>다섯 항목과 부록을 모두 채웠습니다.</b></div>`}
+  <p class="hint">본문 분량: 공백 빼고 약 ${chars.toLocaleString()}자. 기준은 A4 1매에서 2매입니다(출처 목록 제외). 글꼴과 줄간격에 따라 달라지므로 참고만 하십시오.</p>
+  <div class="box"><h3>파일 이름</h3><div class="prompt"><span>${esc(fileName())}</span></div>
+    <p class="hint" style="margin-top:6px">고칠 일이 생기면 파일을 직접 편집하지 말고 첫 화면의 [제출 파일 불러오기]로 불러와 고친 뒤 다시 만드십시오.</p></div>
+  ${/^\d{6}$/.test(S.pin.trim())?`<div class="note info"><b>피어리뷰 확인 번호 ${esc(S.pin.trim())}</b>를 지금 메모해 두십시오. 13주차에 학번과 함께 씁니다. 제출 파일 화면에는 나오지 않습니다.</div>`:""}
+  <button class="btn primary" id="dl">제출 파일 만들기</button>
+  <div class="note info" style="margin-top:16px"><b>다음 할 일</b>: 내려받은 파일을 브라우저로 열어 확인한 뒤 e-class 기말 프로젝트 계획서 게시글에 제출합니다.</div>
+  <details><summary>처음부터 다시 쓰기</summary><p class="hint">이 브라우저에 저장된 내용을 지웁니다. 되돌릴 수 없습니다.</p>
+    <button class="btn small" id="reset">입력 내용 모두 지우기</button></details>`; },
+};
+function pinError(){
+  const p=S.pin.trim(); if(!/^\d{6}$/.test(p)) return "숫자 6자리를 적으십시오";
+  if(/^(\d)\1{5}$/.test(p) || "0123456789".includes(p) || "9876543210".includes(p)) return "같은 숫자나 연속된 숫자는 쓰지 마세요";
+  if(S.sid && S.sid.includes(p.slice(0,4))) return "학번의 일부가 들어 있습니다";
+  return "";
+}
+function shortWarn(d){ return (!d.na && filled(d.text) && d.text.replace(/\s/g,"").length<20) ? "너무 짧습니다. 방법 이름이 아니라 무엇이 나왔는지 적었는지 확인하십시오" : ""; }
+function diagText(t){ const i=WEEKS.findIndex(w=>w[0]===t); const d=S.diag[i]; if(!d) return ""; return `<span class="tag">[${t}]</span> ${d.na?`<span class="hint">미실행. ${esc(d.plan)}</span>`:(esc(d.text)||'<span class="hint">이 행이 아직 비어 있습니다. 진단 표를 먼저 채우십시오</span>')}`; }
+function fileName(){ return `계획서_${S.cls||"분반"}_${S.sid.trim()||"학번"}_${S.name.trim()||"이름"}.html`; }
+function onInputExtra(k){
+  if(k==="pin"||k==="sid"){ const el=document.getElementById("pinMsg"); if(el) el.textContent=S.pin?pinError():""; }
+  const m=k.match(/^diag\.(\d)\.text$/); if(m){ const el=document.getElementById("dw-"+m[1]); if(el) el.textContent=shortWarn(S.diag[+m[1]]); }
+  if(k==="sources"){ const c=document.getElementById("srcCnt"); if(c) c.textContent=sourceLines().length+" / 30줄"; }
+}
+document.addEventListener("change", e=>{ const t=e.target.dataset.trap; if(!t) return;
+  S.corpus.traps = e.target.checked ? [...new Set([...S.corpus.traps,t])] : S.corpus.traps.filter(x=>x!==t); save(); renderNav(); });
+
+/* 제출 파일 */
+function fields(){
+  const f = {"0-1":S.cls, "0-2":S.sid.trim(), "0-3":S.name.trim(), "0-4":S.pin.trim(),
+    "1-1":`전공 언어: ${langName()} / 비교 언어: ${S.compLang.trim()}`, "1-2":S.question.trim(),
+    "1-3": S.qChanged==="바꿈" ? S.qReason.trim() : (S.qChanged||""),
+    "2-1":S.content.what.trim(), "2-2":S.content.src.trim(), "2-3":S.content.genre.trim(),
+    "2-4": S.dirFrom&&S.dirTo ? `${S.dirFrom} → ${S.dirTo}` : "",
+    "2-5": S.dirSame==="다름" ? `다름: ${S.dirNote.trim()}` : S.dirSame,
+    "4-1":S.corpus.genre.trim(), "4-2":S.corpus.design.trim(), "4-3":String(S.corpus.count).trim(), "4-4":S.corpus.tool.trim(),
+    "4-5":[S.corpus.traps.join(", "), S.corpus.trapNote.trim()].filter(Boolean).join(". "), "4-6":S.corpus.transfer.trim(),
+    "A-1": sourceLines().map((s,i)=>`${i+1}. ${s}`).join("\n")};
+  S.diag.forEach((d,i)=> f[WEEKS[i][0]] = d.na ? `미실행. 복구 계획: ${d.plan.trim()}` : d.text.trim());
+  S.hyp.forEach((h,i)=>{ f[`5-${i+1}`]=h.text.trim(); f[`5-${i+1}R`]=h.row?weekOf(h.row):""; });
+  S.cand.forEach((c,i)=>{ f[`5-${i+4}`]=c.text.trim(); f[`5-${i+4}R`]=c.why.trim(); });
+  return f;
+}
+function buildReport(){
+  const f = fields(), now = new Date(), e = esc, br = s => e(s).replace(/\n/g,"<br>");
+  const missing = STEPS.flatMap(s=>s.missing());
+  const json = JSON.stringify({schema:SCHEMA, version:1, generatedAt:now.toISOString(), missing, fields:f, state:Object.assign({},S,{step:0})}).replace(/</g,"\\u003c");
+  const row = (t,label) => `<tr><th><span class="t">[${t}]</span> ${label}</th><td>${br(f[t])||'<span class="empty">비어 있음</span>'}</td></tr>`;
+  const sec = (title, inner) => `<h2>${title}</h2><table>${inner}</table>`;
+  return `<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>기말 프로젝트 계획서 (${e(f["0-1"])})</title>
+<style>
+body{margin:0;background:#f4f6f8;color:#1b2430;font:15px/1.7 "Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif}
+.page{max-width:860px;margin:0 auto;padding:28px 16px 60px}
+header{border-bottom:2px solid #1f5f8b;padding-bottom:12px;margin-bottom:8px}
+h1{font-size:20px;margin:0 0 4px} .meta{color:#5d6a78;font-size:13px}
+h2{font-size:16px;margin:28px 0 8px;color:#1f5f8b}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d9dfe6}
+th,td{border-top:1px solid #d9dfe6;padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{width:32%;font-weight:600;background:#f8fafb;font-size:14px}
+.t{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#1f5f8b}
+.empty{color:#b3261e;font-size:13px}
+.warn{background:#fbf0de;border-radius:6px;padding:8px 12px;font-size:13px;margin-top:10px}
+footer{margin-top:30px;font-size:12px;color:#5d6a78}
+@media print{body{background:#fff}.page{padding:0}}
+</style></head><body><div class="page">
+<header><h1>기말 프로젝트 계획서</h1>
+<div class="meta">멀티링구얼 AI 텍스트분석과 적용 · ${e(f["0-1"])}반 · ${e(langName())} · 작성 도우미로 생성 ${e(now.toLocaleDateString("ko-KR",{timeZone:"Asia/Seoul"}))}</div>
+${missing.length?`<div class="warn">제출 시점에 비어 있던 항목 ${missing.length}개: ${missing.map(e).join(", ")}</div>`:""}
+</header>
+${sec("1. 언어와 핵심 질문", row("1-1","분석 언어")+row("1-2","핵심 질문")+row("1-3","바꿨다면 그 이유"))}
+${sec("2. 의뢰 콘텐츠", row("2-1","무엇인가")+row("2-2","출처")+row("2-3","장르와 분량")+row("2-4","언어 방향")+row("2-5","6·7주차와 방향이 다른가"))}
+${sec("3. 학기 진단 결과 요약", WEEKS.map(w=>row(w[0],`${w[1]} (${w[2]})`)).join(""))}
+${sec("4. 코퍼스 계획", row("4-1","장르")+row("4-2","구성")+row("4-3","판정 완료 건수")+row("4-4","도구")+row("4-5","예상 함정")+row("4-6","전이 가설"))}
+${sec("5. 리스크 가설과 시연 후보", [1,2,3].map(i=>row(`5-${i}`,`가설 ${i}`)+row(`5-${i}R`,"어느 행에서 나왔는가")).join("")+[4,5,6].map(i=>row(`5-${i}`,`시연 후보 ${i-3}`)+row(`5-${i}R`,"왜 문제라고 보는가")).join(""))}
+${sec("부록. 출처 목록", row("A-1",`출처 ${sourceLines().length}줄`))}
+<footer>피어리뷰용 화면이라 학번과 이름은 표시하지 않습니다. 파일 안에 채점용 데이터가 함께 들어 있습니다. 고치려면 작성 도우미에서 이 파일을 불러와 다시 만드십시오.</footer>
+</div>
+<script type="application/json" id="hw-data">${json}<\/script>
+</body></html>`;
+}
+function readSubmission(text){
+  const m = text.match(/<script type="application\/json" id="hw-data">([\s\S]*?)<\/script>/);
+  if(!m) throw new Error("작성 도우미로 만든 제출 파일이 아닙니다");
+  const d = JSON.parse(m[1]); if(d.schema!==SCHEMA) throw new Error("다른 과제의 파일입니다"); return d;
+}
+window.__buildReport = buildReport;
+
+function fillDemo(){
+  S = Object.assign(blank(), {demo:true, step:1, cls:"EU", sid:"202512345", name:"홍길동", pin:"481926", lang:"스페인어", compLang:"영어",
+    question:"[예시] 스페인어 상품 소개글을 한국어로 옮길 때 AI는 스페인어의 경어 차이(tú/usted)를 한국어 존댓말 수준으로 일관되게 옮기는가",
+    qChanged:"바꾸지 않음",
+    content:{what:"[예시] 스페인 화장품 브랜드의 수분크림 상품 소개글", src:"[예시] 브랜드 공식 온라인몰, 2026-09", genre:"상품 소개글, A4 2/3장"},
+    dirFrom:"스페인어", dirTo:"한국어", dirSame:"같음",
+    diag:[
+      {text:"[예시] 요약에서 원문의 usted 존칭이 빠지고 영어 요약은 중립 어조로 바뀜",na:false,plan:""},
+      {text:"[예시] 같은 사건을 El País는 경제 문제로, ABC는 치안 문제로 프레이밍했고 AI 요약은 경제 프레임만 남김",na:false,plan:""},
+      {text:"[예시] 충실성은 높았으나 가독성 평가에서 한국어 존댓말이 문단마다 바뀜",na:false,plan:""},
+      {text:"[예시] 오류 다섯 건 가운데 셋이 어조·경어 오류였고 저자원 탓은 아니었음",na:false,plan:""},
+      {text:"",na:true,plan:"[예시] 12주 안에 남은 20건을 판정해 채움"},
+      {text:"[예시] 지명 Valencia를 사람 이름으로 잡은 오류 2건",na:false,plan:""},
+      {text:"[예시] C 조건에서 스페인을 세비야 하나로 그림",na:false,plan:""}],
+    corpus:{genre:"[예시] 화장품 상품 소개글", design:"[예시] 스페인 브랜드 공식몰 3곳에서 2025~2026년 글을 10건씩 모음. 브랜드마다 어조가 달라 비교가 됨", count:"10", tool:"[예시] 9주차 감성 판정 프롬프트를 그대로 사용", traps:["조사와 어미"], trapNote:"[예시] 한국어 존댓말 어미가 문장마다 흔들릴 것", transfer:"[예시] 뉴스에서 본 경어 탈락은 소개글에서도 나타날 것으로 봄. 소개글은 독자를 직접 부르는 tú가 많기 때문. 다만 브랜드 문체 지침이 있으면 덜할 수 있음"},
+    hyp:[{text:"[예시] 한국어 존댓말 수준이 문단마다 바뀔 것",row:"3-3"},{text:"[예시] 성분 이름을 고유명사로 잘못 처리할 것",row:"3-6"},{text:"[예시] '미백' 같은 국내 표준 표현을 축자역해 시장 규범에 걸릴 것",row:"3-7"}],
+    cand:[{text:"[예시] ¿Buscas una piel radiante? (빛나는 피부를 찾으세요?)",why:"[예시] 반말 의문문이 한국어 광고 어조와 맞지 않음"},{text:"[예시] con ácido hialurónico (히알루론산 함유)",why:"[예시] 성분명 표기가 국내 표준과 다를 수 있음"},{text:"[예시] Aclara el tono de tu piel (피부 톤을 밝혀 줍니다)",why:"[예시] 기능성 표현 규제에 걸릴 수 있음"}],
+    sources:Array.from({length:30},(_,i)=>`[예시] Marca ${String.fromCharCode(65+i%3)}, 'Crema hidratante ${i+1}', 2026-0${1+i%9}-1${i%10}`).join("\n")});
+  save(); render(); toast("예시 입력으로 채웠습니다");
+}
+
+/* ---------- 공통: 단계 이동, 입력 저장, 내려받기 ---------- */
+function renderNav(){
+  document.getElementById("nav").innerHTML = STEPS.map((s,i)=>{
+    const m = s.missing(); const total = i===0||i===STEPS.length-1;
+    const cls = total ? "" : (m.length===0 ? "done" : (i<S.step||m.length<(s.max||0)) ? "part" : "");
+    return `<button data-go="${i}" ${i===S.step?'aria-current="step"':""}><span class="dot ${cls}">${cls==="done"?"✓":i}</span><span>${s.title}</span></button>`;
+  }).join("");
+  document.getElementById("bar").style.width = `${(S.step/(STEPS.length-1))*100}%`;
+}
+function render(focusId){
+  const s = STEPS[S.step];
+  document.getElementById("main").innerHTML = `
+    <div class="eyebrow">${S.step===0?"":`${S.step} / ${STEPS.length-1}`} ${tagChips(s.tags)}</div>
+    <h2>${s.title}</h2>
+    ${VIEW[s.id]()}
+    <div class="navbar">
+      <button class="btn" data-go="${S.step-1}" ${S.step===0?"disabled":""}>이전</button>
+      ${S.step<STEPS.length-1?`<button class="btn primary" data-go="${S.step+1}">${S.step===0?"시작하기":"다음"}</button>`:""}
+    </div>`;
+  renderNav();
+  document.getElementById("demoSlot").innerHTML = !SHOW_DEMO ? "" : S.demo ? `<span class="demo-badge">예시 입력으로 채운 상태</span>` : (S.step===0?`<button class="btn small" id="demo">예시로 채워 보기</button>`:"");
+  if(focusId){ const el=document.getElementById(focusId); if(el){ el.focus(); if(el.setSelectionRange && el.value!=null){ const n=el.value.length; try{el.setSelectionRange(n,n);}catch(e){} } } }
+}
+document.addEventListener("change", async e=>{
+  if(e.target.id!=="importFile" || !e.target.files[0]) return;
+  try{ const d = readSubmission(await e.target.files[0].text()); S = Object.assign(blank(), d.state, {step:1, demo:false}); save(); render(); toast("불러왔습니다. 이어서 쓰세요"); }
+  catch(err){ toast("불러오지 못했습니다: "+err.message); }
+  e.target.value="";
+});
+document.addEventListener("input", e=>{
+  const k = e.target.dataset.k; if(!k) return;
+  if(e.target.type==="checkbox"||e.target.type==="radio") return;
+  set(k, e.target.value); save(); renderNav();
+  if(typeof onInputExtra==="function") onInputExtra(k);
+});
+document.addEventListener("change", e=>{
+  const k = e.target.dataset.k; if(!k) return;
+  if(e.target.type==="checkbox") set(k, e.target.checked);
+  else if(e.target.type==="radio"){ if(e.target.checked) set(k, e.target.value); }
+  else set(k, e.target.value);
+  save();
+  if(e.target.dataset.r) render(e.target.id||null); else renderNav();
+});
+document.addEventListener("click", async e=>{
+  const go = e.target.closest("[data-go]");
+  if(go && !go.disabled){ S.step = Math.max(0,Math.min(STEPS.length-1,+go.dataset.go)); save(); render(); window.scrollTo({top:0}); return; }
+  if(e.target.id==="demo"){ fillDemo(); return; }
+  if(e.target.id==="reset"){ S = blank(); save(); render(); toast("입력 내용을 지웠습니다"); return; }
+  if(e.target.id==="dl"){ e.target.disabled=true; try{ await download(); } finally{ e.target.disabled=false; } }
+});
+let tt; function toast(m){ const t=document.getElementById("toast"); t.textContent=m; t.classList.add("on"); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove("on"),2600); }
+async function download(){
+  let html;
+  try{ html = buildReport(); }catch(err){ toast("파일을 만들지 못했습니다: "+err.message); return; }
+  const name = fileName(); const blob = new Blob([html],{type:"text/html;charset=utf-8"});
+  let dl = null;
+  try{ dl = window.claude?.use ? await window.claude.use("downloads") : null; }catch(e){ dl=null; }
+  if(dl){ try{ await dl.save({filename:name, data:blob}); toast("저장했습니다. e-class에 올리세요"); }
+    catch(err){ if(err?.code!=="declined") toast("저장하지 못했습니다. 잠시 뒤 다시 누르세요"); } return; }
+  const url = URL.createObjectURL(blob); const a = document.createElement("a");
+  a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(url),4000);
+  toast("내려받았습니다. e-class에 올리세요");
+}
+render();
+</script>
+</body></html>
