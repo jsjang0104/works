@@ -6,13 +6,13 @@
 그가 일흔이 되어 몸이 쇠약해졌을 때
 > Als er siebzig war und war gebrechlich
 
-스승은 이제 안식이 간절했다
+선생은 이제 안식을 갈망했다
 > Drängte es den Lehrer doch nach Ruh
 
-그 나라에서는 선함이 또다시 힘을 잃고
+그 나라에서는 선이 또 다시 힘을 잃고
 > Denn die Güte war im Lande wieder einmal schwächlich
 
-악함은 또다시 기세를 더해 가고 있었으므로.
+악이 또 다시 기세를 더해 가고 있었으므로.
 > Und die Bosheit nahm an Kräften wieder einmal zu.
 
 그리하여 그는 신발 끈을 동여맸다. (떠날 준비를 하였다.)
@@ -37,7 +37,7 @@
 
 ## III.
 
-스승은 골짜기를 다시 한번 즐기고는 잊었다
+선생은 골짜기를 다시 한번 즐기고는 잊었다
 > Freute sich des Tals noch einmal und vergaß es
 
 산으로 난 길에 접어들면서.
@@ -46,10 +46,10 @@
 그의 소도 싱싱한 풀을 즐겼다
 > Und sein Ochse freute sich des frischen Grases
 
-스승을 등에 태우고 가면서 풀을 씹으며.
+선생 등에 태우고 가면서 풀을 씹으며.
 > Kauend, während er den Alten trug.
 
-그 정도면 스승에게는 충분히 빠른 걸음이었으니.
+그 정도면 선생에게는 충분히 빠른 걸음이었다.
 > Denn dem ging es schnell genug.
 
 ## IV.
@@ -57,7 +57,7 @@
 그러나 나흘째 되는 날, 바위투성이 길에서
 > Doch am vierten Tag im Felsgesteine
 
-한 세관원(세금 공무원)이 스승의 앞길을 가로막았다:
+한 세관원(세금 공무원)이 선생의 앞길을 가로막았다:
 > Hat ein Zöllner ihm den Weg verwehrt:
 
 “관세 낼 귀중품이 있소?” — “없소.”
@@ -71,10 +71,10 @@
 
 ## V.
 
-하지만 세관원은 흥이 난 김에
+하지만 세관원은 문득 신이 나서
 > Doch der Mann in einer heitren Regung
 
-이어 물었다. “그래, 뭘 알아내기는 했나?”
+이어 물었다. “그래, 그가 뭘 깨달았나?”
 > Fragte noch: „Hat er was rausgekriegt?“
 
 소년이 말했다. “부드러운 물이 흐르면서
@@ -94,13 +94,13 @@
 이제 소를 재촉했다
 > Trieb der Knabe nun den Ochsen an
 
-셋이 이미 검은 소나무 뒤로 사라져 가는데
+셋(선생, 소년, 황소)은 이미 검은 소나무 뒤로 사라져 가는데
 > Und die drei verschwanden schon um eine schwarze Föhre
 
 그때 우리의 사내(세관원)에게 갑자기 어떠한 생각이 떠올라
 > Da kam plötzlich Fahrt in unsern Mann
 
-그는 외쳤다. “이보시오, 거기! 멈추시오!
+그(세관원)는 외쳤다. “이보시오, 거기! 멈추시오!
 > Und er schrie: „He, du! Halt an!
 
 ## VII.
@@ -108,7 +108,7 @@
 그 물 이야기가 대체 뭐요, 노인이여?”
 > Was ist das mit diesem Wasser, Alter?“
 
-스승이 멈췄다. “자네도 관심이 있나?”
+선생이 멈췄다. “자네도 관심이 있나?”
 > Hielt der Alte: „Interessiert es dich?“
 
 사내가 말했다. “나는 그저 세관원일 뿐이지만
@@ -134,7 +134,7 @@
 저녁밥도 있소. 나는 저기 살고 있소.
 > Und ein Nachtmahl gibt es auch: ich wohne dort.
 
-자, 약속된 것 입니다?”
+자, 약속한 겁니다?”
 > Nun, ist das ein Wort?“
 
 ## IX.
@@ -151,7 +151,7 @@
 아, 그 남자의 모습에서는 승자의 모습이 보이지 않았다.
 > Ach, kein Sieger trat da auf ihn zu.
 
-스승은 중얼거렸다. “자네도?” (자네같은 사람도 지식을 얻고 싶어 하는가)
+선생은 중얼거렸다. “자네도?” (자네같은 사람도 지식을 얻고 싶어 하는가)
 > Und er murmelte: „Auch du?“
 
 ## X.
@@ -159,10 +159,10 @@
 그 정중한 부탁을 거절하기에는
 > Eine höfliche Bitte abzuschlagen
 
-스승은, 보아하니, 너무 늙어 있었다.
+선생은, 보아하니, 너무 늙어 있었다.
 > War der Alte, wie es schien, zu alt.
 
-스승이 큰 소리로 이렇게 말했기 때문이다. “무언가 묻는 이들은
+선생은 큰 소리로 이렇게 말했기 때문이다. “무언가 묻는 이들은
 > Denn er sagte laut: „Die etwas fragen
 
 대답을 받을 자격이 있지.” 소년이 말했다. “벌써 날도 추워지네요.”
@@ -173,13 +173,13 @@
 
 ## XI.
 
-그러고는 스승은 소 등에서 내렸다
+그러고는 선생은 소 등에서 내렸다
 > Und von seinem Ochsen stieg der Weise
 
 그들은 7일 동안 글을 썼다.
 > Sieben Tage schrieben sie zu zweit.
 
-세관원은 먹을 것을 가져다 주었다 (그리고 이제 욕설도 나직이만 했다
+세관원은 먹을 것을 가져다 주었다 (그리고 이제 욕설도 조용히만 했다
 > Und der Zöllner brachte Essen (und er fluchte nur noch leise
 
 그 시간 동안 밀수꾼들을 상대할 때에도).
@@ -219,5 +219,5 @@
 그러니 세관원에게도 감사하자:
 > Darum sei der Zöllner auch bedankt:
 
-그가 현자에게 그 지혜를 내놓으라 요구했으니.
+그가 현자에게 그 지혜를 달라 요구했으니.
 > Er hat sie ihm abverlangt.
