@@ -6,7 +6,7 @@
 
 #### 1. 직접화법과 간접화법
 
-- **직접화법 (direkte Rede)**: 말한 내용을 따옴표 안에 그대로 제시한다. 본문의 데카르트와 포이어바흐 인용문이 이에 해당한다.
+- **직접화법 (direkte Rede)**: 말한 내용을 따옴표 안에 그대로 제시한다. 
 - **간접화법 (indirekte Rede)**: 다른 사람의 발언을 전달자의 문장 안에 넣어 전한다. 문어에서는 주로 **접속법 1식 (Konjunktiv I)**으로 발언의 출처가 다른 사람임을 표시한다.
 
 #### 2. 접속법 1식의 형태
@@ -23,7 +23,7 @@
 | machen | macht | mache | als **mache** die Zeit einen Sprung |
 | werden | wird | werde | **wird** es keine zweite Chance mehr geben |
 
-- **sein**은 불규칙하다: ich sei / du seiest / er·sie·es sei / wir seien / ihr seiet / sie·Sie seien.
+- **sein**은 불규칙: ich sei / du seiest / er·sie·es sei / wir seien / ihr seiet / sie·Sie seien.
 
 - **접속법 1식이 직설법과 같은 모양이면 접속법 2식을 대용**할 수 있다. 접속법 2식도 구별되지 않거나 사용하기 어려운 경우에는 würde + 동사원형을 쓸 수 있다. 따라서 간접화법에 접속법 2식이 있다고 해서 무조건 과거나 비현실을 뜻하는 것은 아니다.
 
@@ -46,9 +46,9 @@
 
 간접화법만으로 원래 발언의 모든 표현을 확정할 수는 없다. 과거 내용은 직접화법에서 Präteritum 또는 Perfekt였을 수 있고, 인칭과 시간·장소 표현도 발언 상황을 고려해야 한다. 시제는 발언 당시를 기준으로 읽는다.
 
-### 예시
+### 본문 예시
 
-#### 1. 데카르트의 말을 간접화법으로 바꾸기 — [1절](Lektion7.md#1)
+#### 1. 직 -> 간
 
 **본문 · 직접화법**
 
@@ -63,7 +63,7 @@
 - Ich → er, denke → denke, bin → sei.
 - 첫 번째 denke는 직접화법의 ich형과 겉모양이 같지만, 변환문에서는 **er의 접속법 1식**이다. 직설법이라면 er denkt가 된다.
 
-#### 2. 포이어바흐의 말을 간접화법으로 바꾸기 — [2절](Lektion7.md#2)
+#### 2. 직 -> 간
 
 **본문 · 직접화법**
 
@@ -78,7 +78,7 @@
 - ist → sei, isst → esse. 삽입된 was절의 동사도 전달되는 내용에 속한다.
 - dass 없는 전달절에서는 der Mensch 다음에 sei가 온다.
 
-#### 3. 본문의 간접화법을 직접화법으로 되돌리기 — [4절](Lektion7.md#4)
+#### 3. 간 -> 직/dass 절
 
 **본문 · 간접화법**
 
@@ -99,7 +99,7 @@
 
 - dass가 없으면 **man müsse …**, dass가 있으면 **dass man … frühstücken müsse**가 된다. 뒤의 um zu sein은 목적을 나타내는 별도의 부정사구다.
 
-#### 4. 이미 일어난 일을 간접화법으로 전달하기 — [3절](Lektion7.md#3)
+#### 4. 직 -> 간
 
 **본문 · 직접화법**
 
@@ -115,7 +115,7 @@
 - **er frühstücke schlecht**로 바꾸면 “아침을 잘못 먹는다”라는 현재 내용이 되어 원문의 과거 의미가 달라진다.
 - wenn절은 발언을 하게 되는 상황을 설명하므로 여기서는 원문의 직설법을 유지했다.
 
-#### 5. 접속법 1식이지만 간접화법은 아닌 경우 — [6절](Lektion7.md#6)
+#### 5. 접속법 1식이지만 간접화법은 아닌 경우 
 
 **본문**
 
@@ -150,16 +150,14 @@
 
 #### 2. 관계절을 분사 수식으로 압축하기
 
-이 단원에서는 특히 **명사 앞에서 관계절을 대신하는 분사 수식 (Partizipialattribut)**을 다룬다. 분사와 그에 딸린 표현을 명사 앞으로 옮기고, 분사에 형용사 어미를 붙인다. [참고: Deutsche Grammatik 2.0 — Partizipialattribut](https://deutschegrammatik20.de/deutsche-grammatik-inhaltsverzeichnis-3/glossar-grammatik/glossar-p/grammatikglossar-partizipialattribut/)
-
 | 형태 | 만드는 방법 | 본문에 적용할 때의 의미 |
 |---|---|---|
 | **현재분사 (Partizip I)** | 동사원형 + -d + 형용사 어미 | 명사가 직접 하는 동작, 보통 기준 시점과 동시 진행: verbreiten → verbreitend |
 | **과거분사 (Partizip II)** | 동사의 과거분사 + 형용사 어미 | 이 본문의 수동 관계절에서는 명사가 동작을 당하는 의미: geschaffen, gesendet, angeklickt |
 
-일반적으로 Partizip II는 완료된 변화나 결과를 나타낼 수도 있다. 따라서 **Partizip I = 현재시제, Partizip II = 과거시제**로 외우면 안 된다. 특히 본문의 angeklickt werden은 현재 수동인데도 **angeklickte Videos**로 압축한다.
+일반적으로 Partizip II는 완료된 변화나 결과를 나타낼 수도 있다. 따라서 **Partizip I = 현재시제, Partizip II = 과거시제로 외우면 안 된다**. 특히 본문의 angeklickt werden은 현재 수동인데도 angeklickte Videos로 압축한다.
 
-명사 앞의 분사 수식은 형용사처럼 변화한다. 수식어가 길어져도 분사는 수식받는 명사 바로 앞에 놓인다. [참고: IDS grammis — Partizipialphrase](https://grammis.ids-mannheim.de/kontrastive-grammatik/5752)
+명사 앞의 분사 수식은 형용사처럼 변화한다. 수식어가 길어져도 분사는 수식받는 명사 바로 앞에 놓인다. 
 
 | 문법 연습용 명사구 | 형태를 정하는 이유 |
 |---|---|
@@ -174,7 +172,7 @@
 3. 목적어·시간 표현·행위자 표현 등은 분사 앞에 둔다.
 4. 관계대명사와 불필요해진 정동사·수동 조동사를 없애고 형용사 어미를 붙인다.
 
-모든 관계절이 단순히 바뀌지는 않는다. 예를 들어 dessen Macht wächst에서 실제로 커지는 것은 **Medium의 Macht**다. 이를 wachsendes Medium으로 바꾸면 “매체 자체가 커진다”는 뜻이 되어 소유 관계가 사라진다.
+모든 관계절이 단순히 바뀌지는 않는다. 예를 들어 dessen Macht wächst에서 실제로 커지는 것은 Medium의 Macht다. 이를 wachsendes Medium으로 바꾸면 “매체 자체가 커진다”는 뜻이 되어 소유 관계가 사라진다.
 
 #### 3. 과거 시제 (Präteritum)와 과거분사 구별
 
@@ -194,7 +192,7 @@
 
 ### 예시
 
-#### 1. 능동 관계절 → Partizip I — [1절](Lektion8.md#1)
+#### 1. 능동 관계절 → Partizip I 
 
 **본문**
 
@@ -210,7 +208,7 @@
 - 관계절의 목적어 Schrecken und Unwahrheiten은 분사 앞에 둔다.
 - 무관사 복수 4격으로 원문의 zeigen에 연결하면 verbreitende가 된다.
 
-#### 2. 과거 수동 관계절 → Partizip II — [2절](Lektion8.md#2)
+#### 2. 과거 수동 관계절 → Partizip II 
 
 **본문**
 
@@ -225,7 +223,7 @@
 - 무관사 복수 1격이므로 geschaffen**e**가 된다. 정관사를 붙인 die … geschaffen**en** Portale와 구별한다.
 - 관계절의 wurden을 없애도 주절의 **werden … überflutet**는 그대로 남는다.
 
-#### 3. gesendet를 이용한 분사 수식 — [3절](Lektion8.md#3)
+#### 3. gesendet를 이용한 분사 수식
 
 **본문**
 
@@ -241,7 +239,7 @@
 - von dem … Al-Dschasira는 행위자를 나타내므로 보존한다.
 - 원문의 über 뒤에 넣으면 무관사 복수 4격이다. 따라서 gesendet**e**를 쓴다.
 
-#### 4. 현재 수동도 Partizip II로 압축 — [4절](Lektion8.md#4)
+#### 4. 현재 수동도 Partizip II로 압축 
 
 **본문**
 
@@ -257,7 +255,7 @@
 - angeklickt라는 형태만 보고 관계절을 과거형 wurden으로 바꾸지 않는다.
 - 같은 원문의 주절 동사 **zeigten은 Präteritum**이다. 관계절과 주절의 시제를 각각 읽어야 한다.
 
-#### 5. 목적격 관계대명사가 있는 능동 관계절 — [4절](Lektion8.md#4)
+#### 5. 목적격 관계대명사가 있는 능동 관계절
 
 **본문 발췌 · 능동 관계절**
 
@@ -275,7 +273,7 @@
 - beladen의 Partizip II도 beladen이다. 여기에 형용사 어미 -en을 붙여 beladenen이 된다.
 - 정동사 beladen과 과거분사 beladen은 철자가 같으므로 문장 안의 역할로 구별한다.
 
-#### 6. Präteritum을 Perfekt로 바꾸기 — [4절](Lektion8.md#4)
+#### 6. Präteritum을 Perfekt로 바꾸기
 
 **본문 · Präteritum**
 
@@ -299,190 +297,18 @@
 
 ### 개념
 
-#### 1. 분리동사의 기본 구조
+- **비분리 전철 (untrennbare Präfixe)**: be-, ge-, ent-, emp-, ver-, zer-, er-, miss-. 
+- **분리·비분리 겸용 전철 (trennbare und untrennbare Präfixe)**: durch-, über-, um-, unter-, wider-, wieder-. 
 
-분리동사는 **분리 전철 + 기본 동사**로 이루어진다. 본문에서는 einpacken, einschlagen, antreiben, aufschreiben 등이 나온다.
+### 기말고사 범위 (Lektion 7,8,9)의 분리, 비분리 겸용 전철 동사
 
-| 쓰이는 자리 | 형태 | 본문을 이용한 예 |
-|---|---|---|
-| 주절의 현재·Präteritum | 정동사와 전철이 분리됨 | er **packte** … **ein** |
-| 명령문 | 명령형과 전철이 분리됨 | **Schreib** mir’s **auf**! |
-| 접속사로 시작하는 종속절 | 전철과 정동사를 붙여 절 끝에 둠 | als er … den Weg **einschlug** |
-| 동사원형 | 전철과 동사를 붙임 | einpacken, aufschreiben |
-| zu부정사 | 전철 + zu + 기본 동사 | einzupacken, aufzuschreiben |
-| Partizip II | 보통 전철 + ge + 기본 동사의 분사형 | eingepackt, aufgeschrieben |
+굵은 부분은 **주강세가 오는 음절**이다. 분리 여부는 본문에 쓰인 의미를 기준으로 표시했다. 동사 원형의 링크에서 발음·활용을 확인할 수 있다.
 
-여기서 “전철이 끝에 온다”는 것은 **해당 절의 동사 끝자리**를 말한다. 본문의 er packte ein, was er so brauchte에서는 ein 뒤에 별도의 was절이 이어진다. 분리 여부와 강세의 관계는 [IDS grammis — Verben mit Vorsilben](https://grammis.ids-mannheim.de/progr@mm/6922)을 참고한다.
-
-**ge-가 없다고 모두 비분리동사는 아니다.** 기본 동사 자체에 비분리 전철이 있으면 분리동사라도 ge-를 추가하지 않는다. 본문의 **abverlangen = ab + verlangen → abverlangt**가 중요하다. zu부정사는 **abzuverlangen**이다. [참고: IDS grammis — Bildung des Partizips II](https://grammis.ids-mannheim.de/kontrastive-grammatik/3769)
-
-#### 2. 비분리 전철과 겸용 전철
-
-- **비분리 전철 (untrennbare Präfixe)**: be-, ge-, ent-, emp-, ver-, zer-, er-, miss-. 본문의 **besiegt(be-)**, **verstehst(ver-)**, **entreißen(ent-)**에서 확인할 수 있다.
-- 비분리동사는 주절에서도 전철을 떼지 않는다. zu부정사에서는 zu를 동사 전체 앞에 두고, Partizip II에 ge-를 추가하지 않는다. 본문의 **entreißen → zu entreißen → entrissen**이 이에 해당한다.
-- **분리·비분리 겸용 전철 (trennbare und untrennbare Präfixe)**: durch-, über-, um-, unter-, wider-, wieder-. 실제 단어의 의미와 강세에 따라 분리 여부를 익힌다.
-
-아래는 전철별 구별을 위한 일반 참고 어휘다. **굵은 부분이 강세**이며, 이어지는 실제 예시는 Lektion 9 본문에서 가져왔다.
-
-| 전철 | 분리동사 | 비분리동사 |
-|---|---|---|
-| durch- | **durch**lesen (끝까지 읽다) | durch**suchen** (수색하다) |
-| über- | **über**setzen (건너편으로 옮기다) | über**setzen** (번역하다) |
-| um- | **um**fahren (차로 쳐서 넘어뜨리다) | um**fahren** (우회하다) |
-| unter- | **unter**gehen (가라앉다) | unter**suchen** (조사하다) |
-| wider- | **wider**spiegeln (반영하다) | wider**sprechen** (반박하다) |
-| wieder- | **wieder**kommen (돌아오다) | wieder**holen** (반복하다) |
-
-본문에서는 **unterliegen**이 “패배하다”라는 비분리동사로 쓰인다. 다른 단원과 연결하면, [Lektion 7, 6절](Lektion7.md#6)의 umkehren은 분리동사이고 [7절](Lektion7.md#7)의 sich wiederholen은 “반복되다”라는 비분리동사다.
-
-#### 3. Lektion 9의 동사 형태 정리
-
-아래에서 **본문 형태**를 제외한 활용형은 원형을 확인하기 위한 연습용이다.
-
-| 동사 원형 | 본문 형태 | Partizip II | zu부정사 | 뜻·위치 |
+| 동사 원형·분리 여부 | 본문 형태 | Partizip II | zu부정사 | 뜻·위치 |
 |---|---|---|---|---|
-| einpacken | packte ein | eingepackt | einzupacken | 짐을 꾸리다 · II연 |
-| einschlagen | einschlug | eingeschlagen | einzuschlagen | 길로 접어들다 · III연 |
-| rauskriegen | rausgekriegt | rausgekriegt | rauszukriegen | 알아내다 · V연 |
-| antreiben | Trieb … an | angetrieben | anzutreiben | 소를 재촉하다 · VI연 |
-| anhalten | Halt an! | angehalten | anzuhalten | 멈추다 · VI연 |
-| aufschreiben | Schreib mir’s auf! | aufgeschrieben | aufzuschreiben | 적어 주다 · VIII연 |
-| fortnehmen | nimmt … fort | fortgenommen | fortzunehmen | 가지고 떠나다 · VIII연 |
-| zutreten | trat … zu | zugetreten | zuzutreten | 다가가다 · IX연 |
-| einhändigen | händigte … ein | eingehändigt | einzuhändigen | 건네주다 · XII연 |
-| abverlangen | abverlangt | abverlangt | abzuverlangen | 요구하여 얻어내다 · XIII연 |
-| unterliegen · 비분리 | unterliegt | unterlegen | zu unterliegen | 패배하다 · V연 |
-| entreißen · 비분리 | entreißen | entrissen | zu entreißen | 빼앗다·끌어내다 · XIII연 |
-
-### 예시
-
-#### 1. 주절에서는 분리, 종속절에서는 결합 — [II연](Lektion9.md#ii), [III연](Lektion9.md#iii)
-
-**본문 · 주절**
-
-그리고 그에게 필요한 것들을 꾸렸다.
-> Und er packte ein, was er so brauchte:
-
-- 원형은 **einpacken**. Präteritum에서는 **packte … ein**으로 분리된다.
-- was er so brauchte는 그가 꾸린 것이 무엇인지 설명하는 별도의 절이다.
-
-**본문 · 종속절**
-
-산으로 난 길에 접어들면서.
-> Als er ins Gebirg den Weg einschlug.
-
-- 원형은 **einschlagen**. als가 이끄는 종속절이므로 **einschlug**를 붙여 쓴다.
-- 붙여 쓰였다고 비분리동사가 된 것은 아니다.
-
-**변환 · 같은 내용을 주절로**
-> Er schlug den Weg ins Gebirg ein.
-
-- einschlug → **schlug … ein**. 기본 동사 schlagen의 Präteritum은 schlug이다.
-
-#### 2. 시의 행을 넘어 떨어지는 전철 — [VI연](Lektion9.md#vi)
-
-**본문 · 두 행을 함께 읽기**
-
-마지막 남은 햇빛을 잃지 않기 위해 소년은 소를 재촉했다.
-> Dass er nicht das letzte Tageslicht verlöre
-> Trieb der Knabe nun den Ochsen an
-
-- 원형은 **antreiben**, Präteritum은 **trieb … an**이다.
-- 앞의 Dass절이 먼저 놓였기 때문에 이어지는 주절에서는 정동사 Trieb가 주어 der Knabe보다 앞에 온다.
-- 본문은 시이므로 문장이 행을 넘어 이어진다. 행 첫머리의 대문자를 새 문장의 시작으로만 판단하지 않는다.
-
-**변환 · 주절 부분을 Perfekt로**
-> Der Knabe hat nun den Ochsen angetrieben.
-
-- an + getrieben → **angetrieben**. antreiben 전체를 과거분사로 만든다.
-- 앞의 verlöre는 verlieren의 **접속법 2식**이다. 접속법 1식이나 분리동사의 표시로 혼동하지 않는다.
-
-#### 3. 명령문에서도 전철은 분리 — [VI연](Lektion9.md#vi), [VIII연](Lektion9.md#viii)
-
-**본문 발췌 · 명령문**
-
-멈추시오!
-> Halt an!
-
-- **anhalten → Halt … an!**. Halt만 보고 단순동사 halten으로 분석하지 않는다.
-
-**본문 · 명령문**
-
-나를 위해 적어 주시오! 이 아이가 받아쓰게 불러 주시오!
-> Schreib mir’s auf! Diktier es diesem Kinde!
-
-- **aufschreiben → Schreib … auf!**.
-- mir’s는 mir es의 축약이다. 분리동사의 전철은 auf이며, mir는 “나에게”, es는 적을 내용을 가리킨다.
-- **변환 · zu부정사구**: es mir aufzuschreiben.
-
-#### 4. fortnehmen에서 전철 찾기 — [VIII연](Lektion9.md#viii)
-
-**본문**
-
-그런 지식은 혼자 가지고 떠나서는 안 되지 않소.
-> So was nimmt man doch nicht mit sich fort.
-
-- 원형은 **fortnehmen**, 본문 형태는 **nimmt … fort**이다.
-- mit는 **mit sich**라는 전치사구의 일부이며, 여기서 분리된 전철은 **fort**다.
-- **변환 · 동사원형구**: so was mit sich fortnehmen.
-- **변환 · zu부정사구**: so was mit sich fortzunehmen.
-
-#### 5. 두 행에 걸친 einhändigen — [XII연](Lektion9.md#xii)
-
-**본문 · 두 행을 함께 읽기**
-
-소년은 어느 아침 세관원에게 여든한 편의 경구를 건네주었다.
-> Und dem Zöllner händigte der Knabe
-> Eines Morgens einundachtzig Sprüche ein.
-
-- **einhändigen → händigte … ein**. 전철 ein은 다음 행 끝에서 찾아야 한다.
-- der Knabe: 주어 / dem Zöllner: 받는 사람, 3격 / einundachtzig Sprüche: 건네는 것, 4격.
-
-**변환 · Perfekt**
-> Der Knabe hat dem Zöllner eines Morgens einundachtzig Sprüche eingehändigt.
-
-- ein + gehändigt → **eingehändigt**.
-- eines Morgens는 “어느 아침에”라는 시간을 나타내는 2격 표현이다.
-
-#### 6. ge-가 없는 분리동사 abverlangen — [XIII연](Lektion9.md#xiii)
-
-**본문**
-
-그가 현자에게 그 지혜를 내놓으라 요구했으니.
-> Er hat sie ihm abverlangt.
-
-- 원형은 **abverlangen**이며 ab-가 분리되는 전철이다.
-- sie는 앞에서 말한 Weisheit, ihm은 현자를 가리킨다.
-- 기본 동사 verlangen에 비분리 전철 ver-가 있어서 **abverlangt**로 쓴다. **abgeverlangt**로 만들지 않는다.
-
-**변환 · Präsens**
-> Er verlangt sie ihm ab.
-
-- 현재 주절에서 **verlangt … ab**로 분리되는 것을 보면 분리동사임을 확인할 수 있다.
-- **변환 · zu부정사구**: sie ihm abzuverlangen.
-
-#### 7. 비분리동사와 비교 — [V연](Lektion9.md#v), [XIII연](Lektion9.md#xiii)
-
-**본문**
-
-아시겠지요, 단단한 것은 지고 만다는 거지요.
-> Du verstehst, das Harte unterliegt.“
-
-- **unterliegen**은 “패배하다”라는 뜻의 비분리동사다. **liegt … unter**로 떼지 않는다.
-- 이 본문의 “패배하다”라는 뜻에서는 **unterliegt / ist unterlegen / zu unterliegen**으로 익힌다. 의미에 따라 완료 조동사가 달라질 수 있다. [참고: Duden — unterliegen](https://www.duden.de/rechtschreibung/unterliegen_unterlegen)
-
-**본문**
-
-현자의 지혜는 먼저 그에게서 끌어내야 하는 것이니.
-> Denn man muss dem Weisen seine Weisheit erst entreißen.
-
-- **entreißen**의 ent-는 비분리 전철이다. 과거분사는 **entrissen**, zu부정사는 **zu entreißen**이다.
-- 이 원문에서는 müssen 뒤의 동사원형이므로 **zu 없이 entreißen**을 쓴다.
-- **jemandem etwas entreißen**: 누군가에게서 무엇을 빼앗다. dem Weisen은 3격, seine Weisheit는 4격이다.
-
-### 확인 포인트
-
-- **떨어진 전철을 끝까지 찾는다.** 시에서는 händigte … ein처럼 서로 다른 행에 놓일 수 있다.
-- **붙어 있다고 비분리동사는 아니다.** 종속절의 einschlug, 과거분사 eingehändigt는 분리동사의 활용형이다.
-- **ge- 유무만으로 판정하지 않는다.** abverlangt는 ge-가 없어도 분리동사다.
-- **zu의 위치를 구별한다.** aufzuschreiben / abzuverlangen은 안쪽, zu entreißen / zu unterliegen은 바깥쪽이다.
+| [**um**kehren](https://de.wiktionary.org/wiki/umkehren) · 분리 | lässt sich nicht **um**kehren | **um**gekehrt | **um**zukehren | 시간을 되돌리다 · [Lektion 7, 6절](Lektion7.md#6) |
+| sich [wieder**ho**len](https://de.wiktionary.org/wiki/wiederholen) · 비분리 | wieder**holt** sich | wieder**holt** | sich zu wieder**ho**len | 반복되다 · [Lektion 7, 7절](Lektion7.md#7) |
+| [über**zeu**gen](https://de.wiktionary.org/wiki/überzeugen) · 비분리 | zu über**zeu**gen | über**zeugt** | zu über**zeu**gen | 설득하다 · [Lektion 8, 1절](Lektion8.md#1) |
+| [über**flu**ten](https://de.wiktionary.org/wiki/überfluten) · 비분리 | werden … über**flu**tet | über**flu**tet | zu über**flu**ten | 넘쳐 나게 하다·뒤덮다 · [Lektion 8, 2절](Lektion8.md#2) |
+| [unter**füt**tern](https://de.wiktionary.org/wiki/unterfüttern) · 비분리 | unter**füt**tert werden | unter**füt**tert | zu unter**füt**tern | 정보로 뒷받침하다 · [Lektion 8, 5절](Lektion8.md#5) |
+| [unter**lie**gen](https://de.wiktionary.org/wiki/unterliegen) · 비분리 | unter**liegt** | unter**le**gen | zu unter**lie**gen | 패배하다 · [Lektion 9, V연](Lektion9.md#v) |

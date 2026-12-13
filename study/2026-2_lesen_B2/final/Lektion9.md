@@ -193,10 +193,10 @@
 소년은 세관원에게 건네주었다
 > Und dem Zöllner händigte der Knabe
 
-어느 아침, 여든한 편의 경구를.
+어느 아침, 여든한 편의 격언을.
 > Eines Morgens einundachtzig Sprüche ein.
 
-그리고 길 떠날 때 받은 작은 선물에 감사하며
+그리고 길 떠날 때 받은 작은 노잣거리에 감사하며
 > Und mit Dank für eine kleine Reisegabe
 
 그들은 그 소나무를 돌아 바윗길로 들어섰다.
