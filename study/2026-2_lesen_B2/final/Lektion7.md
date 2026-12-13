@@ -64,7 +64,7 @@ Bezeichnenderweise heißt es im Volksmund „er hat schlecht gefrühstückt“, 
 ## 4.
 
 So mag man denn einwenden, man müsse zwar essen, aber nicht unbedingt frühstücken, um zu sein.
-> 그러니 누군가는 존재하려면 먹기는 해야겠지만 반드시 아침을 먹을 필요는 없다고 반박할 수 있겠다.
+> 그러니 누군가는 존재하려면 물론 먹기는 해야겠지만 반드시 아침을 먹을 필요는 없다고 반박할 수 있겠다.
 
 Doch festhalten lässt sich die Einsicht: Ich frühstücke gut, also bin ich glücklich.
 > 그러나 이 통찰만은 분명히 해 둘 수 있다. 나는 아침을 잘 먹는다. 그러므로 행복하다.
@@ -84,7 +84,7 @@ Es ist ein philosophisches Problem.
 > 이것은 철학적인 문제다.
 
 Die Wahl des Getränkes beruht auf unserem Verhältnis zur Zeit.
-> 어떤 음료를 선택하느냐는 우리가 시간과 맺는 관계에 달려 있다.
+> 어떤 음료를 선택하느냐는 우리가 시간과 맺는 관계에 기인한다.
 
 ## 6.
 
@@ -98,7 +98,7 @@ Es gilt, die Gelegenheit beim Schopf zu packen.
 > 기회가 왔을 때 확실히 붙잡아야 한다.
 
 Es ist, als mache die Zeit einen Sprung nach vorn.
-> 마치 시간이 앞으로 한 번 도약하는 것과 같다.
+> 마치 시간이 앞으로 한 단계 도약하는 것과 같다.
 
 Wie alle großen Entdeckungen ist auch die des Kaffees nicht das Ergebnis eines langwierigen Probierens, sondern einer plötzlichen Eingebung.
 > 다른 모든 위대한 발견과 마찬가지로 커피의 발견도 오랜 시행착오의 결과가 아니라 갑작스러운 영감의 산물이다.
@@ -139,13 +139,13 @@ Der heutige Tag kehrt nie zurück.
 ## 7.
 
 Die Tasse Tee am Morgen dagegen ist ein Ritual.
-> 반면 아침의 차 한 잔은 하나의 의식이다.
+> 반면에 아침의 차 한 잔은 하나의 의식이다.
 
 Sie feiert den Kreislauf der Zeit.
 > 그 의식은 시간의 순환을 기린다.
 
 (...) In der Philosophie des Frühstücks steht der Tee für die Ordnung, die sich im Kreislauf der Zeit ausdrückt.
-> (중략) 아침 식사의 철학에서 차는 시간의 순환 속에 드러나는 질서를 상징한다.
+> (중략) 아침 식사의 철학에서 차는 시간의 순환 속에 드러나는 질서를 나타낸다.
 
 Für Platon ahmt die zyklische Zeit die Ewigkeit Gottes nach.
 > 플라톤에게 순환하는 시간은 신의 영원성을 모방하는 것이다.
@@ -186,5 +186,9 @@ Alles ist gut.
 Also besteht kein Grund zur Eile.
 > 그러니 서두를 이유가 없다.
 
+-----------------
+
 (Nach: Udo Marquardt, Spaziergänge mit Sokrates. Große Denker und die kleinen Dinge des Lebens. München 2000, S. 83–87)
 > 우도 마르크바르트, 『소크라테스와 함께하는 산책: 위대한 사상가들과 일상의 작은 것들』, 뮌헨, 2000년, 83–87쪽을 바탕으로.
+
+-----------------
