@@ -262,3 +262,127 @@
 | fällig | (지불·납부) 기한이 된, 만기가 된 |
 
 # 문장 단위
+
+## 1. 과제 어휘
+
+1. Wir bauen Tomaten im Garten an. → 우리는 정원에서 토마토를 재배합니다.
+2. Heute donnert es. → 오늘은 천둥이 칩니다.
+3. Der Anwalt hilft mir. → 그 변호사가 저를 도와줍니다.
+4. Die Frau rettet das Kind. → 그 여자가 아이를 구합니다.
+5. Ich schreibe meinen Lebenslauf. → 저는 제 이력서를 씁니다.
+6. Die Arbeiter streiken heute. → 근로자들이 오늘 파업합니다.
+7. Mein Lohn ist zu niedrig. → 제 임금은 너무 낮습니다.
+8. Heute vertrete ich meinen Kollegen. → 오늘은 제가 제 동료를 대신합니다.
+9. Der Geldautomat ist neben der Bank. → 현금 자동 입출금기는 은행 옆에 있습니다.
+10. Ich hebe 50 Euro ab. → 저는 50유로를 인출합니다.
+
+## 2. 어휘 책
+- Ich arbeite als Kaufmann.
+- Ich arbeite für eine Firma.
+- Ich arbeite für 2000 Euro im Monat.
+- Ich arbeite mit netten Kollegen.
+- Ich arbeite mit dem Computer.
+- Ich arbeite bei einer Firma.
+- Ich arbeite bei Hamburg.
+- Ich arbeite in Hamburg.
+- Ich arbeite in einem Team.
+- Ich arbeite in einer Firma.
+- Wenn man nicht pünktlich kommt, hat man Verspätung.
+- Wenn man einen Job sucht, schreibt man eine Bewerbung.
+- Bevor man eine Ausbildung anfängt, macht man häufig ein Praktikum.
+- Ein anderes Wort für Arbeitsplatz lautet Stelle.
+- Und was sind Sie von Beruf?
+- Einen neuen Arbeitsplatz kann man finden, wenn man die Anzeigen in der Zeitung.
+- Das Geld, das man monatlich für seine Arbeit bekommt, nennt man Gehalt.
+- Der Wissenschftler arbeitet in der Forschung.
+- Die Malerin arbeitet im Handwerk.
+- Die Kauffrau arbeitet im Handel.
+- Der Kellner arbeitet in der Gastronomie.
+- Die Krankenschwester arbeitet in der Pflege.
+- Die Bewerbung besteht aus mehreren Teilen.
+- Das Anschreiben ist der Brief, den Sie dem zukünftigen Arbeitgeber schreiben. 
+- Sie begründen darin, warum Sie sich für die Stelle interessieren.
+- Der Lebenslauf ist nomalerweise tabellarisch.
+- Zuerst schreiben Sie Ihre persönlichen Daten, dann listen Sie Ihre Arbeitserfahrung auf, mit Jahreszahlen und den Namen der Unternahmen.
+- Anschließend folgen die Angaben zur Ihrer Schulbildung, ebenfalls mit Jahreszahlen und den Namen der Schulen.
+- Auch zusätzliche Qualifikationen, die Sie besitzen, nenne Sie hier.
+- Außerdem gehören zu einer vollständigen Bewerbung noch Schul - und Arbeitszeugnisse.
+- die Stärke, die Schwäche
+- die Absage, die Zusage
+- die Vollzeitbeschäftigung, der Teilzeitjob
+- der 450 Euro Job, die Festanstellung 
+- der Arbeitgeber, der Arbeitnehmer
+- Liebe Suse, gerade komme ich vom Vorstellungsgespräch.
+- Ich glaube, es ist ganz gut gelaufen.
+- Zuerst haben sie mich nach meiner Arbeitserfahrung gefragt.
+- Das war kein Problem, weil ich ja schon jährige Berufspraxis habe.
+- Aber die Frage nach meinen Stärken und Schwächen fand ich nicht so einfach.
+- Ich habe gesagt, dass ich gut im Team arbeiten kann und sehr pünktlich und zuverlässig bin.
+- Als Schwäche habe ich angegeben, dass ich nicht so flexibel bin wie andere Leute.
+- Ich mag es, wenn ich genau weiß, wie ich meine Arbeit machen muss.
+- Meinst du, das war ok?
+- Sie haben gesagt, sie melden sich bei mir.
+- einen ausländischen Abschluss, anerkennen lassen.
+- Arbeitszeugnisse und andere Dokumente, übersetzen lassen.
+- eine Arbeitserlaubnis, beantragen
+- Qualifikationen oder Abschlüsse, nachholen.
+- Sprachkenntnisse, für einen Arbeitsplatz bekommen.
+- ein kontretes Angebot, auf einem bestimmten Niveau nachweisen.
+- Eine wichtige Voraussetzung für einen einfachen Zugang zum Arbeitsmarkt ist eine anerkannte Qualifikation.
+- Für die Anerkennung aufländischer Schul- und Berufsabschlüsse sind unterschiedliche Stellen zuständig.
+- Vor dem Beginn der Arbeitssuche ist die Teilnahme an eienr Berufsberatung zu empfehlen.
+- Bei der Stellensuche und bei der Bewerbung können Sie ebenfalls Unterstützung von professionellen Beratern erhalten.
+- In einigen Fällen ist eine Zustimmung der Arbeitsagentur erforderlich, wenn Sie ein kontretes Arbetsangebot haben.
+- Wenn man in Deutschland eine gute Stelle finden möchte, ist es wichtig, sich vorher zu qualifizieren.
+- Am besten ist es, wenn man ein Studium oder eine Ausbildung abgeschlossen hat.
+- An unterschiedlichen Stellen kann man seine Zeugnisse arnerkennen lassen.
+- Bevor man Arbeit sucht, sollte man sich beraten lassen.
+- Auch bei der Bewerbung Unterstützen Berater und Beraterinnen.
+- Manchmal muss die Arbeitsagentur einem Arbeitsangebot zustimmen, bevor man anfangen kann zu arbeiten.
+- Frau Müller ist die Chefin (die Leiterin).
+- Ich zeige Ihnen erst einmal die Firma (der Betrieb).
+- Ich habe mein Gehalt (Lohn) noch nicht bekommen.
+- Haben Sie mir alle Dokumente (Unterlagen) geschikt, um die ich Sie gebeten hatte?
+- Hier müssen Sie noch einige Informationen (Angaben) ergänzen.
+- Das Unternehmen kann dem Arbeitgeber innerhalb einer bestimmten Zeit (Frist) kündigen.
+- Die Arbeitsvertäge bearbeite ich nicht. 
+- Dafür ist die Personalabteilung zuständig.
+- Die Urlaubsplannung gehört zum Aufgabenbereich der Abteilungsleitung.
+- Für rechtliche Fragen sind unsere Unternehmensanwälte zuständig.
+- Als Beauftragter für Arbeitssicherheit bin ich dafür verantworlich, dass die Notausgänge frei sind.
+- Als Leiterin der Technikabteilung möchte ich Sie darauf hinweisen, dass der Strom heute für eine Stunde abgeschaltet werden muss.
+- der Unternehmer, der Selbstständige
+- die Entlassung, die Kündigung
+- das Arbeitsverhältnis, die Anstellung
+- die Teilzeitarbeit, die Halbtagsbeschäftigung
+- die Vollzeitarbeit, der Ganztagsjob
+- Das Arbeitsverhältnis endet zum 30.9.
+- Das Unternehmen hat nicht genug Aufträge und muss Personal entlassen.
+- Der Betrieb kann zurzeit keine neuen Mitarbeiter einstellen.
+- Der Arbeitsvertrag wird nicht verlängert, da der Arbeitnehmer die Bedingungen nicht erfüllt hat.
+- Der Arbeitgeber muss Ihnen ein Arbeitszeugnis ausstellen.
+- Leider haben Sie die Frist versäumt.
+- Ich habe diesen Monat zehn Überstunden gemacht.
+- Zurzeit mache ich eine einjährige Forbildung im Computerbereich.
+- Als Arbeitnehmer hat man Anspruch auf Bezahlung.
+- Außerdem hat man ein Recht auf mindestens 24 Urlaubstage.
+- Der gesetzliche Mindestlohn gibt an, wie viel man pro Stunde mindestens verdienen muss.
+- Wenn man länger in einem Betrieb arbeitet, bekommt man regelmäßig eine Gehaltserhöhung.
+- ein Computerprogramm installieren.
+- Daten auf dem Computer sichern.
+- Mahlzeiten zubereiten.
+- eine Schulklasse unterrichten.
+- ein Buch veröffentlichen.
+- Fehler oder Daten analysieren.
+- Wenn ein Unternehmen mindestens fünf Arbeitnehmer hat, haben diese das Recht, einen Betriebsrat zu wählen, der ihre Interessen vertritt.
+- Die Gewerkschaft vertritt ebenfalls die Interessen der Arbeitnehmer.
+- Bei einem Streik gehen die Angestellten an einem normalen Werktag nicht zur Arbeit.
+- Sie stellen Forderungen an die Arbeitgeber, um ihre Arbeitsbedingungen zu verbessern.
+- Häufig werden kürzere Arbeitszeiten oder höhere Löhne verlangt.
+- Wenn die Arbeitgeber den Forderungen zustimmen, war der Streik erfolgreich.
+- der Streik, streiken
+- die Forgerung, forgern
+- die Wahl, wählen
+- die Zustimmung, zustimmen
+
+## 3. 문법 책
