@@ -267,13 +267,13 @@
 
 1. Wir bauen Tomaten im Garten an. → 우리는 정원에서 토마토를 재배합니다.
 2. Heute donnert es. → 오늘은 천둥이 칩니다.
-3. Der Anwalt hilft mir. → 그 변호사가 저를 도와줍니다.
+3. **Der Anwalt** hilft mir. → 그 변호사가 저를 도와줍니다.
 4. Die Frau rettet das Kind. → 그 여자가 아이를 구합니다.
-5. Ich schreibe meinen Lebenslauf. → 저는 제 이력서를 씁니다.
+5. Ich schreibe meinen **Lebenslauf (m.)**. → 저는 제 이력서를 씁니다.
 6. Die Arbeiter streiken heute. → 근로자들이 오늘 파업합니다.
-7. Mein Lohn ist zu niedrig. → 제 임금은 너무 낮습니다.
+7. Mein **Lohn (m.)** ist zu niedrig. → 제 임금은 너무 낮습니다.
 8. Heute vertrete ich meinen Kollegen. → 오늘은 제가 제 동료를 대신합니다.
-9. Der Geldautomat ist neben der Bank. → 현금 자동 입출금기는 은행 옆에 있습니다.
+9. **Der Geldautomat** ist neben der Bank. → 현금 자동 입출금기는 은행 옆에 있습니다.
 10. Ich hebe 50 Euro ab. → 저는 50유로를 인출합니다.
 
 ## 2. 어휘 책
