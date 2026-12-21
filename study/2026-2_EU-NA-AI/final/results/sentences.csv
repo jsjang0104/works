@@ -1,0 +1,585 @@
+﻿작품,언어,단위,시작,끝,원문,①,②,③
+1,ko,1,1,2,Selbst die Sintflut / Dauerte nicht ewig.,2,1,0
+1,ko,2,3,4,Einmal verrannen / Die schwarzen Gewässer.,2,1,0
+1,ko,3,5,6,"Freilich, wie Wenige / Dauerten länger!",2,0,0
+1,en,1,1,2,Selbst die Sintflut / Dauerte nicht ewig.,2,1,2
+1,en,2,3,4,Einmal verrannen / Die schwarzen Gewässer.,2,1,1
+1,en,3,5,6,"Freilich, wie Wenige / Dauerten länger!",2,0,1
+2,ko,1,1,1,Das kleine Haus unter Bäumen am See.,2,2,2
+2,ko,2,2,2,Vom Dach steigt Rauch.,2,2,2
+2,ko,3,3,5,"Fehlte er / Wie trostlos dann wären / Haus, Bäume und See",2,0,0
+2,en,1,1,1,Das kleine Haus unter Bäumen am See.,2,2,2
+2,en,2,2,2,Vom Dach steigt Rauch.,2,2,2
+2,en,3,3,5,"Fehlte er / Wie trostlos dann wären / Haus, Bäume und See",2,0,0
+3,ko,1,1,2,In der Frühe / Sind die Tannen kupfern.,2,1,1
+3,ko,2,3,6,So sah ich sie / Vor einem halben Jahrhundert / Vor zwei Weltkriegen / Mit jungen Augen.,2,1,1
+3,en,1,1,2,In der Frühe / Sind die Tannen kupfern.,2,1,1
+3,en,2,3,6,So sah ich sie / Vor einem halben Jahrhundert / Vor zwei Weltkriegen / Mit jungen Augen.,2,1,2
+4,ko,1,1,1,Hoch über dem See fliegt ein Bomber.,2,2,2
+4,ko,2,2,3,"Von den Ruderbooten auf / Schauen Kinder, Frauen, ein Greis. Von weitem",1,1,1
+4,ko,3,4,5,"Gleichen sie jungen Staren, die Schnäbel aufreißend / Der Nahrung entgegen.",1,0,0
+4,en,1,1,1,Hoch über dem See fliegt ein Bomber.,2,2,2
+4,en,2,2,3,"Von den Ruderbooten auf / Schauen Kinder, Frauen, ein Greis. Von weitem",2,1,1
+4,en,3,4,5,"Gleichen sie jungen Staren, die Schnäbel aufreißend / Der Nahrung entgegen.",2,0,1
+5,ko,1,1,2,"An meiner Wand hängt ein japanisches Holzwerk / Maske eines bösen Dämons, bemalt mit Goldlack.",2,2,2
+5,ko,2,3,5,"Mitfühlend sehe ich / Die geschwollenen Stirnadern, andeutend / Wie anstrengend es ist, böse zu sein.",1,2,1
+5,en,1,1,2,"An meiner Wand hängt ein japanisches Holzwerk / Maske eines bösen Dämons, bemalt mit Goldlack.",1,1,2
+5,en,2,3,5,"Mitfühlend sehe ich / Die geschwollenen Stirnadern, andeutend / Wie anstrengend es ist, böse zu sein.",2,2,2
+6,ko,1,1,1,Ich sitze am Straßenhang.,2,2,2
+6,ko,2,2,2,Der Fahrer wechselt das Rad.,2,2,1
+6,ko,3,3,3,"Ich bin nicht gern, wo ich herkomme.",2,1,2
+6,ko,4,4,4,"Ich bin nicht gern, wo ich hinfahre.",2,1,2
+6,ko,5,5,6,Warum sehe ich den Radwechsel / mit Ungeduld?,2,0,1
+6,en,1,1,1,Ich sitze am Straßenhang.,2,2,2
+6,en,2,2,2,Der Fahrer wechselt das Rad.,2,2,2
+6,en,3,3,3,"Ich bin nicht gern, wo ich herkomme.",2,2,2
+6,en,4,4,4,"Ich bin nicht gern, wo ich hinfahre.",2,2,2
+6,en,5,5,6,Warum sehe ich den Radwechsel / mit Ungeduld?,2,0,2
+7,ko,1,1,2,Im Traum heute Nacht / Sah ich einen großen Sturm.,2,0,0
+7,ko,2,3,5,"Im Baugerüst griff er / Den Bauschragen riß er / Den Eisernen, abwärts.",1,0,0
+7,ko,3,6,7,Doch was da aus Holz war / Bog sich und blieb.,2,0,1
+7,en,1,1,2,Im Traum heute Nacht / Sah ich einen großen Sturm.,2,2,1
+7,en,2,3,5,"Im Baugerüst griff er / Den Bauschragen riß er / Den Eisernen, abwärts.",1,1,1
+7,en,3,6,7,Doch was da aus Holz war / Bog sich und blieb.,2,1,1
+8,ko,1,1,2,Im Traum stand ich auf einem Bau. Ich war / Ein Maurer. In der Hand,2,2,1
+8,ko,2,3,3,Hielt ich eine Kelle. Aber als ich mich bückte,1,1,1
+8,ko,3,4,6,"Nach dem Mörtel, fiel ein Schuß / Der riß mir von meiner Kelle / Das halbe Eisen.",1,0,0
+8,en,1,1,2,Im Traum stand ich auf einem Bau. Ich war / Ein Maurer. In der Hand,2,2,1
+8,en,2,3,3,Hielt ich eine Kelle. Aber als ich mich bückte,2,1,1
+8,en,3,4,6,"Nach dem Mörtel, fiel ein Schuß / Der riß mir von meiner Kelle / Das halbe Eisen.",2,0,0
+9,ko,1,1,2,Schweißtriefend bückt er sich / Nach dem dürren Reisig. Die Stechmücken,2,1,1
+9,ko,2,3,3,Verjagt er durch Kopfschütteln. Zwischen den Knieen,2,0,1
+9,ko,3,4,4,Bündelt er mühsam das Brennholz. Ächzend,2,2,2
+9,ko,4,5,6,"Richtet er sich auf, streckt die Hand hoch, zu spüren / Ob es regnet. Die Hand hoch",2,1,0
+9,ko,5,7,7,Der gefürchtete S.S. Mann.,2,1,2
+9,en,1,1,2,Schweißtriefend bückt er sich / Nach dem dürren Reisig. Die Stechmücken,1,0,1
+9,en,2,3,3,Verjagt er durch Kopfschütteln. Zwischen den Knieen,2,1,2
+9,en,3,4,4,Bündelt er mühsam das Brennholz. Ächzend,2,2,2
+9,en,4,5,6,"Richtet er sich auf, streckt die Hand hoch, zu spüren / Ob es regnet. Die Hand hoch",2,1,1
+9,en,5,7,7,Der gefürchtete S.S. Mann.,2,2,2
+10,ko,1,1,2,"Die Silberpappel, eine ortsbekannte Schönheit / Heut eine alte Vettel. Der See",1,0,0
+10,ko,2,3,3,"Eine Lache Abwaschwasser, nicht rühren!",2,2,2
+10,ko,3,4,4,Die Fuchsien unter dem Löwenmaul billig und eitel.,1,1,1
+10,ko,4,5,5,Warum?,2,2,2
+10,ko,5,6,8,"Heut nacht im Traum sah ich Finger, auf mich deutend / Wie auf einen Aussätzigen. Sie waren zerarbeitet und / Sie waren gebrochen.",1,1,1
+10,ko,6,9,10,Unwissende! schrie ich / Schuldbewusst.,1,1,2
+10,en,1,1,2,"Die Silberpappel, eine ortsbekannte Schönheit / Heut eine alte Vettel. Der See",2,0,2
+10,en,2,3,3,"Eine Lache Abwaschwasser, nicht rühren!",2,2,2
+10,en,3,4,4,Die Fuchsien unter dem Löwenmaul billig und eitel.,1,1,1
+10,en,4,5,5,Warum?,2,2,2
+10,en,5,6,8,"Heut nacht im Traum sah ich Finger, auf mich deutend / Wie auf einen Aussätzigen. Sie waren zerarbeitet und / Sie waren gebrochen.",1,1,1
+10,en,6,9,10,Unwissende! schrie ich / Schuldbewusst.,2,2,2
+11,ko,1,1,2,Wir waren miteinander nicht befreundet / Doch haben wir einander beigewohnt.,1,1,0
+11,ko,2,3,4,Als wir einander in den Armen lagen / War’n wir einander fremder als der Mond.,2,2,2
+11,ko,3,5,6,Und träfen wir uns heute auf dem Markte / Wir könnten uns um ein paar Fische schlagen:,1,0,0
+11,ko,4,7,8,Wir waren miteinander nicht befreundet / Als wir einander in den Armen lagen.,2,0,1
+11,en,1,1,2,Wir waren miteinander nicht befreundet / Doch haben wir einander beigewohnt.,2,1,1
+11,en,2,3,4,Als wir einander in den Armen lagen / War’n wir einander fremder als der Mond.,1,1,2
+11,en,3,5,6,Und träfen wir uns heute auf dem Markte / Wir könnten uns um ein paar Fische schlagen:,2,0,1
+11,en,4,7,8,Wir waren miteinander nicht befreundet / Als wir einander in den Armen lagen.,2,2,2
+12,ko,1,1,4,"Und ich war alt, und ich war jung zu Zeiten / War alt am Morgen und am Abend jung / Und war ein Kind, erinnernd Traurigkeiten / Und war ein Greis ohne Erinnerung.",2,1,1
+12,ko,2,5,6,"War traurig, wann ich jung war / Bin traurig, nun ich alt",2,1,1
+12,ko,3,7,7,"So, wann kann ich mal lustig sein?",2,1,1
+12,ko,4,8,8,Es wäre besser bald.,2,2,2
+12,en,1,1,4,"Und ich war alt, und ich war jung zu Zeiten / War alt am Morgen und am Abend jung / Und war ein Kind, erinnernd Traurigkeiten / Und war ein Greis ohne Erinnerung.",2,1,0
+12,en,2,5,6,"War traurig, wann ich jung war / Bin traurig, nun ich alt",2,1,1
+12,en,3,7,7,"So, wann kann ich mal lustig sein?",2,1,1
+12,en,4,8,8,Es wäre besser bald.,2,2,2
+13,ko,1,1,7,"Nach dem Aufstand des 17. Juni / Ließ der Sekretär des Schriftstellerverbands / In der Stalinallee Flugblätter verteilen / Auf denen zu lesen war, daß das Volk / Das Vertrauen der Regierung verscherzt habe / Und es nur durch verdoppelte Arbeit / zurückerobern könne. Wäre es da",2,0,0
+13,ko,2,8,10,"Nicht doch einfacher, die Regierung / Löste das Volk auf und / Wählte ein anderes?",2,0,0
+13,en,1,1,7,"Nach dem Aufstand des 17. Juni / Ließ der Sekretär des Schriftstellerverbands / In der Stalinallee Flugblätter verteilen / Auf denen zu lesen war, daß das Volk / Das Vertrauen der Regierung verscherzt habe / Und es nur durch verdoppelte Arbeit / zurückerobern könne. Wäre es da",2,0,0
+13,en,2,8,10,"Nicht doch einfacher, die Regierung / Löste das Volk auf und / Wählte ein anderes?",2,0,0
+14,ko,1,1,4,"Am See, tief zwischen Tann und Silberpappel / Beschirmt von Mauer und Gesträuch ein Garten / So weise angelegt mit monatlichen Blumen, / Daß er vom März bis zum Oktober blüht.",1,0,1
+14,ko,2,5,8,"Hier in der Früh, nicht allzu häufig, sitz ich / Und wünsche mir, auch ich mög allezeit / In den verschiedenen Wettern, guten, schlechten / Dies oder jenes Angenehme zeigen.",2,0,0
+14,en,1,1,4,"Am See, tief zwischen Tann und Silberpappel / Beschirmt von Mauer und Gesträuch ein Garten / So weise angelegt mit monatlichen Blumen, / Daß er vom März bis zum Oktober blüht.",2,2,2
+14,en,2,5,8,"Hier in der Früh, nicht allzu häufig, sitz ich / Und wünsche mir, auch ich mög allezeit / In den verschiedenen Wettern, guten, schlechten / Dies oder jenes Angenehme zeigen.",2,1,1
+15,ko,1,1,1,"Die Vaterstadt, wie find ich sie doch?",1,1,1
+15,ko,2,2,3,Folgend den Bomberschwärmen / Komm ich nach Haus.,2,1,1
+15,ko,3,4,5,Wo denn liegt sie? Wo die ungeheueren / Gebirge von Rauch stehn.,2,0,1
+15,ko,4,6,7,Das in den Feuern dort / Ist sie.,2,0,2
+15,ko,5,8,8,"Die Vaterstadt, wie empfängt sie mich wohl?",1,1,2
+15,ko,6,9,9,Vor mir kommen die Bomber. Tödliche Schwärme,2,1,1
+15,ko,7,10,11,Melden euch meine Rückkehr. Feuersbrünste / Gehen dem Sohn voraus.,2,0,1
+15,en,1,1,1,"Die Vaterstadt, wie find ich sie doch?",2,2,2
+15,en,2,2,3,Folgend den Bomberschwärmen / Komm ich nach Haus.,2,2,2
+15,en,3,4,5,Wo denn liegt sie? Wo die ungeheueren / Gebirge von Rauch stehn.,2,2,1
+15,en,4,6,7,Das in den Feuern dort / Ist sie.,2,1,1
+15,en,5,8,8,"Die Vaterstadt, wie empfängt sie mich wohl?",2,2,1
+15,en,6,9,9,Vor mir kommen die Bomber. Tödliche Schwärme,2,1,2
+15,en,7,10,11,Melden euch meine Rückkehr. Feuersbrünste / Gehen dem Sohn voraus.,2,1,1
+16,ko,1,1,1,Laßt Euch nicht verführen!,2,2,2
+16,ko,2,2,2,Es gibt keine Wiederkehr.,2,2,2
+16,ko,3,3,5,"Der Tag steht in den Türen, / ihr könnt schon Nachtwind spüren: / Es kommt kein Morgen mehr.",2,2,1
+16,ko,4,6,6,Laßt Euch nicht betrügen!,2,2,2
+16,ko,5,7,7,Das Leben wenig ist.,2,1,2
+16,ko,6,8,8,Schlürft es in vollen Zügen!,2,2,2
+16,ko,7,9,10,"Es wird Euch nicht genügen, / wenn Ihr es lassen müßt!",2,2,2
+16,ko,8,11,11,Laßt Euch nicht vertrösten!,1,1,1
+16,ko,9,12,12,Ihr habt nicht zu viel Zeit!,2,2,0
+16,ko,10,13,13,Laßt Moder den Erlösten!,0,0,0
+16,ko,11,14,15,Das Leben ist am größten: / Es steht nicht mehr bereit.,1,2,2
+16,ko,12,16,17,Laßt Euch nicht verführen / Zu Fron und Ausgezehr!,2,0,0
+16,ko,13,18,18,Was kann Euch Angst noch rühren?,2,2,2
+16,ko,14,19,20,Ihr sterbt mit allen Tieren / und es kommt nichts nachher.,2,1,2
+16,en,1,1,1,Laßt Euch nicht verführen!,2,2,2
+16,en,2,2,2,Es gibt keine Wiederkehr.,2,2,2
+16,en,3,3,5,"Der Tag steht in den Türen, / ihr könnt schon Nachtwind spüren: / Es kommt kein Morgen mehr.",2,2,2
+16,en,4,6,6,Laßt Euch nicht betrügen!,2,2,2
+16,en,5,7,7,Das Leben wenig ist.,2,2,2
+16,en,6,8,8,Schlürft es in vollen Zügen!,2,2,2
+16,en,7,9,10,"Es wird Euch nicht genügen, / wenn Ihr es lassen müßt!",2,1,2
+16,en,8,11,11,Laßt Euch nicht vertrösten!,1,1,2
+16,en,9,12,12,Ihr habt nicht zu viel Zeit!,2,2,2
+16,en,10,13,13,Laßt Moder den Erlösten!,0,0,0
+16,en,11,14,15,Das Leben ist am größten: / Es steht nicht mehr bereit.,2,2,2
+16,en,12,16,17,Laßt Euch nicht verführen / Zu Fron und Ausgezehr!,2,0,1
+16,en,13,18,18,Was kann Euch Angst noch rühren?,2,2,2
+16,en,14,19,20,Ihr sterbt mit allen Tieren / und es kommt nichts nachher.,2,2,2
+17,ko,1,1,4,"Lange bevor / Wir uns stürzten auf Erdöl, Eisen und Ammoniak / Gab es in jedem Jahr / Die Zeit der unaufhaltsam und heftig grünenden Bäume",0,0,1
+17,ko,2,5,9,Wir alle erinnern uns / Verlängerter Tage / Helleren Himmels / Änderung der Luft / Des gewiß kommenden Frühjahrs.,0,1,2
+17,ko,3,10,14,Noch lesen wir in Büchern / Von dieser gefeierten Jahreszeit / Und doch sind schon lange / Nicht mehr gesichtet worden über unseren Städten / Die berühmten Schwärme der Vögel.,0,1,0
+17,ko,4,15,16,Am ehesten noch sitzend in Eisenbahnen / Fällt dem Volk das Frühjahr auf.,0,0,0
+17,ko,5,17,18,Die Ebenen zeigen es / In alter Deutlichkeit.,0,1,2
+17,ko,6,19,22,In großer Höhe freilich / Scheinen Stürme zu gehen: / Sie berühren nur mehr / Unsere Antennen.,0,0,1
+17,en,1,1,4,"Lange bevor / Wir uns stürzten auf Erdöl, Eisen und Ammoniak / Gab es in jedem Jahr / Die Zeit der unaufhaltsam und heftig grünenden Bäume",2,1,1
+17,en,2,5,9,Wir alle erinnern uns / Verlängerter Tage / Helleren Himmels / Änderung der Luft / Des gewiß kommenden Frühjahrs.,2,1,1
+17,en,3,10,14,Noch lesen wir in Büchern / Von dieser gefeierten Jahreszeit / Und doch sind schon lange / Nicht mehr gesichtet worden über unseren Städten / Die berühmten Schwärme der Vögel.,2,1,1
+17,en,4,15,16,Am ehesten noch sitzend in Eisenbahnen / Fällt dem Volk das Frühjahr auf.,2,0,0
+17,en,5,17,18,Die Ebenen zeigen es / In alter Deutlichkeit.,2,0,2
+17,en,6,19,22,In großer Höhe freilich / Scheinen Stürme zu gehen: / Sie berühren nur mehr / Unsere Antennen.,2,1,1
+18,ko,1,1,2,"Des Morgens nüchterner Abschied, eine Frau / Kühl zwischen Tür und Angel, kühl besehn.",1,1,1
+18,ko,2,3,4,Da sah ich: eine Strähn in ihrem Haar war grau / Ich konnt mich nicht entschließen mehr zu gehn.,2,0,1
+18,ko,3,5,8,"Stumm nahm ich ihre Brust, und als sie fragte / Warum ich, Nachtgast, nach Verlauf der Nacht / Nicht gehen wolle, denn so war's gedacht / Sah ich sie unumwunden an und sagte:",2,0,1
+18,ko,4,9,9,"Ist's nur noch eine Nacht, will ich noch bleiben",2,2,0
+18,ko,5,10,11,Doch nütze deine Zeit; das ist das Schlimme / Daß du so zwischen Tür und Angel stehst,2,1,0
+18,ko,6,12,13,"Und laß uns die Gespräche rascher treiben / Denn wir vergaßen ganz, daß du vergehst.",2,1,1
+18,ko,7,14,14,Und es verschlug Begierde mir die Stimme.,2,2,2
+18,en,1,1,2,"Des Morgens nüchterner Abschied, eine Frau / Kühl zwischen Tür und Angel, kühl besehn.",2,1,2
+18,en,2,3,4,Da sah ich: eine Strähn in ihrem Haar war grau / Ich konnt mich nicht entschließen mehr zu gehn.,2,2,2
+18,en,3,5,8,"Stumm nahm ich ihre Brust, und als sie fragte / Warum ich, Nachtgast, nach Verlauf der Nacht / Nicht gehen wolle, denn so war's gedacht / Sah ich sie unumwunden an und sagte:",2,1,1
+18,en,4,9,9,"Ist's nur noch eine Nacht, will ich noch bleiben",2,1,2
+18,en,5,10,11,Doch nütze deine Zeit; das ist das Schlimme / Daß du so zwischen Tür und Angel stehst,2,1,1
+18,en,6,12,13,"Und laß uns die Gespräche rascher treiben / Denn wir vergaßen ganz, daß du vergehst.",2,2,2
+18,en,7,14,14,Und es verschlug Begierde mir die Stimme.,2,2,0
+19,ko,1,1,3,Ich weiß doch: nur der Glückliche / Ist beliebt. Seine Stimme / Hört man gern. Sein Gesicht ist schön.,2,1,0
+19,ko,2,4,7,"Der verkrüppelte Baum im Hof / Zeigt auf den schlechten Boden, aber / Die Vorübergehenden schimpfen ihn einen Krüppel / Doch mit Recht.",2,2,2
+19,ko,3,8,10,Die grünen Boote und die lustigen Segel des Sundes / Sehe ich nicht. Von allem / Sehe ich nur der Fischer rissiges Garnnetz.,1,1,0
+19,ko,4,11,12,Warum rede ich nur davon / Daß die vierzigjährige Häuslerin gekrümmt geht?,1,1,0
+19,ko,5,13,14,Die Brüste der Mädchen / Sind warm wie ehedem.,2,2,2
+19,ko,6,15,16,In meinem Lied ein Reim / Käme mir fast vor wie Übermut.,2,1,1
+19,ko,7,17,19,In mir streiten sich / Die Begeisterung über den blühenden Apfelbaum / Und das Entsetzen über die Reden des Anstreichers.,2,0,0
+19,ko,8,20,21,Aber nur das zweite / Drängt mich zum Schreibtisch.,2,0,1
+19,en,1,1,3,Ich weiß doch: nur der Glückliche / Ist beliebt. Seine Stimme / Hört man gern. Sein Gesicht ist schön.,2,1,2
+19,en,2,4,7,"Der verkrüppelte Baum im Hof / Zeigt auf den schlechten Boden, aber / Die Vorübergehenden schimpfen ihn einen Krüppel / Doch mit Recht.",2,1,2
+19,en,3,8,10,Die grünen Boote und die lustigen Segel des Sundes / Sehe ich nicht. Von allem / Sehe ich nur der Fischer rissiges Garnnetz.,2,1,1
+19,en,4,11,12,Warum rede ich nur davon / Daß die vierzigjährige Häuslerin gekrümmt geht?,1,1,1
+19,en,5,13,14,Die Brüste der Mädchen / Sind warm wie ehedem.,2,2,2
+19,en,6,15,16,In meinem Lied ein Reim / Käme mir fast vor wie Übermut.,2,2,2
+19,en,7,17,19,In mir streiten sich / Die Begeisterung über den blühenden Apfelbaum / Und das Entsetzen über die Reden des Anstreichers.,2,2,1
+19,en,8,20,21,Aber nur das zweite / Drängt mich zum Schreibtisch.,2,2,2
+20,ko,1,1,1,"Ich habe gehört, ihr wollt nichts lernen",2,0,2
+20,ko,2,2,2,Daraus entnehme ich: ihr seid Millionäre.,2,0,0
+20,ko,3,3,4,Eure Zukunft ist gesichert – sie liegt / Vor euch im Licht. Eure Eltern,2,1,1
+20,ko,4,5,6,"Haben dafür gesorgt, daß eure Füße / An keinen Stein stoßen. Da mußt du",2,0,0
+20,ko,5,7,8,Nichts lernen. So wie du bist / Kannst du bleiben.,2,1,0
+20,ko,6,9,12,"Sollte es dann noch Schwierigkeiten geben, da doch die Zeiten / Wie ich gehört habe, unsicher sind / Hast du deine Führer, die dir genau sagen / Was du zu machen hast, damit es euch gut geht",2,1,1
+20,ko,7,13,16,"Sie haben nachgelesen bei denen / Welche die Wahrheiten wissen / Die für alle Zeiten Gültigkeit haben / Und die Rezepte, die immer helfen.",1,1,1
+20,ko,8,17,18,Wo so viele für dich sind / Brauchst du keinen Finger zu rühren.,2,1,1
+20,ko,9,19,20,"Freilich, wenn es anders wäre / Müßtest du lernen",2,0,0
+20,en,1,1,1,"Ich habe gehört, ihr wollt nichts lernen",2,2,2
+20,en,2,2,2,Daraus entnehme ich: ihr seid Millionäre.,2,2,2
+20,en,3,3,4,Eure Zukunft ist gesichert – sie liegt / Vor euch im Licht. Eure Eltern,2,2,2
+20,en,4,5,6,"Haben dafür gesorgt, daß eure Füße / An keinen Stein stoßen. Da mußt du",2,1,1
+20,en,5,7,8,Nichts lernen. So wie du bist / Kannst du bleiben.,2,1,1
+20,en,6,9,12,"Sollte es dann noch Schwierigkeiten geben, da doch die Zeiten / Wie ich gehört habe, unsicher sind / Hast du deine Führer, die dir genau sagen / Was du zu machen hast, damit es euch gut geht",2,1,1
+20,en,7,13,16,"Sie haben nachgelesen bei denen / Welche die Wahrheiten wissen / Die für alle Zeiten Gültigkeit haben / Und die Rezepte, die immer helfen.",2,1,1
+20,en,8,17,18,Wo so viele für dich sind / Brauchst du keinen Finger zu rühren.,2,2,2
+20,en,9,19,20,"Freilich, wenn es anders wäre / Müßtest du lernen",2,1,0
+21,ko,1,1,1,Das Unrecht geht heute einher mit sicherem Schritt.,2,2,2
+21,ko,2,2,2,Die Unterdrücker richten sich ein auf zehntausend Jahre.,2,2,2
+21,ko,3,3,3,"Die Gewalt versichert: So, wie es ist, bleibt es.",2,2,2
+21,ko,4,4,4,Keine Stimme ertönt außer der Stimme der Herrschenden.,2,0,1
+21,ko,5,5,6,Und auf den Märkten sagt die Ausbeutung laut: / Jetzt beginne ich erst.,2,2,2
+21,ko,6,7,8,"Aber von den Unterdrückten sagen viele jetzt: / Was wir wollen, geht niemals.",2,1,2
+21,ko,7,9,9,"Wer noch lebt, sage nicht: niemals!",2,2,2
+21,ko,8,10,10,Das Sichere ist nicht sicher.,2,1,2
+21,ko,9,11,11,"So, wie es ist, bleibt es nicht.",2,1,0
+21,ko,10,12,13,"Wenn die Herrschenden gesprochen haben, / Werden die Beherrschten sprechen.",2,1,2
+21,ko,11,14,14,Wer wagt zu sagen: niemals?,2,2,2
+21,ko,12,15,15,"An wem liegt es, wenn die Unterdrückung bleibt? An uns.",2,2,1
+21,ko,13,16,17,"An wem liegt es, wenn sie zerbrochen wird? / Ebenfalls an uns.",2,0,2
+21,ko,14,18,18,"Wer niedergeschlagen wird, der erhebe sich!",2,1,2
+21,ko,15,19,19,"Wer verloren ist, kämpfe!",1,0,2
+21,ko,16,20,20,"Wer seine Lage erkannt hat, wie soll der aufzuhalten sein?",2,1,1
+21,ko,17,21,22,"Denn die Besiegten von heute sind die Sieger von morgen, / Und aus Niemals wird: Heute noch!",2,2,0
+21,en,1,1,1,Das Unrecht geht heute einher mit sicherem Schritt.,2,2,2
+21,en,2,2,2,Die Unterdrücker richten sich ein auf zehntausend Jahre.,2,2,0
+21,en,3,3,3,"Die Gewalt versichert: So, wie es ist, bleibt es.",2,2,2
+21,en,4,4,4,Keine Stimme ertönt außer der Stimme der Herrschenden.,2,2,2
+21,en,5,5,6,Und auf den Märkten sagt die Ausbeutung laut: / Jetzt beginne ich erst.,2,2,2
+21,en,6,7,8,"Aber von den Unterdrückten sagen viele jetzt: / Was wir wollen, geht niemals.",2,2,2
+21,en,7,9,9,"Wer noch lebt, sage nicht: niemals!",2,2,2
+21,en,8,10,10,Das Sichere ist nicht sicher.,1,1,1
+21,en,9,11,11,"So, wie es ist, bleibt es nicht.",2,2,2
+21,en,10,12,13,"Wenn die Herrschenden gesprochen haben, / Werden die Beherrschten sprechen.",2,2,0
+21,en,11,14,14,Wer wagt zu sagen: niemals?,2,2,2
+21,en,12,15,15,"An wem liegt es, wenn die Unterdrückung bleibt? An uns.",2,2,1
+21,en,13,16,17,"An wem liegt es, wenn sie zerbrochen wird? / Ebenfalls an uns.",2,1,1
+21,en,14,18,18,"Wer niedergeschlagen wird, der erhebe sich!",2,2,2
+21,en,15,19,19,"Wer verloren ist, kämpfe!",2,2,2
+21,en,16,20,20,"Wer seine Lage erkannt hat, wie soll der aufzuhalten sein?",2,2,0
+21,en,17,21,22,"Denn die Besiegten von heute sind die Sieger von morgen, / Und aus Niemals wird: Heute noch!",2,2,2
+22,ko,1,1,2,Schlage keinen Nagel in die Wand / Wirf den Rock auf den Stuhl.,1,2,2
+22,ko,2,3,3,Warum vorsorgen für vier Tage?,1,2,2
+22,ko,3,4,4,Du kehrst morgen zurück.,2,0,2
+22,ko,4,5,5,Lass den kleinen Baum ohne Wasser.,2,2,2
+22,ko,5,6,6,Wozu noch einen Baum pflanzen?,2,1,2
+22,ko,6,7,8,Bevor er so hoch wie eine Stufe ist / Gehst du fort von hier.,2,0,0
+22,ko,7,9,9,"Zieh die Mütze ins Gesicht, wenn Leute vorbeigehn!",2,2,2
+22,ko,8,10,10,Wozu in fremden Grammatiken blättern?,2,2,2
+22,ko,9,11,12,"Die Nachricht, die dich heimruft / Ist in bekannter Sprache geschrieben.",2,2,1
+22,ko,10,13,17,So wie der Kalk vom Gebälk blättert / (Tue nichts dagegen!) / Wird der Zaun der Gewalt zermorschen / Der an der Grenze aufgerichtet ist / Gegen die Gerechtigkeit.,2,0,1
+22,ko,11,18,19,"Sieh den Nagel in der Wand, den du eingeschlagen hast: / Wann, glaubst du, wirst du zurückkehren?",2,2,2
+22,ko,12,20,20,"Willst du wissen, was du im Innersten glaubst?",2,2,2
+22,ko,13,21,23,Tag um Tag / Arbeitest du an der Befreiung / Sitzend in der Kammer schreibst du.,2,1,1
+22,ko,14,24,24,"Willst du wissen, was du von deiner Arbeit hältst?",2,2,2
+22,ko,15,25,26,Sieh den kleinen Kastanienbaum im Eck des Hofes / zu dem du die Kanne voll Wasser schlepptest!,2,1,0
+22,en,1,1,2,Schlage keinen Nagel in die Wand / Wirf den Rock auf den Stuhl.,2,2,2
+22,en,2,3,3,Warum vorsorgen für vier Tage?,2,2,2
+22,en,3,4,4,Du kehrst morgen zurück.,2,2,2
+22,en,4,5,5,Lass den kleinen Baum ohne Wasser.,2,2,2
+22,en,5,6,6,Wozu noch einen Baum pflanzen?,2,2,0
+22,en,6,7,8,Bevor er so hoch wie eine Stufe ist / Gehst du fort von hier.,2,1,0
+22,en,7,9,9,"Zieh die Mütze ins Gesicht, wenn Leute vorbeigehn!",2,2,2
+22,en,8,10,10,Wozu in fremden Grammatiken blättern?,2,2,2
+22,en,9,11,12,"Die Nachricht, die dich heimruft / Ist in bekannter Sprache geschrieben.",2,2,2
+22,en,10,13,17,So wie der Kalk vom Gebälk blättert / (Tue nichts dagegen!) / Wird der Zaun der Gewalt zermorschen / Der an der Grenze aufgerichtet ist / Gegen die Gerechtigkeit.,1,1,1
+22,en,11,18,19,"Sieh den Nagel in der Wand, den du eingeschlagen hast: / Wann, glaubst du, wirst du zurückkehren?",2,2,2
+22,en,12,20,20,"Willst du wissen, was du im Innersten glaubst?",2,2,2
+22,en,13,21,23,Tag um Tag / Arbeitest du an der Befreiung / Sitzend in der Kammer schreibst du.,2,1,1
+22,en,14,24,24,"Willst du wissen, was du von deiner Arbeit hältst?",2,2,2
+22,en,15,25,26,Sieh den kleinen Kastanienbaum im Eck des Hofes / zu dem du die Kanne voll Wasser schlepptest!,2,2,1
+23,ko,1,1,1,Wer baute das siebentorige Theben?,2,2,2
+23,ko,2,2,2,In den Büchern stehen die Namen von Königen.,2,2,2
+23,ko,3,3,3,Haben die Könige die Felsbrocken herbeigeschleppt?,2,2,2
+23,ko,4,4,6,Und das mehrmals zerstörte Babylon – / Wer baute es so viele Male auf? In welchen Häusern / Des goldstrahlenden Lima wohnten die Bauleute?,2,1,1
+23,ko,5,7,8,"Wohin gingen an dem Abend, wo die Chinesische Mauer fertig war / Die Maurer? Das große Rom",2,1,1
+23,ko,6,9,10,Ist voll von Triumphbögen. Wer errichtete sie? Über wen / Triumphierten die Cäsaren? Hatte das vielbesungene Byzanz,1,0,1
+23,ko,7,11,13,"Nur Paläste für seine Bewohner? Selbst in dem sagenhaften Atlantis / Brüllten in der Nacht, wo das Meer es verschlang / Die Ersaufenden nach ihren Sklaven.",2,0,0
+23,ko,8,14,14,Der junge Alexander eroberte Indien.,2,2,2
+23,ko,9,15,15,Er allein?,2,2,2
+23,ko,10,16,16,Cäsar schlug die Gallier.,1,2,2
+23,ko,11,17,17,Hatte er nicht wenigstens einen Koch bei sich?,2,0,2
+23,ko,12,18,19,"Philipp von Spanien weinte, als seine Flotte / Untergegangen war. Weinte sonst niemand?",2,1,1
+23,ko,13,20,21,Friedrich der Zweite siegte im Siebenjährigen Krieg. Wer / Siegte außer ihm?,2,1,2
+23,ko,14,22,22,Jede Seite ein Sieg.,2,2,2
+23,ko,15,23,23,Wer kochte den Siegesschmaus?,2,2,2
+23,ko,16,24,24,Alle zehn Jahre ein großer Mann.,2,0,0
+23,ko,17,25,25,Wer bezahlte die Spesen?,2,2,2
+23,ko,18,26,26,So viele Berichte.,2,2,2
+23,ko,19,27,27,So viele Fragen.,2,2,2
+23,en,1,1,1,Wer baute das siebentorige Theben?,2,2,2
+23,en,2,2,2,In den Büchern stehen die Namen von Königen.,2,2,2
+23,en,3,3,3,Haben die Könige die Felsbrocken herbeigeschleppt?,2,2,2
+23,en,4,4,6,Und das mehrmals zerstörte Babylon – / Wer baute es so viele Male auf? In welchen Häusern / Des goldstrahlenden Lima wohnten die Bauleute?,2,1,1
+23,en,5,7,8,"Wohin gingen an dem Abend, wo die Chinesische Mauer fertig war / Die Maurer? Das große Rom",2,1,1
+23,en,6,9,10,Ist voll von Triumphbögen. Wer errichtete sie? Über wen / Triumphierten die Cäsaren? Hatte das vielbesungene Byzanz,2,1,1
+23,en,7,11,13,"Nur Paläste für seine Bewohner? Selbst in dem sagenhaften Atlantis / Brüllten in der Nacht, wo das Meer es verschlang / Die Ersaufenden nach ihren Sklaven.",2,0,0
+23,en,8,14,14,Der junge Alexander eroberte Indien.,2,2,2
+23,en,9,15,15,Er allein?,2,2,2
+23,en,10,16,16,Cäsar schlug die Gallier.,2,2,2
+23,en,11,17,17,Hatte er nicht wenigstens einen Koch bei sich?,2,2,2
+23,en,12,18,19,"Philipp von Spanien weinte, als seine Flotte / Untergegangen war. Weinte sonst niemand?",2,1,1
+23,en,13,20,21,Friedrich der Zweite siegte im Siebenjährigen Krieg. Wer / Siegte außer ihm?,2,1,1
+23,en,14,22,22,Jede Seite ein Sieg.,2,2,2
+23,en,15,23,23,Wer kochte den Siegesschmaus?,2,2,2
+23,en,16,24,24,Alle zehn Jahre ein großer Mann.,2,2,2
+23,en,17,25,25,Wer bezahlte die Spesen?,2,2,2
+23,en,18,26,26,So viele Berichte.,2,2,2
+23,en,19,27,27,So viele Fragen.,2,2,2
+24,ko,1,1,2,"Immer fand ich den Namen falsch, den man uns gab: / Emigranten.",2,0,2
+24,ko,2,3,5,"Das heißt doch Auswandrer. Aber wir / Wanderten doch nicht aus, nach freiem Entschluß / Wählend ein andres Land. Wanderten wir doch auch nicht",2,1,1
+24,ko,3,6,7,"Ein in ein Land, dort zu bleiben, womöglich für immer / Sondern wir flohen. Vertriebene sind wir, Verbannte.",2,0,0
+24,ko,4,8,8,"Und kein Heim, ein Exil soll das Land sein, das uns da aufnahm.",2,0,1
+24,ko,5,9,13,"Unruhig sitzen wir so, möglichst nahe den Grenzen / Wartend des Tags der Rückkehr, jede kleinste Veränderung / Jenseits der Grenze beobachtend, jeden Ankömmling / Eifrig befragend, nichts vergessend und nichts aufgebend / Und auch verzeihend nichts, was geschah, nichts verzeihend.",2,1,1
+24,ko,6,14,15,"Ach, die Stille der Sunde täuscht uns nicht! Wir hören die Schreie / Aus ihren Lagern bis hierher. Sind wir doch selber",2,1,1
+24,ko,7,16,17,"Fast wie Gerüchte von Untaten, die da entkamen / Über die Grenzen. Jeder von uns",2,1,1
+24,ko,8,18,19,"Der mit zerrissenen Schuhn durch die Menge geht / Zeugt von der Schande, die jetzt unser Land befleckt.",2,1,1
+24,ko,9,20,21,Aber keiner von uns / Wird hier bleiben. Das letzte Wort,2,0,1
+24,ko,10,22,22,Ist noch nicht gesprochen.,2,1,1
+24,en,1,1,2,"Immer fand ich den Namen falsch, den man uns gab: / Emigranten.",2,2,2
+24,en,2,3,5,"Das heißt doch Auswandrer. Aber wir / Wanderten doch nicht aus, nach freiem Entschluß / Wählend ein andres Land. Wanderten wir doch auch nicht",2,1,0
+24,en,3,6,7,"Ein in ein Land, dort zu bleiben, womöglich für immer / Sondern wir flohen. Vertriebene sind wir, Verbannte.",2,2,1
+24,en,4,8,8,"Und kein Heim, ein Exil soll das Land sein, das uns da aufnahm.",2,2,2
+24,en,5,9,13,"Unruhig sitzen wir so, möglichst nahe den Grenzen / Wartend des Tags der Rückkehr, jede kleinste Veränderung / Jenseits der Grenze beobachtend, jeden Ankömmling / Eifrig befragend, nichts vergessend und nichts aufgebend / Und auch verzeihend nichts, was geschah, nichts verzeihend.",0,0,1
+24,en,6,14,15,"Ach, die Stille der Sunde täuscht uns nicht! Wir hören die Schreie / Aus ihren Lagern bis hierher. Sind wir doch selber",2,2,2
+24,en,7,16,17,"Fast wie Gerüchte von Untaten, die da entkamen / Über die Grenzen. Jeder von uns",2,1,2
+24,en,8,18,19,"Der mit zerrissenen Schuhn durch die Menge geht / Zeugt von der Schande, die jetzt unser Land befleckt.",2,2,1
+24,en,9,20,21,Aber keiner von uns / Wird hier bleiben. Das letzte Wort,2,2,0
+24,en,10,22,22,Ist noch nicht gesprochen.,2,2,2
+25,ko,1,1,4,"An jenem Tag im blauen Mond September / Still unter einem jungen Pflaumenbaum / Da hielt ich sie, die stille bleiche Liebe / In meinem Arm wie einen holden Traum.",2,1,2
+25,ko,2,5,7,"Und über uns im schönen Sommerhimmel / War eine Wolke, die ich lange sah / Sie war sehr weiß und ungeheuer oben",2,0,0
+25,ko,3,8,8,"Und als ich aufsah, war sie nimmer da.",2,1,0
+25,ko,4,9,10,"Seit jenem Tag sind viele, viele Monde / Geschwommen still hinunter und vorbei",2,1,2
+25,ko,5,11,11,Die Pflaumenbäume sind wohl abgehauen,2,2,2
+25,ko,6,12,12,"Und fragst du mich, was mit der Liebe sei?",2,2,1
+25,ko,7,13,13,So sag ich dir: Ich kann mich nicht erinnern.,2,2,2
+25,ko,8,14,16,"Und doch, gewiß, ich weiß schon, was du meinst / Doch ihr Gesicht, das weiß ich wirklich nimmer / Ich weiß nur mehr: Ich küsste es dereinst.",1,0,0
+25,ko,9,17,18,"Und auch den Kuss, ich hätt' ihn längst vergessen / Wenn nicht die Wolke da gewesen wär",2,0,2
+25,ko,10,19,20,Die weiß ich noch und werd ich immer wissen / Sie war sehr weiß und kam von oben her.,2,0,1
+25,ko,11,21,21,Die Pflaumenbäume blühn vielleicht noch immer,2,2,2
+25,ko,12,22,22,Und jene Frau hat jetzt vielleicht das siebte Kind,2,2,2
+25,ko,13,23,24,"Doch jene Wolke blühte nur Minuten / Und als ich aufsah, schwand sie schon im Wind.",2,0,1
+25,en,1,1,4,"An jenem Tag im blauen Mond September / Still unter einem jungen Pflaumenbaum / Da hielt ich sie, die stille bleiche Liebe / In meinem Arm wie einen holden Traum.",2,2,2
+25,en,2,5,7,"Und über uns im schönen Sommerhimmel / War eine Wolke, die ich lange sah / Sie war sehr weiß und ungeheuer oben",2,1,1
+25,en,3,8,8,"Und als ich aufsah, war sie nimmer da.",2,0,1
+25,en,4,9,10,"Seit jenem Tag sind viele, viele Monde / Geschwommen still hinunter und vorbei",2,1,1
+25,en,5,11,11,Die Pflaumenbäume sind wohl abgehauen,2,0,2
+25,en,6,12,12,"Und fragst du mich, was mit der Liebe sei?",2,1,1
+25,en,7,13,13,So sag ich dir: Ich kann mich nicht erinnern.,2,2,2
+25,en,8,14,16,"Und doch, gewiß, ich weiß schon, was du meinst / Doch ihr Gesicht, das weiß ich wirklich nimmer / Ich weiß nur mehr: Ich küsste es dereinst.",2,1,1
+25,en,9,17,18,"Und auch den Kuss, ich hätt' ihn längst vergessen / Wenn nicht die Wolke da gewesen wär",2,2,2
+25,en,10,19,20,Die weiß ich noch und werd ich immer wissen / Sie war sehr weiß und kam von oben her.,2,1,1
+25,en,11,21,21,Die Pflaumenbäume blühn vielleicht noch immer,2,2,2
+25,en,12,22,22,Und jene Frau hat jetzt vielleicht das siebte Kind,2,2,2
+25,en,13,23,24,"Doch jene Wolke blühte nur Minuten / Und als ich aufsah, schwand sie schon im Wind.",2,2,1
+26,ko,1,1,6,"Immer wenn uns / Die Antwort auf eine Frage gefunden schien / Löste einer von uns an der Wand die Schnur der alten / Aufgerollten chinesischen Leinwand, so daß sie herabfiele und / Sichtbar wurde der Mann auf der Bank, der / So sehr zweifelte.",1,0,1
+26,ko,2,7,9,"Ich, sagte er uns / Bin der Zweifler, ich zweifle, ob / Die Arbeit gelungen ist, die eure Tage verschlungen hat.",2,0,1
+26,ko,3,10,10,"Ob, was ihr gesagt, auch schlechter gesagt, noch für einige Wert hätte.",1,1,1
+26,ko,4,11,12,"Ob ihr es aber gut gesagt und euch nicht etwa / Auf die Wahrheit verlassen habt dessen, was ihr gesagt habt.",2,1,1
+26,ko,5,13,14,"Ob es nicht vieldeutig ist, für jeden möglichen Irrtum / Tragt ihr die Schuld. Es kann auch eindeutig sein",2,0,1
+26,ko,6,15,15,Und den Widerspruch aus den Dingen entfernen; ist es zu eindeutig?,2,0,1
+26,ko,7,16,16,"Dann ist es unbrauchbar, was ihr sagt. Euer Ding ist dann leblos",2,1,1
+26,ko,8,17,19,"Seid ihr wirklich im Fluß des Geschehens? Einverstanden mit / Allem, was wird? Werdet ihr noch? Wer seid ihr? Zu wem / Sprecht ihr? Wem nützt es, was ihr da sagt? Und nebenbei:",1,0,1
+26,ko,9,20,20,Läßt es auch nüchtern? Ist es am Morgen zu lesen?,2,1,1
+26,ko,10,21,22,"Ist es auch angeknüpft an vorhandenes? Sind die Sätze, die / Vor euch gesagt sind, benutzt, wenigstens widerlegt? Ist alles belegbar?",2,1,0
+26,ko,11,23,25,"Durch Erfahrung? Durch welche? Aber vor allem / Immer wieder vor allem anderen: Wie handelt man / Wenn man euch glaubt, was ihr sagt? Vor allem: Wie handelt man?",1,0,1
+26,ko,12,26,28,"Nachdenklich betrachteten wir mit Neugier den zweifelnden / Blauen Mann auf der Leinwand, sahen uns an und / Begannen von vorne.",1,0,1
+26,en,1,1,6,"Immer wenn uns / Die Antwort auf eine Frage gefunden schien / Löste einer von uns an der Wand die Schnur der alten / Aufgerollten chinesischen Leinwand, so daß sie herabfiele und / Sichtbar wurde der Mann auf der Bank, der / So sehr zweifelte.",2,1,0
+26,en,2,7,9,"Ich, sagte er uns / Bin der Zweifler, ich zweifle, ob / Die Arbeit gelungen ist, die eure Tage verschlungen hat.",1,1,1
+26,en,3,10,10,"Ob, was ihr gesagt, auch schlechter gesagt, noch für einige Wert hätte.",1,1,1
+26,en,4,11,12,"Ob ihr es aber gut gesagt und euch nicht etwa / Auf die Wahrheit verlassen habt dessen, was ihr gesagt habt.",2,1,1
+26,en,5,13,14,"Ob es nicht vieldeutig ist, für jeden möglichen Irrtum / Tragt ihr die Schuld. Es kann auch eindeutig sein",2,1,1
+26,en,6,15,15,Und den Widerspruch aus den Dingen entfernen; ist es zu eindeutig?,2,1,2
+26,en,7,16,16,"Dann ist es unbrauchbar, was ihr sagt. Euer Ding ist dann leblos",2,2,2
+26,en,8,17,19,"Seid ihr wirklich im Fluß des Geschehens? Einverstanden mit / Allem, was wird? Werdet ihr noch? Wer seid ihr? Zu wem / Sprecht ihr? Wem nützt es, was ihr da sagt? Und nebenbei:",1,1,1
+26,en,9,20,20,Läßt es auch nüchtern? Ist es am Morgen zu lesen?,1,1,1
+26,en,10,21,22,"Ist es auch angeknüpft an vorhandenes? Sind die Sätze, die / Vor euch gesagt sind, benutzt, wenigstens widerlegt? Ist alles belegbar?",1,1,1
+26,en,11,23,25,"Durch Erfahrung? Durch welche? Aber vor allem / Immer wieder vor allem anderen: Wie handelt man / Wenn man euch glaubt, was ihr sagt? Vor allem: Wie handelt man?",2,1,1
+26,en,12,26,28,"Nachdenklich betrachteten wir mit Neugier den zweifelnden / Blauen Mann auf der Leinwand, sahen uns an und / Begannen von vorne.",1,1,1
+27,ko,1,1,4,"Im bleichen Sommer, wenn die Winde oben / Nur in dem Laub der großen Bäume sausen / Muß man in Flüssen liegen oder Teichen / Wie die Gewächse, worin Hechte hausen.",2,0,1
+27,ko,2,5,5,Der Leib wird leicht im Wasser. Wenn der Arm,2,2,2
+27,ko,3,6,8,Leicht aus dem Wasser in den Himmel fällt / Wiegt ihn der kleine Wind vergessen / Weil er ihn wohl für braunes Astwerk hält.,1,0,0
+27,ko,4,9,9,Der Himmel bietet mittags große Stille.,2,2,2
+27,ko,5,10,10,"Man macht die Augen zu, wenn Schwalben kommen.",2,2,2
+27,ko,6,11,12,Der Schlamm ist warm. Wenn kühle Blasen quellen / Weiß man: Ein Fisch ist jetzt durch uns geschwommen.,2,0,0
+27,ko,7,13,14,"Mein Leib, die Schenkel und der stille Arm / Wir liegen still im Wasser, ganz geeint",2,1,2
+27,ko,8,15,16,"Nur wenn die kühlen Fische durch uns schwimmen / Fühl ich, daß Sonne überm Tümpel scheint.",1,1,0
+27,ko,9,17,20,"Wenn man am Abend von dem langen Liegen / Sehr faul wird, so, daß alle Glieder beißen / Muß man das alles, ohne Rücksicht, klatschend / In blaue Flüsse schmeißen, die sehr reißen.",1,0,1
+27,ko,10,21,21,"Am besten ist´s, man hält´s bis Abend aus.",2,2,2
+27,ko,11,22,24,"Weil dann der bleiche Haifischhimmel kommt / Bös und gefräßig über Fluß und Sträuchern / Und alle Dinge sind, wie´s ihnen frommt.",2,1,1
+27,ko,12,25,25,Natürlich muß man auf dem Rücken liegen,2,0,2
+27,ko,13,26,26,So wie gewöhnlich. Und sich treiben lassen.,2,2,2
+27,ko,14,27,28,"Man muß nicht schwimmen, nein, nur so tun, als / Gehöre man einfach zu Schottermassen.",0,0,0
+27,ko,15,29,32,"Man soll den Himmel anschauen und so tun / Als ob einen ein Weib trägt, und es stimmt. / Ganz ohne großen Umtrieb, wie der liebe Gott tut / Wenn er am Abend noch in seinen Flüssen schwimmt.",2,0,1
+27,en,1,1,4,"Im bleichen Sommer, wenn die Winde oben / Nur in dem Laub der großen Bäume sausen / Muß man in Flüssen liegen oder Teichen / Wie die Gewächse, worin Hechte hausen.",1,0,1
+27,en,2,5,5,Der Leib wird leicht im Wasser. Wenn der Arm,2,2,2
+27,en,3,6,8,Leicht aus dem Wasser in den Himmel fällt / Wiegt ihn der kleine Wind vergessen / Weil er ihn wohl für braunes Astwerk hält.,1,0,0
+27,en,4,9,9,Der Himmel bietet mittags große Stille.,2,2,2
+27,en,5,10,10,"Man macht die Augen zu, wenn Schwalben kommen.",2,2,2
+27,en,6,11,12,Der Schlamm ist warm. Wenn kühle Blasen quellen / Weiß man: Ein Fisch ist jetzt durch uns geschwommen.,2,1,1
+27,en,7,13,14,"Mein Leib, die Schenkel und der stille Arm / Wir liegen still im Wasser, ganz geeint",2,2,2
+27,en,8,15,16,"Nur wenn die kühlen Fische durch uns schwimmen / Fühl ich, daß Sonne überm Tümpel scheint.",2,1,0
+27,en,9,17,20,"Wenn man am Abend von dem langen Liegen / Sehr faul wird, so, daß alle Glieder beißen / Muß man das alles, ohne Rücksicht, klatschend / In blaue Flüsse schmeißen, die sehr reißen.",1,0,1
+27,en,10,21,21,"Am besten ist´s, man hält´s bis Abend aus.",2,2,2
+27,en,11,22,24,"Weil dann der bleiche Haifischhimmel kommt / Bös und gefräßig über Fluß und Sträuchern / Und alle Dinge sind, wie´s ihnen frommt.",2,1,1
+27,en,12,25,25,Natürlich muß man auf dem Rücken liegen,2,2,2
+27,en,13,26,26,So wie gewöhnlich. Und sich treiben lassen.,2,2,2
+27,en,14,27,28,"Man muß nicht schwimmen, nein, nur so tun, als / Gehöre man einfach zu Schottermassen.",1,1,1
+27,en,15,29,32,"Man soll den Himmel anschauen und so tun / Als ob einen ein Weib trägt, und es stimmt. / Ganz ohne großen Umtrieb, wie der liebe Gott tut / Wenn er am Abend noch in seinen Flüssen schwimmt.",2,1,1
+28,ko,1,1,4,Und als der Krieg im vierten Lenz / Keinen Ausblick auf Frieden bot / Da zog der Soldat seine Konsequenz / Und starb den Heldentod.,2,1,0
+28,ko,2,5,8,Der Krieg war aber noch nicht gar / Drum tat es dem Kaiser leid / Daß sein Soldat gestorben war: / Es schien ihm noch vor der Zeit.,2,0,0
+28,ko,3,9,10,Der Sommer zog über die Gräber her / Und der Soldat schlief schon,2,1,1
+28,ko,4,11,12,Da kam eines Nachts eine militär- / ische ärztliche Kommission.,2,1,0
+28,ko,5,13,16,Es zog die ärztliche Kommission / Zum Gottesacker hinaus / Und grub mit geweihtem Spaten den / Gefallnen Soldaten aus.,2,0,0
+28,ko,6,17,20,"Der Doktor besah den Soldaten genau / Oder was von ihm noch da war / Und der Doktor fand, der Soldat war k. v. / Und er drückte sich vor der Gefahr.",1,1,1
+28,ko,7,21,22,Und sie nahmen sogleich den Soldaten mit / Die Nacht war blau und schön.,2,1,2
+28,ko,8,23,24,"Man konnte, wenn man keinen Helm aufhatte / Die Sterne der Heimat sehn.",2,0,0
+28,ko,9,25,28,Sie schütteten ihm einen feurigen Schnaps / In den verwesten Leib / Und hängten zwei Schwestern in seinen Arm / Und ein halb entblößtes Weib.,2,0,1
+28,ko,10,29,32,Und weil der Soldat nach Verwesung stinkt / Drum hinkt ein Pfaffe voran / Der über ihn ein Weihrauchfaß schwingt / Daß er nicht stinken kann.,1,0,1
+28,ko,11,33,34,Voran die Musik mit Tschindrara / Spielt einen flotten Marsch.,2,0,0
+28,ko,12,35,36,"Und der Soldat, so wie er's gelernt / Schmeißt seine Beine vom Arsch.",1,0,1
+28,ko,13,37,40,Und brüderlich den Arm um ihn / Zwei Sanitäter gehn / Sonst flöge er noch in den Dreck ihnen hin / Und das darf nicht geschehn.,1,0,0
+28,ko,14,41,44,Sie malten auf sein Leichenhemd / Die Farben Schwarz-Weiß-Rot / Und trugen's vor ihm her; man sah / Vor Farben nicht mehr den Kot.,2,0,0
+28,ko,15,45,48,Ein Herr im Frack schritt auch voran / Mit einer gestärkten Brust / Der war sich als ein deutscher Mann / Seiner Pflicht genau bewußt.,1,1,1
+28,ko,16,49,52,So zogen sie mit Tschindrara / Hinab die dunkle Chaussee / Und der Soldat zog taumelnd mit / Wie im Sturm die Flocke Schnee.,2,1,0
+28,ko,17,53,56,Die Katzen und die Hunde schrein / Die Ratzen im Feld pfeifen wüst: / Sie wollen nicht französisch sein / Weil das eine Schande ist.,2,0,2
+28,ko,18,57,60,"Und wenn sie durch die Dörfer ziehn / Waren alle Weiber da / Die Bäume verneigten sich, Vollmond schien / Und alles schrie hurra.",2,1,1
+28,ko,19,61,64,Mit Tschindrara und Wiedersehn! / Und Weib und Hund und Pfaff! / Und mitten drin der tote Soldat / Wie ein besoffner Aff.,2,0,1
+28,ko,20,65,68,"Und wenn sie durch die Dörfer ziehn / Kommt's, daß ihn keiner sah / So viele waren herum um ihn / Mit Tschindra und Hurra.",2,0,1
+28,ko,21,69,70,So viele tanzten und johlten um ihn / Daß ihn keiner sah.,2,1,1
+28,ko,22,71,72,Man konnte ihn einzig von oben noch sehn / Und da sind nur Sterne da.,2,2,1
+28,ko,23,73,74,Die Sterne sind nicht immer da / Es kommt ein Morgenrot.,2,2,2
+28,ko,24,75,76,"Doch der Soldat, so wie er's gelernt / Zieht in den Heldentod.",2,1,0
+28,en,1,1,4,Und als der Krieg im vierten Lenz / Keinen Ausblick auf Frieden bot / Da zog der Soldat seine Konsequenz / Und starb den Heldentod.,1,1,2
+28,en,2,5,8,Der Krieg war aber noch nicht gar / Drum tat es dem Kaiser leid / Daß sein Soldat gestorben war: / Es schien ihm noch vor der Zeit.,2,2,1
+28,en,3,9,10,Der Sommer zog über die Gräber her / Und der Soldat schlief schon,2,2,2
+28,en,4,11,12,Da kam eines Nachts eine militär- / ische ärztliche Kommission.,2,1,0
+28,en,5,13,16,Es zog die ärztliche Kommission / Zum Gottesacker hinaus / Und grub mit geweihtem Spaten den / Gefallnen Soldaten aus.,2,1,1
+28,en,6,17,20,"Der Doktor besah den Soldaten genau / Oder was von ihm noch da war / Und der Doktor fand, der Soldat war k. v. / Und er drückte sich vor der Gefahr.",1,1,0
+28,en,7,21,22,Und sie nahmen sogleich den Soldaten mit / Die Nacht war blau und schön.,2,2,2
+28,en,8,23,24,"Man konnte, wenn man keinen Helm aufhatte / Die Sterne der Heimat sehn.",2,1,1
+28,en,9,25,28,Sie schütteten ihm einen feurigen Schnaps / In den verwesten Leib / Und hängten zwei Schwestern in seinen Arm / Und ein halb entblößtes Weib.,2,1,2
+28,en,10,29,32,Und weil der Soldat nach Verwesung stinkt / Drum hinkt ein Pfaffe voran / Der über ihn ein Weihrauchfaß schwingt / Daß er nicht stinken kann.,1,1,1
+28,en,11,33,34,Voran die Musik mit Tschindrara / Spielt einen flotten Marsch.,2,0,1
+28,en,12,35,36,"Und der Soldat, so wie er's gelernt / Schmeißt seine Beine vom Arsch.",1,0,1
+28,en,13,37,40,Und brüderlich den Arm um ihn / Zwei Sanitäter gehn / Sonst flöge er noch in den Dreck ihnen hin / Und das darf nicht geschehn.,1,1,1
+28,en,14,41,44,Sie malten auf sein Leichenhemd / Die Farben Schwarz-Weiß-Rot / Und trugen's vor ihm her; man sah / Vor Farben nicht mehr den Kot.,2,1,1
+28,en,15,45,48,Ein Herr im Frack schritt auch voran / Mit einer gestärkten Brust / Der war sich als ein deutscher Mann / Seiner Pflicht genau bewußt.,2,1,1
+28,en,16,49,52,So zogen sie mit Tschindrara / Hinab die dunkle Chaussee / Und der Soldat zog taumelnd mit / Wie im Sturm die Flocke Schnee.,2,2,1
+28,en,17,53,56,Die Katzen und die Hunde schrein / Die Ratzen im Feld pfeifen wüst: / Sie wollen nicht französisch sein / Weil das eine Schande ist.,2,2,2
+28,en,18,57,60,"Und wenn sie durch die Dörfer ziehn / Waren alle Weiber da / Die Bäume verneigten sich, Vollmond schien / Und alles schrie hurra.",2,1,1
+28,en,19,61,64,Mit Tschindrara und Wiedersehn! / Und Weib und Hund und Pfaff! / Und mitten drin der tote Soldat / Wie ein besoffner Aff.,2,1,1
+28,en,20,65,68,"Und wenn sie durch die Dörfer ziehn / Kommt's, daß ihn keiner sah / So viele waren herum um ihn / Mit Tschindra und Hurra.",2,1,1
+28,en,21,69,70,So viele tanzten und johlten um ihn / Daß ihn keiner sah.,2,2,2
+28,en,22,71,72,Man konnte ihn einzig von oben noch sehn / Und da sind nur Sterne da.,2,2,2
+28,en,23,73,74,Die Sterne sind nicht immer da / Es kommt ein Morgenrot.,2,2,2
+28,en,24,75,76,"Doch der Soldat, so wie er's gelernt / Zieht in den Heldentod.",2,0,1
+29,ko,1,1,4,Als er 70 war und war gebrechlich / drängte es den Lehrer doch nach Ruh / denn die Güte war im Lande wieder einmal schwächlich / und die Bosheit nahm an Kräften wieder einmal zu.,2,0,1
+29,ko,2,5,5,Und er gürtete den Schuh.,2,2,2
+29,ko,3,6,7,"Und er packte ein, was er so brauchte: / Wenig. Doch es wurde dies und das.",2,0,1
+29,ko,4,8,9,"So die Pfeife, die er immer abends rauchte / und das Büchlein, das er immer las.",2,2,0
+29,ko,5,10,10,Weißbrot nach dem Augenmaß.,2,2,2
+29,ko,6,11,12,Freute sich des Tals noch einmal und vergaß es / als er ins Gebirge den Weg einschlug.,2,0,1
+29,ko,7,13,14,"Und sein Ochse freute sich des frischen Grases / kauend, während er den Alten trug.",2,1,0
+29,ko,8,15,15,Denn dem ging es schnell genug.,0,0,0
+29,ko,9,16,17,Doch am vierten Tag im Felsgesteine / hat ein Zöllner ihnen den Weg verwehrt:,2,1,1
+29,ko,10,18,18,„Kostbarkeiten zu verzollen?“ - „Keine.“,1,0,0
+29,ko,11,19,20,"Und der Knabe, der den Ochsen führte, sprach: „Er hat gelehrt.“ / Und so war auch das erklärt.",2,0,2
+29,ko,12,21,22,Doch der Mann in einer heitren Regung / fragte noch: „Hat er was rausgekriegt?“,2,0,1
+29,ko,13,23,24,Sprach der Knabe: „Dass das weiche Wasser in Bewegung / mit der Zeit den mächtigen Stein besiegt.,2,0,0
+29,ko,14,25,25,"Du verstehst, das Harte unterliegt.“",2,0,2
+29,ko,15,26,30,"Dass er nicht das letzte Tageslicht verlöre / trieb der Knabe nun den Ochsen an / und die drei verschwanden schon um eine schwarze Föhre / da kam plötzlich Fahrt in unsern Mann / und er schrie: „He, du! Halt an!",1,0,0
+29,ko,16,31,32,"Was ist das mit dem Wasser, Alter?“ / Hielt der Alte: „Interessiert es dich?“",2,1,0
+29,ko,17,33,34,"Sprach der Mann: „Ich bin nur Zollverwalter / doch wer wen besiegt, das interessiert auch mich.",2,0,1
+29,ko,18,35,35,"Wenn du's weißt, dann sprich!",2,2,2
+29,ko,19,36,36,Schreib's mir auf! Diktier es diesem Kinde!,2,1,2
+29,ko,20,37,37,Sowas nimmt man doch nicht mit sich fort.,2,2,2
+29,ko,21,38,39,Da gibt's doch Papier bei uns und Tinte / und ein Nachtmahl gibt es auch: ich wohne dort.,2,1,0
+29,ko,22,40,40,"Nun, ist das ein Wort?“",1,0,0
+29,ko,23,41,43,Über seine Schulter sah der Alte / auf den Mann: Flickjoppe. Keine Schuh. / Und die Stirne eine einzige Falte.,2,1,1
+29,ko,24,44,44,"Ach, kein Sieger trat da auf ihn zu.",2,1,1
+29,ko,25,45,45,Und er murmelte: „Auch du?“,2,2,2
+29,ko,26,46,47,"Eine höfliche Bitte abzuschlagen / war der Alte, wie es schien, zu alt.",2,1,2
+29,ko,27,48,49,Denn er sagte laut: „Die etwas fragen / die verdienen Antwort.“ Sprach der Knabe: „Es wird auch schon kalt.“,2,0,1
+29,ko,28,50,50,"„Gut, ein kleiner Aufenthalt.“",2,2,2
+29,ko,29,51,51,Und von seinem Ochsen stieg der Weise,2,2,0
+29,ko,30,52,54,7 Tage schrieben sie zu zweit / und der Zöllner brachte Essen (und er fluchte nur noch leise / mit den Schmugglern in der ganzen Zeit),2,0,0
+29,ko,31,55,55,Und dann war's soweit.,2,2,2
+29,ko,32,56,57,Und dem Zöllner händigte der Knabe / eines Morgens 81 Sprüche ein.,2,0,0
+29,ko,33,58,59,Und mit Dank für eine kleine Reisegabe / bogen sie um jene Föhre ins Gestein.,2,0,1
+29,ko,34,60,60,Sagt jetzt: kann man höflicher sein?,2,0,0
+29,ko,35,61,62,Aber rühmen wir nicht nur den Weisen / dessen Name auf dem Buche prangt!,1,1,0
+29,ko,36,63,63,Denn man muss dem Weisen seine Weisheit erst entreißen.,2,2,2
+29,ko,37,64,65,Darum sei der Zöllner auch bedankt: / Er hat sie ihm abverlangt.,2,0,1
+29,en,1,1,4,Als er 70 war und war gebrechlich / drängte es den Lehrer doch nach Ruh / denn die Güte war im Lande wieder einmal schwächlich / und die Bosheit nahm an Kräften wieder einmal zu.,2,1,2
+29,en,2,5,5,Und er gürtete den Schuh.,2,1,2
+29,en,3,6,7,"Und er packte ein, was er so brauchte: / Wenig. Doch es wurde dies und das.",2,2,2
+29,en,4,8,9,"So die Pfeife, die er immer abends rauchte / und das Büchlein, das er immer las.",2,2,2
+29,en,5,10,10,Weißbrot nach dem Augenmaß.,2,2,1
+29,en,6,11,12,Freute sich des Tals noch einmal und vergaß es / als er ins Gebirge den Weg einschlug.,2,2,2
+29,en,7,13,14,"Und sein Ochse freute sich des frischen Grases / kauend, während er den Alten trug.",2,2,1
+29,en,8,15,15,Denn dem ging es schnell genug.,0,2,2
+29,en,9,16,17,Doch am vierten Tag im Felsgesteine / hat ein Zöllner ihnen den Weg verwehrt:,2,1,0
+29,en,10,18,18,„Kostbarkeiten zu verzollen?“ - „Keine.“,1,0,1
+29,en,11,19,20,"Und der Knabe, der den Ochsen führte, sprach: „Er hat gelehrt.“ / Und so war auch das erklärt.",2,2,2
+29,en,12,21,22,Doch der Mann in einer heitren Regung / fragte noch: „Hat er was rausgekriegt?“,1,1,1
+29,en,13,23,24,Sprach der Knabe: „Dass das weiche Wasser in Bewegung / mit der Zeit den mächtigen Stein besiegt.,2,1,2
+29,en,14,25,25,"Du verstehst, das Harte unterliegt.“",2,0,1
+29,en,15,26,30,"Dass er nicht das letzte Tageslicht verlöre / trieb der Knabe nun den Ochsen an / und die drei verschwanden schon um eine schwarze Föhre / da kam plötzlich Fahrt in unsern Mann / und er schrie: „He, du! Halt an!",1,2,1
+29,en,16,31,32,"Was ist das mit dem Wasser, Alter?“ / Hielt der Alte: „Interessiert es dich?“",1,1,2
+29,en,17,33,34,"Sprach der Mann: „Ich bin nur Zollverwalter / doch wer wen besiegt, das interessiert auch mich.",2,2,2
+29,en,18,35,35,"Wenn du's weißt, dann sprich!",2,2,2
+29,en,19,36,36,Schreib's mir auf! Diktier es diesem Kinde!,2,2,2
+29,en,20,37,37,Sowas nimmt man doch nicht mit sich fort.,2,2,2
+29,en,21,38,39,Da gibt's doch Papier bei uns und Tinte / und ein Nachtmahl gibt es auch: ich wohne dort.,2,2,0
+29,en,22,40,40,"Nun, ist das ein Wort?“",1,1,1
+29,en,23,41,43,Über seine Schulter sah der Alte / auf den Mann: Flickjoppe. Keine Schuh. / Und die Stirne eine einzige Falte.,1,1,1
+29,en,24,44,44,"Ach, kein Sieger trat da auf ihn zu.",2,2,2
+29,en,25,45,45,Und er murmelte: „Auch du?“,2,2,2
+29,en,26,46,47,"Eine höfliche Bitte abzuschlagen / war der Alte, wie es schien, zu alt.",2,2,0
+29,en,27,48,49,Denn er sagte laut: „Die etwas fragen / die verdienen Antwort.“ Sprach der Knabe: „Es wird auch schon kalt.“,2,2,2
+29,en,28,50,50,"„Gut, ein kleiner Aufenthalt.“",2,2,2
+29,en,29,51,51,Und von seinem Ochsen stieg der Weise,2,2,2
+29,en,30,52,54,7 Tage schrieben sie zu zweit / und der Zöllner brachte Essen (und er fluchte nur noch leise / mit den Schmugglern in der ganzen Zeit),2,1,1
+29,en,31,55,55,Und dann war's soweit.,2,2,2
+29,en,32,56,57,Und dem Zöllner händigte der Knabe / eines Morgens 81 Sprüche ein.,2,0,1
+29,en,33,58,59,Und mit Dank für eine kleine Reisegabe / bogen sie um jene Föhre ins Gestein.,2,0,1
+29,en,34,60,60,Sagt jetzt: kann man höflicher sein?,2,2,2
+29,en,35,61,62,Aber rühmen wir nicht nur den Weisen / dessen Name auf dem Buche prangt!,2,0,2
+29,en,36,63,63,Denn man muss dem Weisen seine Weisheit erst entreißen.,2,2,2
+29,en,37,64,65,Darum sei der Zöllner auch bedankt: / Er hat sie ihm abverlangt.,2,0,0
+30,ko,1,1,1,"Wirklich, ich lebe in finsteren Zeiten!",2,2,2
+30,ko,2,2,5,Das arglose Wort ist töricht. Eine glatte Stirn / Deutet auf Unempfindlichkeit hin. Der Lachende / Hat die furchtbare Nachricht / Nur noch nicht empfangen.,2,0,1
+30,ko,3,6,8,"Was sind das für Zeiten, wo / Ein Gespräch über Bäume fast ein Verbrechen ist. / Weil es ein Schweigen über so viele Untaten einschließt!",2,1,2
+30,ko,4,9,11,Der dort ruhig über die Straße geht / Ist wohl nicht mehr erreichbar für seine Freunde / Die in Not sind?,2,1,1
+30,ko,5,12,12,Es ist wahr: ich verdiene noch meinen Unterhalt,2,2,0
+30,ko,6,13,14,"Aber glaubt mir: das ist nur ein Zufall. Nichts / Von dem, was ich tue, berechtigt mich dazu, mich sattzuessen.",2,0,0
+30,ko,7,15,15,"Zufällig bin ich verschont. (Wenn mein Glück aussetzt, bin ich verloren.)",2,2,2
+30,ko,8,16,16,"Man sagt mir: iss und trink du! Sei froh, dass du hast!",2,2,0
+30,ko,9,17,19,"Aber wie kann ich essen und trinken, wenn / Ich dem Hungernden entreiße, was ich esse, und / Mein Glas Wasser einem Verdurstenden fehlt?",1,0,1
+30,ko,10,20,20,Und doch esse und trinke ich.,2,2,0
+30,ko,11,21,21,Ich wäre gerne auch weise.,2,2,2
+30,ko,12,22,24,"In den alten Büchern steht, was weise ist: / Sich aus dem Streit der Welt halten und die kurze Zeit / Ohne Furcht verbringen.",2,1,2
+30,ko,13,25,28,"Auch ohne Gewalt auskommen, / Böses mit Gutem vergelten / Seine Wünsche nicht erfüllen, sondern vergessen, / Gilt für weise.",2,1,0
+30,ko,14,29,30,"Alles das kann ich nicht: / Wirklich, ich lebe in finsteren Zeiten!",2,1,2
+30,ko,15,31,32,In die Städte kam ich zur Zeit der Unordnung / Als da Hunger herrschte.,2,1,2
+30,ko,16,33,34,Unter die Menschen kam ich zur Zeit des Aufruhrs / Und ich empörte mich mit ihnen.,2,0,2
+30,ko,17,35,36,"So verging meine Zeit, / Die auf Erden mir gegeben war.",2,1,1
+30,ko,18,37,37,Mein Essen aß ich zwischen den Schlachten.,2,0,2
+30,ko,19,38,38,Schlafen legte ich mich unter die Mörder.,1,1,2
+30,ko,20,39,40,Der Liebe pflegte ich achtlos / Und die Natur sah ich ohne Geduld.,2,2,2
+30,ko,21,41,42,"So verging meine Zeit, / Die auf Erden mir gegeben war.",2,2,1
+30,ko,22,43,43,Die Straßen führten in den Sumpf zu meiner Zeit.,2,2,2
+30,ko,23,44,44,Die Sprache verriet mich dem Schlächter.,2,2,2
+30,ko,24,45,46,"Ich vermochte nur wenig. Aber die Herrschenden / Saßen ohne mich sicherer, das hoffte ich.",2,2,2
+30,ko,25,47,48,"So verging meine Zeit, / Die auf Erden mir gegeben war.",2,1,2
+30,ko,26,49,52,"Die Kräfte waren gering. Das Ziel / Lag in großer Ferne / Es war deutlich sichtbar, wenn auch für mich / Kaum zu erreichen.",1,0,1
+30,ko,27,53,54,"So verging meine Zeit, / Die auf Erden mir gegeben war.",2,2,1
+30,ko,28,55,60,"Ihr, die ihr auftauchen werdet aus der Flut / In der wir untergegangen sind / Gedenkt / Wenn ihr von unseren Schwächen sprecht / Auch der finsteren Zeit / Der ihr entronnen seid.",1,1,0
+30,ko,29,61,63,"Gingen wir doch, öfter als die Schuhe die Länder wechselnd / Durch die Kriege der Klassen, verzweifelt / Wenn da nur Unrecht war und keine Empörung.",1,1,2
+30,ko,30,64,66,Dabei wissen wir doch: / Auch der Hass gegen die Niedrigkeit / verzerrt die Züge.,2,0,1
+30,ko,31,67,70,"Auch der Zorn über das Unrecht / Macht die Stimme heiser. Ach, wir / Die wir den Boden bereiten wollten für Freundlichkeit / Konnten selber nicht freundlich sein.",2,1,1
+30,ko,32,71,74,"Ihr aber, wenn es so weit sein wird / Dass der Mensch dem Menschen ein Helfer ist / Gedenkt unserer / Mit Nachsicht.",2,1,2
+30,en,1,1,1,"Wirklich, ich lebe in finsteren Zeiten!",2,2,2
+30,en,2,2,5,Das arglose Wort ist töricht. Eine glatte Stirn / Deutet auf Unempfindlichkeit hin. Der Lachende / Hat die furchtbare Nachricht / Nur noch nicht empfangen.,2,1,1
+30,en,3,6,8,"Was sind das für Zeiten, wo / Ein Gespräch über Bäume fast ein Verbrechen ist. / Weil es ein Schweigen über so viele Untaten einschließt!",2,2,2
+30,en,4,9,11,Der dort ruhig über die Straße geht / Ist wohl nicht mehr erreichbar für seine Freunde / Die in Not sind?,2,0,0
+30,en,5,12,12,Es ist wahr: ich verdiene noch meinen Unterhalt,2,2,2
+30,en,6,13,14,"Aber glaubt mir: das ist nur ein Zufall. Nichts / Von dem, was ich tue, berechtigt mich dazu, mich sattzuessen.",2,0,1
+30,en,7,15,15,"Zufällig bin ich verschont. (Wenn mein Glück aussetzt, bin ich verloren.)",2,2,2
+30,en,8,16,16,"Man sagt mir: iss und trink du! Sei froh, dass du hast!",2,2,2
+30,en,9,17,19,"Aber wie kann ich essen und trinken, wenn / Ich dem Hungernden entreiße, was ich esse, und / Mein Glas Wasser einem Verdurstenden fehlt?",1,0,1
+30,en,10,20,20,Und doch esse und trinke ich.,2,2,2
+30,en,11,21,21,Ich wäre gerne auch weise.,2,2,2
+30,en,12,22,24,"In den alten Büchern steht, was weise ist: / Sich aus dem Streit der Welt halten und die kurze Zeit / Ohne Furcht verbringen.",2,1,1
+30,en,13,25,28,"Auch ohne Gewalt auskommen, / Böses mit Gutem vergelten / Seine Wünsche nicht erfüllen, sondern vergessen, / Gilt für weise.",2,0,1
+30,en,14,29,30,"Alles das kann ich nicht: / Wirklich, ich lebe in finsteren Zeiten!",2,2,2
+30,en,15,31,32,In die Städte kam ich zur Zeit der Unordnung / Als da Hunger herrschte.,2,2,2
+30,en,16,33,34,Unter die Menschen kam ich zur Zeit des Aufruhrs / Und ich empörte mich mit ihnen.,2,2,2
+30,en,17,35,36,"So verging meine Zeit, / Die auf Erden mir gegeben war.",2,2,2
+30,en,18,37,37,Mein Essen aß ich zwischen den Schlachten.,2,2,2
+30,en,19,38,38,Schlafen legte ich mich unter die Mörder.,1,1,2
+30,en,20,39,40,Der Liebe pflegte ich achtlos / Und die Natur sah ich ohne Geduld.,2,2,2
+30,en,21,41,42,"So verging meine Zeit, / Die auf Erden mir gegeben war.",2,2,2
+30,en,22,43,43,Die Straßen führten in den Sumpf zu meiner Zeit.,2,2,1
+30,en,23,44,44,Die Sprache verriet mich dem Schlächter.,2,2,2
+30,en,24,45,46,"Ich vermochte nur wenig. Aber die Herrschenden / Saßen ohne mich sicherer, das hoffte ich.",2,2,1
+30,en,25,47,48,"So verging meine Zeit, / Die auf Erden mir gegeben war.",2,2,2
+30,en,26,49,52,"Die Kräfte waren gering. Das Ziel / Lag in großer Ferne / Es war deutlich sichtbar, wenn auch für mich / Kaum zu erreichen.",2,1,1
+30,en,27,53,54,"So verging meine Zeit, / Die auf Erden mir gegeben war.",2,2,2
+30,en,28,55,60,"Ihr, die ihr auftauchen werdet aus der Flut / In der wir untergegangen sind / Gedenkt / Wenn ihr von unseren Schwächen sprecht / Auch der finsteren Zeit / Der ihr entronnen seid.",2,1,1
+30,en,29,61,63,"Gingen wir doch, öfter als die Schuhe die Länder wechselnd / Durch die Kriege der Klassen, verzweifelt / Wenn da nur Unrecht war und keine Empörung.",1,1,1
+30,en,30,64,66,Dabei wissen wir doch: / Auch der Hass gegen die Niedrigkeit / verzerrt die Züge.,2,0,2
+30,en,31,67,70,"Auch der Zorn über das Unrecht / Macht die Stimme heiser. Ach, wir / Die wir den Boden bereiten wollten für Freundlichkeit / Konnten selber nicht freundlich sein.",2,1,1
+30,en,32,71,74,"Ihr aber, wenn es so weit sein wird / Dass der Mensch dem Menschen ein Helfer ist / Gedenkt unserer / Mit Nachsicht.",2,2,2

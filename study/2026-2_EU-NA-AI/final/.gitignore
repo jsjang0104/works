@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+cache/
+raw/
+texts/
+translations/
+review/blind/
+.DS_Store
+viewer.html

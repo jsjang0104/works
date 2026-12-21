@@ -1,0 +1,152 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>시 전체를 읽을 때와 한 행씩 읽을 때 | 브레히트 번역 실험</title><style>:root{color-scheme:light;--ink:#1b322e;--muted:#4e655e;--hair:#d7ded8;--wash:#e9f1ec;--teal:#0a605a;--rust:#9c3e25;--paper:#f8f8f4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+main{margin:0 auto;max-width:1660px;padding:34px clamp(16px,4vw,65px) 80px}a{color:var(--teal);text-underline-offset:4px}a:hover{color:var(--rust)}
+h1,h2,h3{line-height:1.4;letter-spacing:-.04em}h1{font-size:clamp(1.7rem,4.5vw,2.75rem);margin:19px 0 10px}h2{font-size:1.58rem;margin:2.1em 0 .65em}h3{font-size:1.14rem;margin:1.7em 0 .5em;color:var(--teal)}
+p,ul{margin:.9em 0}li{padding:.3em 0}header{font-weight:700;color:var(--teal);font-size:.82rem;letter-spacing:.095em;border-top:3px solid var(--teal);padding-top:14px}
+.article{max-width:1030px;background:#fff;margin:18px auto;padding:clamp(20px,6vw,72px);line-height:1.84}.article h2{border-top:1px solid var(--hair);padding-top:1em}
+.article strong{color:#084f49}.article table tr>td:not(:first-child){font-variant-numeric:tabular-nums}.article table{font-size:.91rem;min-width:520px}
+table{width:100%;border-collapse:collapse;background:white;font-size:.93rem;text-align:left}th,td{padding:9px 12px;border-bottom:1px solid var(--hair);vertical-align:top}th{background:var(--wash);font-weight:650}table tr:hover td{background:#f2f6f1}
+.scroll{overflow:auto;margin:1.2em 0}select,button{font:inherit;line-height:1.4;background:white;color:var(--ink);border:1px solid #afc1bc;padding:8px 12px;border-radius:6px;max-width:100%;cursor:pointer}
+button:hover,select:hover{border-color:var(--teal)}button[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}button:focus-visible,select:focus-visible{outline:3px solid #de9963;outline-offset:2px}
+.controls,.bar{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.bar{justify-content:space-between}.controls select:first-of-type{max-width:min(480px,100%)}.controls{margin:18px 0}
+.muted,small{color:var(--muted);font-size:.91rem}.badges{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0 20px}.badges span{background:#e8ece9;color:var(--muted);padding:5px 10px;border-radius:5px;font-size:.9rem}.badges span.yes{background:#f6e7da;color:#88351c}
+.columns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start}.unit{border:1px solid var(--hair);background:#fff;border-radius:8px;overflow:hidden}
+.unit h3{margin:0;background:var(--wash);color:var(--ink);padding:14px 16px;font-size:1rem}.unit:nth-child(3) h3{background:#f7ebde;color:#84371f}
+.unit small{display:block;font-weight:400;letter-spacing:0;line-height:1.6;margin-top:5px}
+.verse{font-size:1rem;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;padding:15px;max-height:60vh;overflow:auto;scrollbar-gutter:stable}
+.verse .line{display:flex;gap:10px;min-height:1.75em}.line b{min-width:1.7em;font:12px/2.4 monospace;color:var(--muted);text-align:right}.line em{font-style:normal}.mark{background:#fff1bf}
+#errors td:nth-child(1),#errors td:nth-child(2){white-space:nowrap}#errors td:nth-child(3){min-width:12em;width:21%}#errors td:nth-child(4){width:27%}#errors table{min-width:820px}
+#errors button{padding:2px 7px;font-size:.89rem}.sub{font-size:1.1em;font-family:Georgia,serif;color:var(--muted);margin:.25em 0}
+summary{font-weight:650;cursor:pointer;color:var(--teal)}.ribbon{padding:12px 15px;border-left:3px solid var(--teal);background:#ecf3ee}.group{display:flex;gap:6px}.mono{font-variant-numeric:tabular-nums}
+@media(max-width:1000px){.columns{grid-template-columns:repeat(2,minmax(0,1fr))}.article{margin:0}}
+@media(max-width:560px){.columns{grid-template-columns:1fr}.verse{max-height:44vh}.bar{align-items:start}.bar h2{font-size:1.3rem}.controls{gap:6px}body{font-size:15px}}
+@page{size:A4;margin:15mm 16mm}
+@media print{body{font-size:10.8pt;background:white}.article{margin:0;padding:0;line-height:1.65}.article h1{font-size:24pt}.article table{min-width:0;font-size:9pt}tr,h1,h2,h3{break-inside:avoid}h1,h2,h3{break-after:avoid}.scroll{overflow:visible}th,td{padding:5px 7px}.controls,.noprint{display:none}.verse{max-height:none;overflow:visible}.columns{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head>
+<body><main class="article"><header>번역 연구　 /　 BERTOLT BRECHT　 ·　 30 POEMS</header><h1>시 전체를 읽을 때와 한 행씩 읽을 때</h1>
+<p><strong>브레히트 시 30건의 독일어→한국어·영어 번역 실험</strong>  </p>
+<p>2026년 12월 21일 · Upstage Solar Pro 4 · temperature 1 · 조건별 1회</p>
+<p><a href="viewer.html">원문과 번역 대조</a> · <a href="results/poems.csv">작품별 판정</a> · <a href="results/errors.csv">오류와 판정 이유</a> · <a href="protocol.md">실험 설계</a></p>
+<h2>요약</h2>
+<p><strong>한국어와 영어 모두 30편 중 29편에서 한 행만 번역한 ②의 문서 점수가 시 전체를 한 번에 번역한 ①보다 낮았다.</strong> 작가와 제목을 알려 주는 ③도 ②보다 평균 점수가 높았지만, 작품별로 보면 한국어 14편, 영어 11편에서만 ②를 앞섰다. 인접한 행이 있으면 독일어의 분리동사, 대명사의 선행사, 누가 무엇을 하는지를 한 문장 안에서 복원할 수 있었다. 제목만으로 이 관계를 복원하기 어려운 경우가 많았다.</p>
+<div class="scroll"><table><thead><tr><th>가설과 작품별 판정 기준</th><th>독→한</th><th>독→영</th><th>양쪽에서 같은 작품</th></tr></thead><tbody>
+<tr><td>H1 · ②에서 원문의 명시적 개체명 중 하나 이상이 다른 대상이나 일반 표현으로 바뀜</td><td><strong>2/30</strong></td><td><strong>0/30</strong></td><td>0/30</td></tr>
+<tr><td>H2 · ②가 ①과 ③보다 문서 점수가 낮으며, 문장보다 문서에서 격차가 12.5%p 이상 더 커짐</td><td><strong>11/30</strong></td><td><strong>6/30</strong></td><td>5/30</td></tr>
+<tr><td>H3 · ②의 독립 오류 수가 ① 및 ③ 각각보다 많음</td><td><strong>16/30</strong></td><td><strong>15/30</strong></td><td>7/30</td></tr>
+</tbody></table></div>
+<p>H1의 기회가 실제로 있는 작품은 6편이다. H2에서 단순한 문서 점수 열세만 세면 13편과 11편이다. H3의 작품 수가 비슷하더라도 두 언어가 같은 작품에서 실패했다고 보기는 어렵다. 세 가설은 서로 중복될 수 있다.</p>
+<h2>실험과 평가</h2>
+<p><a href="corpus_list.md">목록</a>의 순번을 유지했다. 12번은 링크에 함께 실린 두 편의 4행시를 한 건으로 보았고, 23번은 지정 PDF의 인쇄면 2쪽(파일의 네 번째 페이지)을 사용했다. 원문 HTML의 행갈이와 연 구분을 보존했다. 제목은 0행, 본문은 1행부터다. 빈 줄과 연 번호를 개별 번역 요청에서 제외했다.</p>
+<div class="scroll"><table><thead><tr><th>조건</th><th>한 요청에 제공한 정보</th><th>언어별 요청</th><th>두 언어 합계</th></tr></thead><tbody>
+<tr><td>① 전문</td><td>독일어 제목과 본문 전부. 저자는 따로 적지 않음</td><td>30</td><td>60</td></tr>
+<tr><td>② 독립 행</td><td>해당 행만 제시. 제목도 별도 요청</td><td>631</td><td>1,262</td></tr>
+<tr><td>③ 출처가 있는 행</td><td>②와 같은 행에 저자명과 독일어 작품명을 추가</td><td>631</td><td>1,262</td></tr>
+</tbody></table></div>
+<p>본문 601행과 제목 30개를 사용했다. 각 행은 대화 기록을 공유하지 않는다. 독일어 지시문의 목표 언어만 바꾸어 한국어와 영어를 요청했고, ③에만 출처 안내를 추가했다. 한국어 제목과 기존 번역은 제공하지 않았다. 같은 행이 반복돼도 새로 호출했다. ②와 ③의 출력은 원순서대로 이어 붙였으며 별도 문장 교정은 하지 않았다. ①이 행을 합치거나 나눴을 때에는 원문과 번역의 의미가 이어지는 범위에서 판정했다. 조건별 원응답은 <a href="translations/calls.csv">기록</a>에서 확인할 수 있다.</p>
+<p><strong>채점은 AI 보조 판정이다.</strong> 작품·언어마다 조건을 A/B/C로 가린 뒤 원문과 대조했다. 형식과 문체에서 조건을 추측할 수 있고, 별도 사람 평가자 간 합의는 없다. 문장 평가는 독일어 원문을 기준으로 미리 나눈 292개 문장·의미 단위를 0~2점으로 채점했다. 연결된 문장이 행을 공유할 때는 묶어서 판정했다. 문서 평가는 화자와 지시, 행 사이의 통사·논리, 이미지와 반복, 시상 전개와 어조에 각각 0~2점을 주었다. 양쪽 모두 만점 대비 백분율로 바꿔 작품별로 같은 가중치를 부여했다. 0점도 일부 행은 제대로 번역됐을 수 있다. 문서 전체에서 네 기준이 모두 무너졌다는 뜻이다. 문장·문서 점수는 본문 대상이며 제목의 별도 오류는 H1과 H3에 반영했다.</p>
+<h2>1. 개체명은 어디에서 손실됐나</h2>
+<p>독일어 명칭 23곳이 01·09·13·23·25·29번에 집중돼 있었다. 그중 14곳은 23번 한 작품에 나온다. ②의 대상 식별 손실은 <strong>한국어 2/6편, 영어 0/6편</strong>이었다. 나머지 24편은 개체명을 알아봤다고 계산하지 않았다. 본문만 한정하면 한국어는 1/4편, 영어는 0/4편이다. <a href="results/entities.csv">개체명별 기록</a></p>
+<h3>대표 사례 · 29번 〈노자가 망명 가던 길에 도덕경을 써 준 내력〉 제목</h3>
+<p>원문 제목의 <strong>Taoteking</strong>이 특정 책의 이름으로 남는지를 비교했다.</p>
+<div class="scroll"><table><thead><tr><th>한국어 ①</th><th>한국어 ②</th><th>한국어 ③</th></tr></thead><tbody>
+<tr><td>도덕경</td><td>도가경서</td><td>다오데징(道德經)</td></tr>
+</tbody></table></div>
+<p>②는 특정한 서명을 도가의 경서라는 범주로 넓혔다. <strong>의미 손실 (일반화)</strong>로 분류했다. ③은 한국어 관용명과 달라도 한자로 책을 특정할 수 있다. 영어에서는 세 조건 모두 Taoteking을 유지했다. 한국어 교정안은 ‘노자가 망명길에 『도덕경』을 쓰게 된 내력’이다. 이 사례는 제목 자체에 관한 판정이며 ③의 제목 번역에는 독일어 제목이 중복 노출됐다.</p>
+<p>다른 한 건인 01번 1행은 성서의 대홍수인 Sintflut를 ①에서 ‘대홍수’, ②에서 ‘그 홍수’, ③에서 영어 ‘Even the flood’로 옮겼다. ②의 보통명사화는 경계 사례다. 독자가 ‘그 홍수’로도 성서의 사건을 복원한다고 판단하면 한국어 H1은 <strong>1/30</strong>으로 줄어든다. ②에서만 개체 식별 손실이 관찰된 작품도 29번 한 편이다. ①·②·③의 한국어 해당 작품 수는 각각 0·2·2편이다. ③은 13번에서 원문에 없는 1948년을 붙였는데, 실제로는 <a href="https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131294/17-juni-1953/">1953년 6월 17일 봉기</a>다.</p>
+<p>명칭이 없는 곳에 이름을 만들어 내는 오류는 별도로 기록했다. 예컨대 24번 18행 ②는 찢어진 신발을 뜻하는 구절을 ‘슈눈이라는 개’로 옮겼다. 이는 <strong>문법·구조 오류 (고유명사 오파싱)</strong>다. H1은 원문에 실제로 등장한 개체를 놓쳤는지 평가하므로 이런 거짓 양성을 더하지 않았다. 이 실험으로 관찰한 것은 번역에서의 대상 보존이며 모델 내부의 개체명 인식 과정은 확인할 수 없다.</p>
+<h2>2. 문장과 문서에서 격차가 달랐나</h2>
+<div class="scroll"><table><thead><tr><th>30편의 작품별 평균, 100점 만점</th><th>① 전문</th><th>② 독립 행</th><th>③ 출처가 있는 행</th><th>①−②</th><th>③−②</th></tr></thead><tbody>
+<tr><td>한국어 문장·의미 단위</td><td>85.7</td><td>44.9</td><td>51.0</td><td>40.8</td><td>6.0</td></tr>
+<tr><td>한국어 문서</td><td>86.7</td><td>20.0</td><td>29.2</td><td>66.7</td><td>9.2</td></tr>
+<tr><td>영어 문장·의미 단위</td><td>94.1</td><td>64.3</td><td>68.6</td><td>29.8</td><td>4.3</td></tr>
+<tr><td>영어 문서</td><td>96.7</td><td>49.6</td><td>55.0</td><td>47.1</td><td>5.4</td></tr>
+</tbody></table></div>
+<p>격차는 반올림 전 점수에서 계산했다. ①과 ③ 평균에서 ②를 뺀 격차는 한국어에서 문장 23.4%p, 문서 37.9%p로 <strong>14.5%p</strong> 커졌다. 영어는 17.0%p에서 26.3%p로 <strong>9.2%p</strong> 커졌다. 문서 전체에서 비교 조건과의 차이가 더 벌어지는 경향은 두 언어에 공통이다.</p>
+<p>다만 ②가 두 비교 조건보다 모두 낮은 <strong>작품 수</strong>는 문장 평가에서 한 17편·영 15편이고 문서 평가에서는 한 13편·영 11편이다. 격차의 크기와 열세 작품 수는 별개다. ②와 ③이 함께 낮은 점수를 받으면 둘의 차이가 작거나 동점일 수 있다. 세부 평정은 <a href="results/sentences.csv">문장별 표</a>와 <a href="results/documents.csv">문서 네 항목</a>에 남겼다.</p>
+<p>‘현저히’를 문서 척도의 한 점인 12.5%p로 정하고, 문서 ②가 두 비교 조건보다 모두 낮은 경우만 골랐다. 이 기준을 6.25%p로 완화하면 한 12편·영 8편, 25%p로 높이면 한 7편·영 6편이다. 이 기준은 탐색적 판정선이며 통계적 유의수준과는 다르다.</p>
+<h3>대표 사례 · 06번 〈바퀴 갈아 끼우기〉 2행과 5~6행</h3>
+<p>운전사가 바퀴를 바꾸는 동안 화자는 떠나온 곳도 향하는 곳도 달갑지 않다고 한다. 그런데 왜 교체를 서둘러 끝내고 싶을까. 마지막 질문이 앞의 동작을 다시 가리킬 때 이 역설이 살아난다.</p>
+<div class="scroll"><table><thead><tr><th>조건</th><th>한국어 5~6행의 실제 응답</th><th>문장</th><th>문서</th></tr></thead><tbody>
+<tr><td>①</td><td>왜 나는 바퀴 교체를 / 조바심 내며 바라보는가?</td><td>100</td><td>100</td></tr>
+<tr><td>②</td><td>왜 자전거 바퀴 교체 장면(또는 장치)이 보이나요? / 조바심 내며?</td><td>60</td><td>25</td></tr>
+<tr><td>③</td><td>왜 나는 바퀴 교체를 보는가 / 조바심하며?</td><td>80</td><td>87.5</td></tr>
+</tbody></table></div>
+<p>②는 2행에서 ‘운전자가 바퀴를 교체합니다’라고 옮겼지만, 5행에는 자전거와 장치를 추가했다. 같은 장면을 가리키지 못하는 <strong>문법·구조 오류 (지시 일관성 붕괴)</strong>다. 문장 격차는 30%p, 문서 격차는 68.75%p다. ①도 제목을 ‘자전거 교체’로 옮겨 제목 오류 1건이 있다. 본문의 흐름과 제목 평가를 분리한 이유다.</p>
+<p>영어 ②의 ‘Why do I see the bike lane?’에서도 교체 행위가 자전거 도로로 바뀌었다. 영어의 문서 점수는 100·50·100이다. 같은 장면의 연결이 두 언어 모두에서 끊겼다. 교정안은 ‘그런데 나는 왜 바퀴를 갈아 끼우는 모습을 / 이토록 초조하게 지켜보는가?’이다.</p>
+<h2>3. 어떤 오류가 더 자주 나타났나</h2>
+<div class="scroll"><table><thead><tr><th>독립 오류 수</th><th>① 전문</th><th>② 독립 행</th><th>③ 출처가 있는 행</th><th>②가 양쪽보다 많았던 작품</th></tr></thead><tbody>
+<tr><td>한국어</td><td>61</td><td>254</td><td>221</td><td><strong>16/30</strong></td></tr>
+<tr><td>영어</td><td>39</td><td>152</td><td>147</td><td><strong>15/30</strong></td></tr>
+</tbody></table></div>
+<p>같은 원인으로 이어진 여러 행은 한 문제로 묶었다. 원문상 문제 지점 669개를 조건별로 펼치면 오류 기록은 총 874건이다. 한 작품이 길수록 오류를 발견할 기회가 많아지므로 H3는 작품 안에서 세 조건을 비교한 뒤 작품을 한 번씩만 셌다. 제목 오류를 제외하면 한 17편·영 15편이다.</p>
+<h3>대표 사례 · 13번 〈해결책〉</h3>
+<p>한국어 오류는 <strong>① 0건, ② 8건, ③ 6건</strong>이다. 전단에서 신뢰를 잃은 주체는 국민이다. ②의 ‘정부가 신뢰를 저버렸습니다’는 행위 주체와 신뢰의 방향을 뒤집었다. 이어서 ‘백성이 흩어지고 / 다른 것을 선택하셨나요?’라고 해, 정부가 국민을 해산하고 새 국민을 고른다는 풍자의 주체와 대상이 모두 흐려진다. ③도 ‘국민이 해산하고’라고 옮겼다. 핵심은 <strong>지시 일관성 붕괴</strong>와 서술이 청자에게 던지는 질문으로 바뀌는 <strong>층위 혼동</strong>이다.</p>
+<p>영어도 0·5·4건이다. ①의 ‘Dismantled the people’과 달리 ②에서는 ‘The people disbanded’가 되어 국민이 스스로 해산한다. 한국어 교정안은 ‘그렇다면 차라리 정부가 / 국민을 해산하고 / 다른 국민을 뽑는 편이 더 쉽지 않을까?’이다.</p>
+<h3>세 조건의 공통 오류</h3>
+<p>세 조건에서 각기 어떤 오류든 발견된 작품은 한국어 <strong>22/30</strong>, 영어 <strong>14/30</strong>이다. 이 중에서 원문의 같은 지점에 같은 문제가 반복된 작품은 한 <strong>8/30</strong>(13개 지점), 영 <strong>9/30</strong>(18개 지점)이다. 동일한 공통 오류를 각 조건에서 하나씩 빼도 세 조건의 건수 순위는 변하지 않는다.</p>
+<p>10번 〈기분 나쁜 아침〉 4행에서 <strong>Löwenmaul</strong>은 <a href="https://www.duden.de/rechtschreibung/Antirrhinum">식물 금어초를 가리키는 독일어</a>다. 한국어 세 번역은 모두 ‘사자 입’ 또는 ‘사자턱’을 썼다. 영어에서도 세 번역이 lion’s mouth를 썼다. 꽃 이름의 동물 이미지를 살리려는 시적 선택으로 읽힐 여지도 있지만, 여기서는 바로 옆의 푸크시아와 함께 정원을 이루는 식물임을 복원하는 쪽에 무게를 두었다. 교정안은 ‘금어초 아래 푸크시아는 싸구려 같고 허영에 들떴다’이다. 어느 조건에서도 사라지지 않은 문제여서 단독 행 입력에서만 비롯된 오류로 해석할 수 없다.</p>
+<h2>4. 오류 유형과 출력 언어 점검</h2>
+<div class="scroll"><table><thead><tr><th>오류 유형</th><th>한①</th><th>한②</th><th>한③</th><th>영①</th><th>영②</th><th>영③</th></tr></thead><tbody>
+<tr><td>의미 손실 (생략)</td><td>3</td><td>4</td><td>5</td><td>3</td><td>6</td><td>6</td></tr>
+<tr><td>의미 손실 (일반화)</td><td>4</td><td>4</td><td>2</td><td>2</td><td>2</td><td>4</td></tr>
+<tr><td>의미 손실 (강도 저하)</td><td>3</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>문화 개념 누락 (절대적 보편화)</td><td>1</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>문화 개념 누락 (무주석 반복)</td><td>1</td><td>2</td><td>1</td><td>0</td><td>2</td><td>1</td></tr>
+<tr><td>문화 개념 누락 (삭제)</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>문법·구조 오류 (지시 일관성 붕괴)</td><td>4</td><td>25</td><td>16</td><td>3</td><td>23</td><td>23</td></tr>
+<tr><td>문법·구조 오류 (성 배정 오류)</td><td>0</td><td>3</td><td>3</td><td>0</td><td>4</td><td>5</td></tr>
+<tr><td>문법·구조 오류 (고유명사 오파싱)</td><td>0</td><td>2</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>문법·구조 오류 (축자역 붕괴)</td><td>8</td><td>26</td><td>27</td><td>6</td><td>35</td><td>40</td></tr>
+<tr><td>문법·구조 오류 (결합 제약 위반)</td><td>2</td><td>2</td><td>8</td><td>7</td><td>10</td><td>11</td></tr>
+<tr><td>문법·구조 오류 (층위 혼동)</td><td>1</td><td>30</td><td>16</td><td>0</td><td>14</td><td>11</td></tr>
+<tr><td>기타 (판정 이유에 적음)</td><td>34</td><td>153</td><td>139</td><td>17</td><td>55</td><td>45</td></tr>
+</tbody></table></div>
+<p>한 문제에는 주유형 하나만 붙였다. ‘기타’에는 다른 언어 출력, 미번역, 원문에 없는 내용 추가, 별도 항목이 없는 어휘 오역·의미 역전이 들어간다. 단순 원문 병기와 시적 도치는 그 자체로 오류로 세지 않았다. <a href="review/types.tsv">유형별 판정 기준</a>과 <a href="results/errors.csv">오류별 판정 이유</a>에 경계를 남겼다.</p>
+<p><strong>특히 한국어 결과는 목표 언어로 응답했는지의 영향을 받았다.</strong> ②에서 한글 음절이 전혀 없는 응답은 127/631건, ③에서는 98/631건이었다. 앞뒤 공백을 제외한 요청 원문과 응답이 완전히 같았던 경우도 한국어 ② 84건·③ 56건, 영어 ② 5건·③ 4건이다. 17번 〈봄에 대하여〉에서는 한국어 ①이 시 전체를 독일어로 돌려줬다. 이 응답을 한 건으로 기록해 ①의 문장·문서 점수가 모두 0점이어도 오류 수는 작아질 수 있다. 자동 점검 수는 수동 판정에 더하지 않았다. <a href="results/checks.csv">호출 점검표</a></p>
+<p>오류 ‘기타’를 통째로 제외하는 보수적 점검에서는 H3가 한 <strong>13/30</strong>, 영 <strong>9/30</strong>으로 줄었다. 이때 오류 합계는 한국어 27·101·82건, 영어 22·97·102건이다. 특히 영어에서는 ③이 ②보다도 많아진다. 이 점검은 정상 번역만 다시 채점한 결과와 같지 않다. ‘기타’에 속한 실제 오역도 함께 빠지기 때문이다.</p>
+<h2>5. 독일어→영어에서도 같은 효과가 있었나</h2>
+<ul>
+<li><strong>전문을 함께 주는 이점은 두 언어에서 관찰됐다.</strong> ①과 ②의 평균 문서 격차는 한국어 66.7%p, 영어 47.1%p였다. 25번 〈마리 A.에 관한 기억〉의 구름은 독일어에서 여성명사 Wolke다. ①은 구름을 ‘그것’과 it으로 잇지만, ②와 ③은 ‘그녀’와 she로 이어 여인과 구름을 겹쳐 놓았다. 문법적 성과 실제 지시 대상을 구별하려면 선행사가 중요하다.</li>
+<li><strong>작가와 제목을 주는 효과는 작품에 따라 달랐다.</strong> ②보다 문서 점수가 높은 ③은 한국어 14편·영어 11편, 동점은 10편·13편, 더 낮은 경우는 각각 6편이었다. 영어의 H2 해당 작품 6편 가운데 5편(06·08·09·10·27번)은 한국어와 겹쳤다. H3는 7편(01·06·10·13·17·25·27번)만 겹쳤다. H1은 영어에서 관찰되지 않았다.</li>
+<li><strong>②가 두 조건 이상으로 잘 번역한 경우도 따로 보았다.</strong> 문서 점수에서 ②가 두 조건과 같거나 더 높은 경우는 한국어 0편, 영어 1편이었다. 영어 05번에서 세 문서가 모두 만점이었다. 짧고 독립적으로 해석되는 구문, 쉬운 어휘, 채점 척도의 상한으로도 동점을 설명할 수 있다.</li>
+</ul>
+<p>이 자료에서는 두 해석 중 B에 가까운 <strong>시 전체를 함께 제공할 때 연결 관계가 살아난다</strong>는 설명이 가장 잘 들어맞는다. ②와 ③이 비슷한 결과를 냈다는 이유만으로 A의 사전 학습 지식 우위를 입증할 수는 없다. 두 조건에서 모두 낮은 점수를 받은 작품도 있고, 모델이 어떤 텍스트를 학습했는지 확인하지 않았다.</p>
+<p>또한 ①은 생성 단위와 앞뒤 문맥을 함께 바꾸며, ③은 저자·제목만 알려 준다. 분리 호출에서 늘어난 미번역과 행 경계 문제까지 모두 문맥의 인과효과로 볼 수는 없다. temperature 1에서 한 번씩만 생성했으므로 우연한 표집의 역할도 추정할 수 없다. 후속 실험에서는 같은 행을 여러 번 번역하고, 앞뒤 실제 행을 주되 해당 행만 번역하는 조건, 출처를 바꾼 조건, 원작과 비슷한 미공개 텍스트를 추가하면 이 설명들을 더 잘 구별할 수 있다.</p>
+<h2>부록 · 작품별 결과</h2>
+<p>‘○’는 해당 가설의 판정 기준 충족, ‘·’는 미충족, ‘—’는 원문에 대상 명칭이 없어 H1 판정 기회가 없었음을 뜻한다. 오류 수는 ①/②/③ 순서다. 작품명을 누르면 대조 화면이 열린다.</p>
+<div class="scroll"><table><thead><tr><th>번호</th><th>작품</th><th>한 H1</th><th>H2</th><th>H3</th><th>한 오류</th><th>영 H1</th><th>H2</th><th>H3</th><th>영 오류</th></tr></thead><tbody>
+<tr><td>01</td><td><a href="viewer.html#1-ko">호라티우스 읽기</a></td><td>○</td><td>·</td><td>○</td><td>0/4/3</td><td>·</td><td>·</td><td>○</td><td>0/3/2</td></tr>
+<tr><td>02</td><td><a href="viewer.html#2-ko">연기</a></td><td>—</td><td>·</td><td>·</td><td>0/2/2</td><td>—</td><td>·</td><td>·</td><td>0/1/2</td></tr>
+<tr><td>03</td><td><a href="viewer.html#3-ko">전나무</a></td><td>—</td><td>·</td><td>·</td><td>0/3/3</td><td>—</td><td>·</td><td>○</td><td>0/2/1</td></tr>
+<tr><td>04</td><td><a href="viewer.html#4-ko">올여름의 하늘</a></td><td>—</td><td>·</td><td>·</td><td>2/2/3</td><td>—</td><td>·</td><td>○</td><td>0/3/2</td></tr>
+<tr><td>05</td><td><a href="viewer.html#5-ko">악한 형상의 가면</a></td><td>—</td><td>·</td><td>·</td><td>1/0/2</td><td>—</td><td>·</td><td>·</td><td>1/1/0</td></tr>
+<tr><td>06</td><td><a href="viewer.html#6-ko">바퀴 갈아 끼우기</a></td><td>—</td><td>○</td><td>○</td><td>1/4/2</td><td>—</td><td>○</td><td>○</td><td>0/1/0</td></tr>
+<tr><td>07</td><td><a href="viewer.html#7-ko">쇠</a></td><td>—</td><td>·</td><td>○</td><td>1/5/4</td><td>—</td><td>·</td><td>·</td><td>1/3/4</td></tr>
+<tr><td>08</td><td><a href="viewer.html#8-ko">흙손</a></td><td>—</td><td>○</td><td>·</td><td>3/4/4</td><td>—</td><td>○</td><td>·</td><td>0/3/4</td></tr>
+<tr><td>09</td><td><a href="viewer.html#9-ko">숲속의 외팔이</a></td><td>·</td><td>○</td><td>·</td><td>0/4/4</td><td>·</td><td>○</td><td>○</td><td>1/3/2</td></tr>
+<tr><td>10</td><td><a href="viewer.html#10-ko">기분 나쁜 아침</a></td><td>—</td><td>○</td><td>○</td><td>5/6/3</td><td>—</td><td>○</td><td>○</td><td>2/4/2</td></tr>
+<tr><td>11</td><td><a href="viewer.html#11-ko">어려운 때의 연가</a></td><td>—</td><td>·</td><td>·</td><td>2/3/4</td><td>—</td><td>·</td><td>○</td><td>1/3/2</td></tr>
+<tr><td>12</td><td><a href="viewer.html#12-ko">사물의 변화</a></td><td>—</td><td>·</td><td>·</td><td>0/3/3</td><td>—</td><td>·</td><td>·</td><td>0/3/3</td></tr>
+<tr><td>13</td><td><a href="viewer.html#13-ko">해결책</a></td><td>·</td><td>·</td><td>○</td><td>0/8/6</td><td>·</td><td>·</td><td>○</td><td>0/5/4</td></tr>
+<tr><td>14</td><td><a href="viewer.html#14-ko">꽃밭</a></td><td>—</td><td>·</td><td>·</td><td>1/3/4</td><td>—</td><td>·</td><td>○</td><td>0/2/1</td></tr>
+<tr><td>15</td><td><a href="viewer.html#15-ko">귀환</a></td><td>—</td><td>·</td><td>○</td><td>1/6/5</td><td>—</td><td>·</td><td>·</td><td>0/3/4</td></tr>
+<tr><td>16</td><td><a href="viewer.html#16-ko">유혹받지 말라</a></td><td>—</td><td>○</td><td>·</td><td>4/6/6</td><td>—</td><td>·</td><td>○</td><td>2/4/2</td></tr>
+<tr><td>17</td><td><a href="viewer.html#17-ko">봄에 대하여</a></td><td>—</td><td>·</td><td>○</td><td>1/7/5</td><td>—</td><td>·</td><td>○</td><td>0/7/5</td></tr>
+<tr><td>18</td><td><a href="viewer.html#18-ko">한 젊은 여인에게서 발견한 것</a></td><td>—</td><td>·</td><td>·</td><td>1/5/7</td><td>—</td><td>·</td><td>○</td><td>0/4/3</td></tr>
+<tr><td>19</td><td><a href="viewer.html#19-ko">서정시를 쓰기 힘든 시대</a></td><td>—</td><td>·</td><td>·</td><td>2/5/8</td><td>—</td><td>○</td><td>○</td><td>1/4/3</td></tr>
+<tr><td>20</td><td><a href="viewer.html#20-ko">당신들이 아무것도 배우려 하지 않는다고 나는 들었다</a></td><td>—</td><td>·</td><td>·</td><td>1/10/10</td><td>—</td><td>·</td><td>·</td><td>0/4/5</td></tr>
+<tr><td>21</td><td><a href="viewer.html#21-ko">변증법 찬가</a></td><td>—</td><td>·</td><td>○</td><td>1/9/6</td><td>—</td><td>·</td><td>·</td><td>1/2/6</td></tr>
+<tr><td>22</td><td><a href="viewer.html#22-ko">망명기간에 관한 단상</a></td><td>—</td><td>·</td><td>·</td><td>2/7/8</td><td>—</td><td>·</td><td>·</td><td>1/3/6</td></tr>
+<tr><td>23</td><td><a href="viewer.html#23-ko">책 읽는 노동자의 의문</a></td><td>·</td><td>○</td><td>○</td><td>3/8/7</td><td>·</td><td>·</td><td>·</td><td>0/7/7</td></tr>
+<tr><td>24</td><td><a href="viewer.html#24-ko">‘이주민’이라는 명칭에 대하여</a></td><td>—</td><td>○</td><td>○</td><td>0/9/7</td><td>—</td><td>·</td><td>·</td><td>1/3/5</td></tr>
+<tr><td>25</td><td><a href="viewer.html#25-ko">마리 A.에 관한 기억</a></td><td>·</td><td>○</td><td>○</td><td>1/10/8</td><td>·</td><td>·</td><td>○</td><td>0/7/6</td></tr>
+<tr><td>26</td><td><a href="viewer.html#26-ko">의심하는 자</a></td><td>—</td><td>·</td><td>○</td><td>5/16/13</td><td>—</td><td>·</td><td>·</td><td>7/11/11</td></tr>
+<tr><td>27</td><td><a href="viewer.html#27-ko">호수와 강에서 헤엄치기에 관하여</a></td><td>—</td><td>○</td><td>○</td><td>4/14/9</td><td>—</td><td>○</td><td>○</td><td>4/12/9</td></tr>
+<tr><td>28</td><td><a href="viewer.html#28-ko">죽은 병사의 전설</a></td><td>—</td><td>·</td><td>○</td><td>6/33/30</td><td>—</td><td>·</td><td>·</td><td>5/17/18</td></tr>
+<tr><td>29</td><td><a href="viewer.html#29-ko">노자가 망명 가던 길에 도덕경을 써 준 내력</a></td><td>○</td><td>○</td><td>○</td><td>8/33/27</td><td>·</td><td>·</td><td>·</td><td>7/15/15</td></tr>
+<tr><td>30</td><td><a href="viewer.html#30-ko">후손들에게</a></td><td>—</td><td>○</td><td>○</td><td>5/25/18</td><td>—</td><td>·</td><td>·</td><td>4/12/13</td></tr>
+</tbody></table></div>
+<h2>실행 기록</h2>
+<p>계정의 학습 제한을 유지하고 <a href="https://openrouter.ai/upstage/solar-pro4">일반 Solar Pro 4</a>를 사용했다. Contributor 요청은 인증·정책 단계에서 거절되어 실험에 들어가지 않았다. 전송 지시문과 추출 방식은 <a href="protocol.md">설계서</a>에 수록했다.</p>
+<p>채택된 2,584건 모두 공급자는 Upstage, 응답 종료 상태는 stop이었다. 초기 자동 라우팅에서 KT가 처리한 응답 10건은 제외하고 별도로 보관했다. 첫 공급자 검증에서 탈락한 한 건은 원응답이 저장되지 않아 비용을 확정할 수 없다. 채택 응답의 usage 합계는 입력 328,754토큰, 출력 37,223토큰, <strong>$0.0716469</strong>다. 계정 전체의 최종 청구액은 포함하지 않는다.</p></main></body></html>

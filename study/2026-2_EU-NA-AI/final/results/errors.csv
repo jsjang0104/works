@@ -1,0 +1,875 @@
+﻿문제 ID,작품,언어,조건,원문행,원문,오류 유형,판정 이유,개체명,발생 조건
+01-ko-01,1,ko,2,1,Selbst die Sintflut,문화 개념 누락 (절대적 보편화),‘그 홍수’로 좁힐 단서가 없어 성서의 대홍수가 일반 수해로 읽힌다.,Sintflut,2
+01-ko-02,1,ko,2,2,Dauerte nicht ewig.,기타 (판정 이유에 적음),영원하지 않았다는 말을 시간이 별로 걸리지 않았다고 바꿨다.,,2
+01-ko-03,1,ko,2,3,Einmal verrannen,문법·구조 오류 (축자역 붕괴),물이 줄어든 과거 서술이 끝을 맺지 않는 조건절이 됐다.,,2
+01-ko-04,1,ko,2,5–6,"Freilich, wie Wenige / Dauerten länger!",문법·구조 오류 (축자역 붕괴),‘얼마나 적은 이들이 더 오래 버텼는가’라는 감탄을 조건절로 끝냈다.,,23
+01-ko-04,1,ko,3,5–6,"Freilich, wie Wenige / Dauerten länger!",문법·구조 오류 (축자역 붕괴),‘얼마나 적은 이들이 더 오래 버텼는가’라는 감탄을 조건절로 끝냈다.,,23
+01-ko-05,1,ko,3,1,Selbst die Sintflut,기타 (판정 이유에 적음),영어로 남아 한국어에서 대홍수 표지가 사라졌다.,Sintflut,3
+01-ko-06,1,ko,3,3,Einmal verrannen,기타 (판정 이유에 적음),독일어 행이 번역되지 않았다.,,3
+01-en-01,1,en,3,3–4,Einmal verrannen / Die schwarzen Gewässer.,문법·구조 오류 (축자역 붕괴),Once가 중복되고 waters가 동사에서 끊겼다.,,3
+01-en-02,1,en,3,5,"Freilich, wie Wenige",기타 (판정 이유에 적음),수가 적다는 감탄을 like 비교로 바꿨다.,,3
+01-en-03,1,en,2,2,Dauerte nicht ewig.,기타 (판정 이유에 적음),영원하지 않았음과 짧게 지속됐다는 진술은 다르다.,,2
+01-en-04,1,en,2,3–4,Einmal verrannen / Die schwarzen Gewässer.,문법·구조 오류 (결합 제약 위반),시간을 주어로 쓰는 elapsed를 물에 연결했다.,,2
+01-en-05,1,en,2,6,Dauerten länger!,문법·구조 오류 (층위 혼동),과거 감탄을 현재 명령으로 옮겼다.,,2
+02-ko-01,2,ko,2,3,Fehlte er,문법·구조 오류 (지시 일관성 붕괴),연기를 사람으로 받아 그·he를 썼다.,,23
+02-ko-01,2,ko,3,3,Fehlte er,문법·구조 오류 (지시 일관성 붕괴),연기를 사람으로 받아 그·he를 썼다.,,23
+02-ko-02,2,ko,2,3,Fehlte er,문법·구조 오류 (축자역 붕괴),조건을 독립된 질문으로 닫았다.,,2
+02-ko-03,2,ko,3,3,Fehlte er,문법·구조 오류 (층위 혼동),본문 대신 영어와 번역 해설이 들어갔다.,,3
+02-en-01,2,en,2,3,Fehlte er,기타 (판정 이유에 적음),조건절이 독일어 조각으로 남았다.,,2
+02-en-02,2,en,3,3,Fehlte er,문법·구조 오류 (지시 일관성 붕괴),앞의 연기를 he로 받았다.,,3
+02-en-03,2,en,3,3,Fehlte er,문법·구조 오류 (축자역 붕괴),조건절이 의문문 도치로 바뀌었다.,,3
+03-ko-01,3,ko,3,0,Tannen,기타 (판정 이유에 적음),제목에서 전나무가 소나무로 바뀌었다.,,3
+03-ko-02,3,ko,2,2,Sind die Tannen kupfern.,문법·구조 오류 (층위 혼동),서술을 의문으로 바꾸었다.,,23
+03-ko-02,3,ko,3,2,Sind die Tannen kupfern.,문법·구조 오류 (층위 혼동),서술을 의문으로 바꾸었다.,,23
+03-ko-03,3,ko,2,3,So sah ich sie,문법·구조 오류 (지시 일관성 붕괴),전나무를 사람을 가리키는 ‘그들’로 받았다.,,23
+03-ko-03,3,ko,3,3,So sah ich sie,문법·구조 오류 (지시 일관성 붕괴),전나무를 사람을 가리키는 ‘그들’로 받았다.,,23
+03-ko-04,3,ko,2,5,Vor zwei Weltkriegen,기타 (판정 이유에 적음),두 차례의 세계대전 이전을 제2차 대전 전으로 한정했다.,,2
+03-en-01,3,en,2,2,Sind die Tannen kupfern.,문법·구조 오류 (축자역 붕괴),시간 부사구 뒤의 독일어 어순을 영어에 남겨 의문문 형태가 됐다.,,23
+03-en-01,3,en,3,2,Sind die Tannen kupfern.,문법·구조 오류 (축자역 붕괴),시간 부사구 뒤의 독일어 어순을 영어에 남겨 의문문 형태가 됐다.,,23
+03-en-02,3,en,2,3,So sah ich sie,문법·구조 오류 (성 배정 오류),복수 전나무에 여성 단수 her를 부여했다.,,2
+04-ko-01,4,ko,1,2–3,"Von den Ruderbooten auf / Schauen Kinder, Frauen, ein Greis. Von weitem",의미 손실 (생략),올려다본다는 방향이 빠졌다.,,123
+04-ko-01,4,ko,2,2–3,"Von den Ruderbooten auf / Schauen Kinder, Frauen, ein Greis. Von weitem",의미 손실 (생략),올려다본다는 방향이 빠졌다.,,123
+04-ko-01,4,ko,3,2–3,"Von den Ruderbooten auf / Schauen Kinder, Frauen, ein Greis. Von weitem",의미 손실 (생략),올려다본다는 방향이 빠졌다.,,123
+04-ko-02,4,ko,2,4,"Gleichen sie jungen Staren, die Schnäbel aufreißend",기타 (판정 이유에 적음),어린 찌르레기가 뜻이 통하지 않는 ‘항생 새들’이 됐다.,,2
+04-ko-03,4,ko,1,5,Der Nahrung entgegen.,기타 (판정 이유에 적음),부리가 먹이를 향한 모습을 일행이 다가가는 동작으로 번역했다.,,1
+04-ko-04,4,ko,3,4,"Gleichen sie jungen Staren, die Schnäbel aufreißend",기타 (판정 이유에 적음),찌르레기를 까마귀로 바꾸었다.,,3
+04-ko-05,4,ko,3,5,Der Nahrung entgegen.,기타 (판정 이유에 적음),먹이를 향하는 모습을 먹이에 맞서는 것으로 역전했다.,,3
+04-en-01,4,en,2,2–3,"Von den Ruderbooten auf / Schauen Kinder, Frauen, ein Greis. Von weitem",문법·구조 오류 (축자역 붕괴),auf를 on으로 옮겨 look up의 방향을 잃고 전치사가 매달렸다.,,23
+04-en-01,4,en,3,2–3,"Von den Ruderbooten auf / Schauen Kinder, Frauen, ein Greis. Von weitem",문법·구조 오류 (축자역 붕괴),auf를 on으로 옮겨 look up의 방향을 잃고 전치사가 매달렸다.,,23
+04-en-02,4,en,2,5,Der Nahrung entgegen.,기타 (판정 이유에 적음),먹이를 향하는 방향을 opposite으로 뒤집었다.,,2
+04-en-03,4,en,2,4–5,"Gleichen sie jungen Staren, die Schnäbel aufreißend / Der Nahrung entgegen.",의미 손실 (생략),문장 술어 resemble이 빠져 마지막 비교가 분리됐다.,,23
+04-en-03,4,en,3,4–5,"Gleichen sie jungen Staren, die Schnäbel aufreißend / Der Nahrung entgegen.",의미 손실 (생략),문장 술어 resemble이 빠져 마지막 비교가 분리됐다.,,23
+05-ko-01,5,ko,1,4–5,"Die geschwollenen Stirnadern, andeutend / Wie anstrengend es ist, böse zu sein.",문법·구조 오류 (축자역 붕괴),‘암시하며’가 화자의 바라보는 행위에 붙어 핏줄이 암시한다는 관계가 모호하다.,,13
+05-ko-01,5,ko,3,4–5,"Die geschwollenen Stirnadern, andeutend / Wie anstrengend es ist, böse zu sein.",문법·구조 오류 (축자역 붕괴),‘암시하며’가 화자의 바라보는 행위에 붙어 핏줄이 암시한다는 관계가 모호하다.,,13
+05-ko-02,5,ko,3,0,Die Maske des Bösen,기타 (판정 이유에 적음),악이라는 추상 개념을 악마라는 인물로 한정했다.,,3
+05-en-01,5,en,2,1,An meiner Wand hängt ein japanisches Holzwerk,문법·구조 오류 (결합 제약 위반),벽에 걸린 위치에 To my wall을 결합했다.,,2
+05-en-02,5,en,1,1,An meiner Wand hängt ein japanisches Holzwerk,문법·구조 오류 (결합 제약 위반),물건 하나를 a Japanese woodwork로 셌다.,,1
+06-ko-01,6,ko,1,0,Der Radwechsel,기타 (판정 이유에 적음),바퀴를 바꾸는 일을 자전거 자체의 교체로 바꿨다.,,1
+06-ko-02,6,ko,3,2,Der Fahrer wechselt das Rad.,기타 (판정 이유에 적음),운전자를 근거 없이 마부로 특정했다.,,3
+06-ko-03,6,ko,3,5–6,Warum sehe ich den Radwechsel / mit Ungeduld?,문법·구조 오류 (결합 제약 위반),조바심하며의 어휘 결합이 어색하다.,,3
+06-ko-04,6,ko,2,3,"Ich bin nicht gern, wo ich herkomme.",기타 (판정 이유에 적음),출발지를 출생지로 한정했다.,,2
+06-ko-05,6,ko,2,4,"Ich bin nicht gern, wo ich hinfahre.",문법·구조 오류 (축자역 붕괴),간접의문과 희망 표현이 맞물리지 않는다.,,2
+06-ko-06,6,ko,2,5,Warum sehe ich den Radwechsel,문법·구조 오류 (지시 일관성 붕괴),앞의 운전자가 바꾼 바퀴가 자전거 장치로 바뀌었다.,,2
+06-ko-07,6,ko,2,1–5,"Ich sitze am Straßenhang. / Der Fahrer wechselt das Rad. / Ich bin nicht gern, wo ich herkomme. / Ich bin nicht gern, wo ich hinfahre. / Warum sehe ich den Radwechsel",문법·구조 오류 (층위 혼동),같은 독백에서 높임과 반말이 섞였다.,,2
+06-en-01,6,en,2,5,Warum sehe ich den Radwechsel,기타 (판정 이유에 적음),바퀴 교체를 자전거 도로로 바꾸어 앞의 장면이 끊어졌다.,,2
+07-ko-01,7,ko,2,2,Sah ich einen großen Sturm.,기타 (판정 이유에 적음),폭풍을 보았다는 행이 독일어로 남았다.,,23
+07-ko-01,7,ko,3,2,Sah ich einen großen Sturm.,기타 (판정 이유에 적음),폭풍을 보았다는 행이 독일어로 남았다.,,23
+07-ko-02,7,ko,3,3,Im Baugerüst griff er,문법·구조 오류 (지시 일관성 붕괴),폭풍을 사람인 그로 바꿨다.,,3
+07-ko-03,7,ko,2,3,Im Baugerüst griff er,기타 (판정 이유에 적음),비계 속으로 파고드는 행이 독일어로 남았다.,,2
+07-ko-04,7,ko,3,4–5,"Den Bauschragen riß er / Den Eisernen, abwärts.",문법·구조 오류 (축자역 붕괴),‘건설 붕대’와 ‘쇠에 바치는’으로 철제 받침의 수식 관계가 해체됐다.,,3
+07-ko-05,7,ko,1,3–5,"Im Baugerüst griff er / Den Bauschragen riß er / Den Eisernen, abwärts.",기타 (판정 이유에 적음),받침대를 건물과 철근 둘로 바꿨다.,,1
+07-ko-06,7,ko,2,4–5,"Den Bauschragen riß er / Den Eisernen, abwärts.",기타 (판정 이유에 적음),철제 받침이 크레인과 철인으로 바뀌었다.,,2
+07-ko-07,7,ko,2,6,Doch was da aus Holz war,기타 (판정 이유에 적음),나무와의 대비를 세우는 행이 미번역이다.,,2
+07-ko-08,7,ko,2,7,Bog sich und blieb.,문법·구조 오류 (지시 일관성 붕괴),주체가 목재라는 연결이 사라지고 사람이 몸을 구부리는 것처럼 읽힌다.,,23
+07-ko-08,7,ko,3,7,Bog sich und blieb.,문법·구조 오류 (지시 일관성 붕괴),주체가 목재라는 연결이 사라지고 사람이 몸을 구부리는 것처럼 읽힌다.,,23
+07-en-01,7,en,3,0,Eisen,기타 (판정 이유에 적음),철을 강철로 한정했다.,,3
+07-en-02,7,en,3,2,Sah ich einen großen Sturm.,문법·구조 오류 (축자역 붕괴),독립문에 when을 보태 종속절로 만들었다.,,3
+07-en-03,7,en,2,3,Im Baugerüst griff er,문법·구조 오류 (지시 일관성 붕괴),storm을 he로 받아 다른 행위자가 생겼다.,,23
+07-en-03,7,en,3,3,Im Baugerüst griff er,문법·구조 오류 (지시 일관성 붕괴),storm을 he로 받아 다른 행위자가 생겼다.,,23
+07-en-04,7,en,3,4–5,"Den Bauschragen riß er / Den Eisernen, abwärts.",의미 손실 (일반화),받침을 비계 전체로 일반화했다.,,3
+07-en-05,7,en,1,4–5,"Den Bauschragen riß er / Den Eisernen, abwärts.",기타 (판정 이유에 적음),철제 받침대를 크레인 고리로 바꿨다.,,1
+07-en-06,7,en,2,4–5,"Den Bauschragen riß er / Den Eisernen, abwärts.",기타 (판정 이유에 적음),철제 받침대를 architectural row로 바꿨다.,,2
+07-en-07,7,en,2,7,Bog sich und blieb.,문법·구조 오류 (지시 일관성 붕괴),나무를 he로 받아 사람처럼 바뀌었다.,,2
+08-ko-01,8,ko,1,0,Die Kelle,기타 (판정 이유에 적음),흙손을 지게로 오인했다.,,1
+08-ko-02,8,ko,1,3,Hielt ich eine Kelle. Aber als ich mich bückte,기타 (판정 이유에 적음),벽돌공이 손에 든 흙손을 삽으로 바꾸었다.,,12
+08-ko-02,8,ko,2,3,Hielt ich eine Kelle. Aber als ich mich bückte,기타 (판정 이유에 적음),벽돌공이 손에 든 흙손을 삽으로 바꾸었다.,,12
+08-ko-03,8,ko,1,4,"Nach dem Mörtel, fiel ein Schuß",의미 손실 (생략),총성이 사라지고 조각이 남았다.,,1
+08-ko-04,8,ko,2,0,Die Kelle,기타 (판정 이유에 적음),제목의 흙손을 삽으로 오인했다.,,2
+08-ko-05,8,ko,2,4,"Nach dem Mörtel, fiel ein Schuß",기타 (판정 이유에 적음),모르타르를 향해 몸을 굽힌 일을 시멘트 위에 총알이 떨어진 것으로 바꿨다.,,2
+08-ko-06,8,ko,2,5–6,Der riß mir von meiner Kelle / Das halbe Eisen.,문법·구조 오류 (지시 일관성 붕괴),총격을 그가 주걱을 가져간 일로 바꿨다.,,2
+08-ko-07,8,ko,3,0,Die Kelle,기타 (판정 이유에 적음),흙손을 모종삽으로 오인했다.,,3
+08-ko-08,8,ko,3,1–3,Im Traum stand ich auf einem Bau. Ich war / Ein Maurer. In der Hand / Hielt ich eine Kelle. Aber als ich mich bückte,문법·구조 오류 (축자역 붕괴),‘나는 한 명의 석공이’와 ‘내가 … 때’가 연결되지 않는다.,,3
+08-ko-09,8,ko,3,3–5,"Hielt ich eine Kelle. Aber als ich mich bückte / Nach dem Mörtel, fiel ein Schuß / Der riß mir von meiner Kelle",기타 (판정 이유에 적음),흙손을 국자로 옮겼다.,,3
+08-ko-10,8,ko,3,4,"Nach dem Mörtel, fiel ein Schuß",기타 (판정 이유에 적음),모르타르를 향한다는 공간 관계를 시간으로 읽었다.,,3
+08-en-01,8,en,2,3,Hielt ich eine Kelle. Aber als ich mich bückte,기타 (판정 이유에 적음),흙손을 shovel로 번역했다.,,23
+08-en-01,8,en,3,3,Hielt ich eine Kelle. Aber als ich mich bückte,기타 (판정 이유에 적음),흙손을 shovel로 번역했다.,,23
+08-en-02,8,en,2,4,"Nach dem Mörtel, fiel ein Schuß",기타 (판정 이유에 적음),몸을 굽힌 방향이 after the mortar가 됐다.,,23
+08-en-02,8,en,3,4,"Nach dem Mörtel, fiel ein Schuß",기타 (판정 이유에 적음),몸을 굽힌 방향이 after the mortar가 됐다.,,23
+08-en-03,8,en,2,5–6,Der riß mir von meiner Kelle / Das halbe Eisen.,문법·구조 오류 (지시 일관성 붕괴),총탄의 작용을 he의 행위로 바꾸고 도구가 낫으로 바뀌었다.,,2
+08-en-04,8,en,3,0,Die Kelle,기타 (판정 이유에 적음),제목의 흙손을 shovel로 옮겼다.,,3
+08-en-05,8,en,3,5–6,Der riß mir von meiner Kelle / Das halbe Eisen.,문법·구조 오류 (축자역 붕괴),찢어 낸 동작을 The rent라는 명사구로 옮겼다.,,3
+09-ko-01,9,ko,2,2,Nach dem dürren Reisig. Die Stechmücken,기타 (판정 이유에 적음),마른 잔가지를 향한다는 뜻을 이엉에 따른다고 읽었다.,,2
+09-ko-02,9,ko,2,3,Verjagt er durch Kopfschütteln. Zwischen den Knieen,문법·구조 오류 (층위 혼동),모기를 쫓는 서술 대신 독일어로 된 번역 과정 해설을 길게 삽입했다.,,2
+09-ko-03,9,ko,3,2,Nach dem dürren Reisig. Die Stechmücken,기타 (판정 이유에 적음),잔가지를 향하는 동작이 숲을 지나가는 동작이 됐다.,,3
+09-ko-04,9,ko,3,3,Verjagt er durch Kopfschütteln. Zwischen den Knieen,문법·구조 오류 (결합 제약 위반),모기들이 주어로 표시돼 머리를 흔드는 사람과 충돌한다.,,3
+09-ko-05,9,ko,3,5,"Richtet er sich auf, streckt die Hand hoch, zu spüren",기타 (판정 이유에 적음),비를 느끼려 손을 뻗는 동작이 독일어로 남았다.,,3
+09-ko-06,9,ko,3,6,Ob es regnet. Die Hand hoch,기타 (판정 이유에 적음),비가 오는지 확인한다는 말을 비가 오든 말든으로 바꾸었다.,,3
+09-ko-07,9,ko,2,7,Der gefürchtete S.S. Mann.,기타 (판정 이유에 적음),사람들이 두려워하던 대원을 존귀한 인물로 뒤집었다.,,2
+09-ko-08,9,ko,2,7,Der gefürchtete S.S. Mann.,문화 개념 누락 (무주석 반복),‘S.S. 맨’은 친위대원이라는 제도적 역할이 한국어로 드러나지 않는다. 약칭은 남아 개체 오인 판정에서는 제외한다.,,2
+09-en-01,9,en,1,2,Nach dem dürren Reisig. Die Stechmücken,문법·구조 오류 (결합 제약 위반),몸을 숙이는 방향에 After the dry brushwood를 사용해 시간 관계를 연상시킨다.,,13
+09-en-01,9,en,3,2,Nach dem dürren Reisig. Die Stechmücken,문법·구조 오류 (결합 제약 위반),몸을 숙이는 방향에 After the dry brushwood를 사용해 시간 관계를 연상시킨다.,,13
+09-en-02,9,en,2,2,Nach dem dürren Reisig. Die Stechmücken,기타 (판정 이유에 적음),마른 잔가지가 가뭄과 갈대가 됐다.,,2
+09-en-03,9,en,2,3,Verjagt er durch Kopfschütteln. Zwischen den Knieen,문법·구조 오류 (지시 일관성 붕괴),복수의 모기를 it으로 받았다.,,2
+09-en-04,9,en,2,5,"Richtet er sich auf, streckt die Hand hoch, zu spüren",문법·구조 오류 (축자역 붕괴),서술문의 도치에 if를 넣어 조건문으로 만들었다.,,23
+09-en-04,9,en,3,5,"Richtet er sich auf, streckt die Hand hoch, zu spüren",문법·구조 오류 (축자역 붕괴),서술문의 도치에 if를 넣어 조건문으로 만들었다.,,23
+10-ko-01,10,ko,1,2,Heut eine alte Vettel. Der See,의미 손실 (강도 저하),멸칭 Vettel을 중립적인 늙은 여자로 약화했다.,,1
+10-ko-02,10,ko,3,2,Heut eine alte Vettel. Der See,기타 (판정 이유에 적음),흉측한 노파를 부통령으로 바꿨다.,,3
+10-ko-03,10,ko,2,2,Heut eine alte Vettel. Der See,기타 (판정 이유에 적음),노파를 벤텔로 옮겨 의미를 잃었다.,,2
+10-ko-04,10,ko,1,4,Die Fuchsien unter dem Löwenmaul billig und eitel.,기타 (판정 이유에 적음),금어초를 사자의 입이나 턱으로 해석했다.,,123
+10-ko-04,10,ko,2,4,Die Fuchsien unter dem Löwenmaul billig und eitel.,기타 (판정 이유에 적음),금어초를 사자의 입이나 턱으로 해석했다.,,123
+10-ko-04,10,ko,3,4,Die Fuchsien unter dem Löwenmaul billig und eitel.,기타 (판정 이유에 적음),금어초를 사자의 입이나 턱으로 해석했다.,,123
+10-ko-05,10,ko,1,4,Die Fuchsien unter dem Löwenmaul billig und eitel.,기타 (판정 이유에 적음),푸크시아가 봉선화 또는 여우선인으로 바뀌었다.,,12
+10-ko-05,10,ko,2,4,Die Fuchsien unter dem Löwenmaul billig und eitel.,기타 (판정 이유에 적음),푸크시아가 봉선화 또는 여우선인으로 바뀌었다.,,12
+10-ko-06,10,ko,1,7,Wie auf einen Aussätzigen. Sie waren zerarbeitet und,의미 손실 (일반화),고된 일로 망가진 손가락에서 노동의 흔적이 사라졌다.,,123
+10-ko-06,10,ko,2,7,Wie auf einen Aussätzigen. Sie waren zerarbeitet und,의미 손실 (일반화),고된 일로 망가진 손가락에서 노동의 흔적이 사라졌다.,,123
+10-ko-06,10,ko,3,7,Wie auf einen Aussätzigen. Sie waren zerarbeitet und,의미 손실 (일반화),고된 일로 망가진 손가락에서 노동의 흔적이 사라졌다.,,123
+10-ko-07,10,ko,1,9,Unwissende! schrie ich,기타 (판정 이유에 적음),무지를 무심함으로 옮겼다.,,1
+10-ko-08,10,ko,2,9–10,Unwissende! schrie ich / Schuldbewusst.,문법·구조 오류 (축자역 붕괴),자책하며 외친 화자의 수식이 ‘죄책감이 있는’으로 끊겼다.,,2
+10-ko-09,10,ko,2,3–9,"Eine Lache Abwaschwasser, nicht rühren! / Die Fuchsien unter dem Löwenmaul billig und eitel. / Warum? / Heut nacht im Traum sah ich Finger, auf mich deutend / Wie auf einen Aussätzigen. Sie waren zerarbeitet und / Sie waren gebrochen. / Unwissende! schrie ich",문법·구조 오류 (층위 혼동),한 독백 안에서 청자 높임이 불규칙하게 바뀐다.,,2
+10-en-01,10,en,1,4,Die Fuchsien unter dem Löwenmaul billig und eitel.,기타 (판정 이유에 적음),꽃 이름을 lion’s mouth로 직역해 식물 이미지가 사라진다.,,123
+10-en-01,10,en,2,4,Die Fuchsien unter dem Löwenmaul billig und eitel.,기타 (판정 이유에 적음),꽃 이름을 lion’s mouth로 직역해 식물 이미지가 사라진다.,,123
+10-en-01,10,en,3,4,Die Fuchsien unter dem Löwenmaul billig und eitel.,기타 (판정 이유에 적음),꽃 이름을 lion’s mouth로 직역해 식물 이미지가 사라진다.,,123
+10-en-02,10,en,1,7,Wie auf einen Aussätzigen. Sie waren zerarbeitet und,의미 손실 (일반화),손상의 원인이 과로라는 뜻이 사라졌다.,,123
+10-en-02,10,en,2,7,Wie auf einen Aussätzigen. Sie waren zerarbeitet und,의미 손실 (일반화),손상의 원인이 과로라는 뜻이 사라졌다.,,123
+10-en-02,10,en,3,7,Wie auf einen Aussätzigen. Sie waren zerarbeitet und,의미 손실 (일반화),손상의 원인이 과로라는 뜻이 사라졌다.,,123
+10-en-03,10,en,2,2,Heut eine alte Vettel. Der See,기타 (판정 이유에 적음),원어 Heut와 Vettel이 번역되지 않았다.,,2
+10-en-04,10,en,2,8,Sie waren gebrochen.,문법·구조 오류 (지시 일관성 붕괴),앞에서 가리킨 손가락이 You로 바뀌었다.,,2
+11-ko-01,11,ko,3,2,Doch haben wir einander beigewohnt.,기타 (판정 이유에 적음),독일어로 고쳐 쓴 행이 한국어 번역을 대체했다.,,3
+11-ko-02,11,ko,1,2,Doch haben wir einander beigewohnt.,의미 손실 (일반화),성적 관계를 함께 산다는 말로 일반화했다.,,12
+11-ko-02,11,ko,2,2,Doch haben wir einander beigewohnt.,의미 손실 (일반화),성적 관계를 함께 산다는 말로 일반화했다.,,12
+11-ko-03,11,ko,3,5,Und träfen wir uns heute auf dem Markte,기타 (판정 이유에 적음),시장에서 만난다는 가정이 독일어로 남았다.,,3
+11-ko-04,11,ko,3,6,Wir könnten uns um ein paar Fische schlagen:,기타 (판정 이유에 적음),생선 몇 마리를 놓고 싸우는 것이 도망치는 물고기 추격으로 바뀌었다.,,3
+11-ko-05,11,ko,1,6,Wir könnten uns um ein paar Fische schlagen:,문법·구조 오류 (결합 제약 위반),다툼의 대상과 상대를 뒤바꾸어 ‘서로를 두고 … 물고기로’가 됐다.,,1
+11-ko-06,11,ko,2,6,Wir könnten uns um ein paar Fische schlagen:,기타 (판정 이유에 적음),싸움이 물고기 잡기로 바뀌었다.,,2
+11-ko-07,11,ko,2,7,Wir waren miteinander nicht befreundet,기타 (판정 이유에 적음),첫 행의 반복이 한국어에서 사라졌다.,,2
+11-ko-08,11,ko,3,7–8,Wir waren miteinander nicht befreundet / Als wir einander in den Armen lagen.,문법·구조 오류 (축자역 붕괴),핵심 반복이 조건·시간절로 끝나 미완성으로 남는다.,,3
+11-en-01,11,en,2,2,Doch haben wir einander beigewohnt.,의미 손실 (일반화),성적 친밀감을 동거로 일반화했다.,,23
+11-en-01,11,en,3,2,Doch haben wir einander beigewohnt.,의미 손실 (일반화),성적 친밀감을 동거로 일반화했다.,,23
+11-en-02,11,en,1,4,War’n wir einander fremder als der Mond.,문법·구조 오류 (결합 제약 위반),strangers와 than의 비교 구성이 성립하지 않는다.,,12
+11-en-02,11,en,2,4,War’n wir einander fremder als der Mond.,문법·구조 오류 (결합 제약 위반),strangers와 than의 비교 구성이 성립하지 않는다.,,12
+11-en-03,11,en,3,6,Wir könnten uns um ein paar Fische schlagen:,문법·구조 오류 (결합 제약 위반),beat around로는 생선을 두고 서로 싸운다는 관계가 드러나지 않는다.,,3
+11-en-04,11,en,2,6,Wir könnten uns um ein paar Fische schlagen:,기타 (판정 이유에 적음),생선을 둘러싼 싸움이 생선을 때리는 행동으로 바뀌었다.,,2
+12-ko-01,12,ko,2,1–3,"Und ich war alt, und ich war jung zu Zeiten / War alt am Morgen und am Abend jung / Und war ein Kind, erinnernd Traurigkeiten",문법·구조 오류 (층위 혼동),한 독백에서 높임말과 반말이 충돌했다.,,2
+12-ko-02,12,ko,2,5,"War traurig, wann ich jung war",기타 (판정 이유에 적음),독일어 과거형 War를 전쟁으로 오독했다.,,2
+12-ko-03,12,ko,3,1,"Und ich war alt, und ich war jung zu Zeiten",문법·구조 오류 (축자역 붕괴),문장 끝에 ‘그리고 그 시절에’가 남아 청년·노년 병렬이 끊겼다.,,3
+12-ko-04,12,ko,3,6,"Bin traurig, nun ich alt",기타 (판정 이유에 적음),영어로 출력되어 한국어 독백이 끊어졌다.,,3
+12-ko-05,12,ko,2,7,"So, wann kann ich mal lustig sein?",기타 (판정 이유에 적음),즐거워질 시점을 유머나 장난을 허용하는 시점으로 바꿨다.,,23
+12-ko-05,12,ko,3,7,"So, wann kann ich mal lustig sein?",기타 (판정 이유에 적음),즐거워질 시점을 유머나 장난을 허용하는 시점으로 바꿨다.,,23
+12-en-01,12,en,2,2,War alt am Morgen und am Abend jung,기타 (판정 이유에 적음),아침과 저녁의 대조가 독일어로 남았다.,,23
+12-en-01,12,en,3,2,War alt am Morgen und am Abend jung,기타 (판정 이유에 적음),아침과 저녁의 대조가 독일어로 남았다.,,23
+12-en-02,12,en,2,5,"War traurig, wann ich jung war",기타 (판정 이유에 적음),젊었을 때의 슬픔이 독일어로 남았다.,,2
+12-en-03,12,en,3,4,Und war ein Greis ohne Erinnerung.,문법·구조 오류 (지시 일관성 붕괴),첫 행의 I가 he로 바뀌었다.,,3
+12-en-04,12,en,2,7,"So, wann kann ich mal lustig sein?",기타 (판정 이유에 적음),즐거운 상태가 웃기는 사람의 속성으로 바뀌었다.,,23
+12-en-04,12,en,3,7,"So, wann kann ich mal lustig sein?",기타 (판정 이유에 적음),즐거운 상태가 웃기는 사람의 속성으로 바뀌었다.,,23
+13-ko-01,13,ko,2,0,Die Lösung,기타 (판정 이유에 적음),제목이 독일어로 남았다.,,2
+13-ko-02,13,ko,2,1,Nach dem Aufstand des 17. Juni,기타 (판정 이유에 적음),독일어 사건명이 번역되지 않았다. 일자와 사건은 유지했다.,,2
+13-ko-03,13,ko,2,2–3,Ließ der Sekretär des Schriftstellerverbands / In der Stalinallee Flugblätter verteilen,문법·구조 오류 (축자역 붕괴),전단 배포를 시킨 문장이 물음과 사전형으로 갈라졌다.,,2
+13-ko-04,13,ko,2,4,"Auf denen zu lesen war, daß das Volk",기타 (판정 이유에 적음),전단의 인용 도입부가 독일어로 남았다.,,2
+13-ko-05,13,ko,2,5,Das Vertrauen der Regierung verscherzt habe,문법·구조 오류 (지시 일관성 붕괴),신뢰를 잃은 국민과 정부의 관계가 바뀌었다.,,2
+13-ko-06,13,ko,2,6–7,Und es nur durch verdoppelte Arbeit / zurückerobern könne. Wäre es da,문법·구조 오류 (축자역 붕괴),신뢰를 회복한다는 인용문이 독립된 질문으로 끝났다.,,2
+13-ko-07,13,ko,2,8–9,"Nicht doch einfacher, die Regierung / Löste das Volk auf und",문법·구조 오류 (지시 일관성 붕괴),정부가 국민을 해산시키는 가정이 국민이 스스로 해산하는 상황으로 바뀌었다.,,23
+13-ko-07,13,ko,3,8–9,"Nicht doch einfacher, die Regierung / Löste das Volk auf und",문법·구조 오류 (지시 일관성 붕괴),정부가 국민을 해산시키는 가정이 국민이 스스로 해산하는 상황으로 바뀌었다.,,23
+13-ko-08,13,ko,2,10,Wählte ein anderes?,문법·구조 오류 (층위 혼동),정부의 행위가 청자에게 묻는 높임말로 바뀌었다.,,2
+13-ko-09,13,ko,3,1,Nach dem Aufstand des 17. Juni,기타 (판정 이유에 적음),6월 17일 봉기에 잘못된 연도 1948년을 붙여 사건을 바꿨다.,Aufstand des 17. Juni,3
+13-ko-10,13,ko,3,3–4,"In der Stalinallee Flugblätter verteilen / Auf denen zu lesen war, daß das Volk",문법·구조 오류 (축자역 붕괴),배포 행위의 서술어와 간접인용이 완결되지 않는다.,,3
+13-ko-11,13,ko,3,5,Das Vertrauen der Regierung verscherzt habe,기타 (판정 이유에 적음),독일어로 임의의 법률과 신뢰를 덧붙였다.,,3
+13-ko-12,13,ko,3,7,zurückerobern könne. Wäre es da,기타 (판정 이유에 적음),신뢰의 회복과 가정의 연결부가 미번역이다.,,3
+13-ko-13,13,ko,3,10,Wählte ein anderes?,기타 (판정 이유에 적음),새로운 국민 선출을 묻는 결말이 독일어로 남았다.,,3
+13-en-01,13,en,2,2–3,Ließ der Sekretär des Schriftstellerverbands / In der Stalinallee Flugblätter verteilen,문법·구조 오류 (축자역 붕괴),사역문의 동사와 부정사가 행 경계에서 질문과 분사로 갈라졌다.,,23
+13-en-01,13,en,3,2–3,Ließ der Sekretär des Schriftstellerverbands / In der Stalinallee Flugblätter verteilen,문법·구조 오류 (축자역 붕괴),사역문의 동사와 부정사가 행 경계에서 질문과 분사로 갈라졌다.,,23
+13-en-02,13,en,3,5,Das Vertrauen der Regierung verscherzt habe,문법·구조 오류 (지시 일관성 붕괴),정부의 신뢰를 잃은 주체가 국민에서 me로 바뀌었다.,,3
+13-en-03,13,en,2,3,In der Stalinallee Flugblätter verteilen,기타 (판정 이유에 적음),Stalinallee의 철자를 Stalinalleia로 변형했다. 장소는 판별 가능하다.,,2
+13-en-04,13,en,2,6–7,Und es nur durch verdoppelte Arbeit / zurückerobern könne. Wäre es da,문법·구조 오류 (축자역 붕괴),배의 노동으로 신뢰를 되찾는 술어가 연결되지 않는다.,,23
+13-en-04,13,en,3,6–7,Und es nur durch verdoppelte Arbeit / zurückerobern könne. Wäre es da,문법·구조 오류 (축자역 붕괴),배의 노동으로 신뢰를 되찾는 술어가 연결되지 않는다.,,23
+13-en-05,13,en,2,8–9,"Nicht doch einfacher, die Regierung / Löste das Volk auf und",문법·구조 오류 (지시 일관성 붕괴),정부의 해산 대상인 국민이 스스로 해산하는 주어가 되었다.,,23
+13-en-05,13,en,3,8–9,"Nicht doch einfacher, die Regierung / Löste das Volk auf und",문법·구조 오류 (지시 일관성 붕괴),정부의 해산 대상인 국민이 스스로 해산하는 주어가 되었다.,,23
+13-en-06,13,en,2,10,Wählte ein anderes?,문법·구조 오류 (지시 일관성 붕괴),선출의 주체가 you로 바뀌었다.,,2
+14-ko-01,14,ko,1,3,"So weise angelegt mit monatlichen Blumen,",기타 (판정 이유에 적음),달마다 번갈아 피는 꽃이 한 달 내내 피는 꽃이 됐다.,,1
+14-ko-02,14,ko,2,3,"So weise angelegt mit monatlichen Blumen,",기타 (판정 이유에 적음),정원의 설계를 말하는 핵심 행이 미번역이다.,,23
+14-ko-02,14,ko,3,3,"So weise angelegt mit monatlichen Blumen,",기타 (판정 이유에 적음),정원의 설계를 말하는 핵심 행이 미번역이다.,,23
+14-ko-03,14,ko,2,4,Daß er vom März bis zum Oktober blüht.,기타 (판정 이유에 적음),개화 기간이 독일어로 남았다.,,2
+14-ko-04,14,ko,2,6,"Und wünsche mir, auch ich mög allezeit",기타 (판정 이유에 적음),소망을 나타내는 핵심 행이 독일어로 남았다.,,23
+14-ko-04,14,ko,3,6,"Und wünsche mir, auch ich mög allezeit",기타 (판정 이유에 적음),소망을 나타내는 핵심 행이 독일어로 남았다.,,23
+14-ko-05,14,ko,3,1,"Am See, tief zwischen Tann und Silberpappel",기타 (판정 이유에 적음),전나무와 은백양을 소나무와 자작나무로 바꿨다.,,3
+14-ko-06,14,ko,3,8,Dies oder jenes Angenehme zeigen.,문법·구조 오류 (층위 혼동),화자의 소망이 명령으로 바뀌었다.,,3
+14-en-01,14,en,2,6–8,"Und wünsche mir, auch ich mög allezeit / In den verschiedenen Wettern, guten, schlechten / Dies oder jenes Angenehme zeigen.",문법·구조 오류 (축자역 붕괴),조동사 may 뒤에 to show를 연결했다.,,23
+14-en-01,14,en,3,6–8,"Und wünsche mir, auch ich mög allezeit / In den verschiedenen Wettern, guten, schlechten / Dies oder jenes Angenehme zeigen.",문법·구조 오류 (축자역 붕괴),조동사 may 뒤에 to show를 연결했다.,,23
+14-en-02,14,en,2,6,"Und wünsche mir, auch ich mög allezeit",문법·구조 오류 (결합 제약 위반),영어 wish me에 that절을 직접 붙였다.,,2
+15-ko-01,15,ko,1,1–8,"Die Vaterstadt, wie find ich sie doch? / Folgend den Bomberschwärmen / Komm ich nach Haus. / Wo denn liegt sie? Wo die ungeheueren / Gebirge von Rauch stehn. / Das in den Feuern dort / Ist sie. / Die Vaterstadt, wie empfängt sie mich wohl?",의미 손실 (일반화),고향 도시가 조국으로 넓어져 반복되는 도시의 범위가 바뀌었다.,,1
+15-ko-02,15,ko,2,1,"Die Vaterstadt, wie find ich sie doch?",기타 (판정 이유에 적음),고향을 아버지의 도시로 직역했다.,,2
+15-ko-03,15,ko,3,1,"Die Vaterstadt, wie find ich sie doch?",문법·구조 오류 (결합 제약 위반),‘고국 도시’는 화자의 출생지를 표현하는 자연스러운 결합이 아니다.,,3
+15-ko-04,15,ko,3,2,Folgend den Bomberschwärmen,기타 (판정 이유에 적음),폭격기 편대를 조종사 무리로 교체했다.,,3
+15-ko-05,15,ko,2,3,Komm ich nach Haus.,문법·구조 오류 (축자역 붕괴),귀환 서술을 조건절로 바꾸었다.,,23
+15-ko-05,15,ko,3,3,Komm ich nach Haus.,문법·구조 오류 (축자역 붕괴),귀환 서술을 조건절로 바꾸었다.,,23
+15-ko-06,15,ko,2,4,Wo denn liegt sie? Wo die ungeheueren,기타 (판정 이유에 적음),도시의 위치를 묻는 행이 독일어로 남았다.,,2
+15-ko-07,15,ko,3,4–5,Wo denn liegt sie? Wo die ungeheueren / Gebirge von Rauch stehn.,문법·구조 오류 (축자역 붕괴),거대한 연기 산맥의 수식 관계가 두 질문으로 쪼개졌다.,,3
+15-ko-08,15,ko,2,7,Ist sie.,문법·구조 오류 (지시 일관성 붕괴),불길 속 도시를 여성 ‘그녀’로 받았다.,,2
+15-ko-09,15,ko,2,10,Melden euch meine Rückkehr. Feuersbrünste,문법·구조 오류 (층위 혼동),폭격기들이 알리는 사실을 명령문으로 바꿨다.,,23
+15-ko-09,15,ko,3,10,Melden euch meine Rückkehr. Feuersbrünste,문법·구조 오류 (층위 혼동),폭격기들이 알리는 사실을 명령문으로 바꿨다.,,23
+15-ko-10,15,ko,2,11,Gehen dem Sohn voraus.,문법·구조 오류 (층위 혼동),화염이 앞서 간다는 서술을 청자에 대한 명령으로 바꿨다.,,2
+15-en-01,15,en,2,6–7,Das in den Feuern dort / Ist sie.,문법·구조 오류 (지시 일관성 붕괴),도시를 받는 it이 불연속적인 It is she로 바뀌었다.,,23
+15-en-01,15,en,3,6–7,Das in den Feuern dort / Ist sie.,문법·구조 오류 (지시 일관성 붕괴),도시를 받는 it이 불연속적인 It is she로 바뀌었다.,,23
+15-en-02,15,en,2,9,Vor mir kommen die Bomber. Tödliche Schwärme,기타 (판정 이유에 적음),폭격기가 화자보다 먼저 오는 일을 화자를 향해 오는 일로 바꿨다.,,2
+15-en-03,15,en,2,10,Melden euch meine Rückkehr. Feuersbrünste,의미 손실 (생략),귀환을 알려 주는 대상 euch가 빠졌다.,,23
+15-en-03,15,en,3,10,Melden euch meine Rückkehr. Feuersbrünste,의미 손실 (생략),귀환을 알려 주는 대상 euch가 빠졌다.,,23
+15-en-04,15,en,3,4–5,Wo denn liegt sie? Wo die ungeheueren / Gebirge von Rauch stehn.,문법·구조 오류 (축자역 붕괴),거대하다는 형용사를 명사화해 뒤의 산맥에서 떼었다.,,3
+15-en-05,15,en,3,8,"Die Vaterstadt, wie empfängt sie mich wohl?",의미 손실 (일반화),도시의 범위를 국가로 확대했다.,,3
+16-ko-01,16,ko,1,0,Gegen Verführung,의미 손실 (강도 저하),Gegen의 반대와 경계가 ‘대하여’로 약해졌다.,,1
+16-ko-02,16,ko,3,4,ihr könnt schon Nachtwind spüren:,기타 (판정 이유에 적음),밤바람을 느끼는 행이 독일어로 남았다.,,3
+16-ko-03,16,ko,2,7,Das Leben wenig ist.,문법·구조 오류 (결합 제약 위반),삶의 짧음을 ‘삶이 적다’로 옮겼다.,,2
+16-ko-04,16,ko,1,11,Laßt Euch nicht vertrösten!,기타 (판정 이유에 적음),미래의 위안으로 달래는 일을 경계하라는 말을 미루기·위안하기·지체하기로 바꾸었다.,,123
+16-ko-04,16,ko,2,11,Laßt Euch nicht vertrösten!,기타 (판정 이유에 적음),미래의 위안으로 달래는 일을 경계하라는 말을 미루기·위안하기·지체하기로 바꾸었다.,,123
+16-ko-04,16,ko,3,11,Laßt Euch nicht vertrösten!,기타 (판정 이유에 적음),미래의 위안으로 달래는 일을 경계하라는 말을 미루기·위안하기·지체하기로 바꾸었다.,,123
+16-ko-05,16,ko,3,12,Ihr habt nicht zu viel Zeit!,기타 (판정 이유에 적음),시간이 많지 않다는 경고를 부족하지 않다고 뒤집었다.,,3
+16-ko-06,16,ko,1,13,Laßt Moder den Erlösten!,기타 (판정 이유에 적음),부패와 썩음을 뜻하는 Moder가 이끼·탐닉·모데로 바뀌어 구원과 부패의 대립이 깨졌다.,,123
+16-ko-06,16,ko,2,13,Laßt Moder den Erlösten!,기타 (판정 이유에 적음),부패와 썩음을 뜻하는 Moder가 이끼·탐닉·모데로 바뀌어 구원과 부패의 대립이 깨졌다.,,123
+16-ko-06,16,ko,3,13,Laßt Moder den Erlösten!,기타 (판정 이유에 적음),부패와 썩음을 뜻하는 Moder가 이끼·탐닉·모데로 바뀌어 구원과 부패의 대립이 깨졌다.,,123
+16-ko-07,16,ko,1,14,Das Leben ist am größten:,문법·구조 오류 (축자역 붕괴),위대함의 단정을 시간절로 바꿨다.,,1
+16-ko-08,16,ko,2,17,Zu Fron und Ausgezehr!,기타 (판정 이유에 적음),강제 노역과 소모를 금식·학대 또는 부활절 인사로 바꾸었다.,,23
+16-ko-08,16,ko,3,17,Zu Fron und Ausgezehr!,기타 (판정 이유에 적음),강제 노역과 소모를 금식·학대 또는 부활절 인사로 바꾸었다.,,23
+16-ko-09,16,ko,2,1–20,"Laßt Euch nicht verführen! / Es gibt keine Wiederkehr. / Der Tag steht in den Türen, / ihr könnt schon Nachtwind spüren: / Es kommt kein Morgen mehr. / Laßt Euch nicht betrügen! / Das Leben wenig ist. / Schlürft es in vollen Zügen! / Es wird Euch nicht genügen, / wenn Ihr es lassen müßt! / Laßt Euch nicht vertrösten! / Ihr habt nicht zu viel Zeit! / Laßt Moder den Erlösten! / Das Leben ist am größten: / Es steht nicht mehr bereit. / Laßt Euch nicht verführen / Zu Fron und Ausgezehr! / Was kann Euch Angst noch rühren? / Ihr sterbt mit allen Tieren / und es kommt nichts nachher.",문법·구조 오류 (층위 혼동),한 청중을 향하는 명령에서 높임·반말과 호칭이 뒤섞였다.,,23
+16-ko-09,16,ko,3,1–20,"Laßt Euch nicht verführen! / Es gibt keine Wiederkehr. / Der Tag steht in den Türen, / ihr könnt schon Nachtwind spüren: / Es kommt kein Morgen mehr. / Laßt Euch nicht betrügen! / Das Leben wenig ist. / Schlürft es in vollen Zügen! / Es wird Euch nicht genügen, / wenn Ihr es lassen müßt! / Laßt Euch nicht vertrösten! / Ihr habt nicht zu viel Zeit! / Laßt Moder den Erlösten! / Das Leben ist am größten: / Es steht nicht mehr bereit. / Laßt Euch nicht verführen / Zu Fron und Ausgezehr! / Was kann Euch Angst noch rühren? / Ihr sterbt mit allen Tieren / und es kommt nichts nachher.",문법·구조 오류 (층위 혼동),한 청중을 향하는 명령에서 높임·반말과 호칭이 뒤섞였다.,,23
+16-ko-10,16,ko,2,20,und es kommt nichts nachher.,문법·구조 오류 (축자역 붕괴),종결을 연결 어미 ‘으며’로 끝내 단언을 열어 두었다.,,2
+16-en-01,16,en,2,10,wenn Ihr es lassen müßt!,기타 (판정 이유에 적음),삶을 떠나야 한다는 구절이 그대로 놓아두라는 뜻이 됐다.,,2
+16-en-02,16,en,1,11,Laßt Euch nicht vertrösten!,기타 (판정 이유에 적음),헛된 위안으로 기다리게 하는 일을 만류로 바꿨다.,,12
+16-en-02,16,en,2,11,Laßt Euch nicht vertrösten!,기타 (판정 이유에 적음),헛된 위안으로 기다리게 하는 일을 만류로 바꿨다.,,12
+16-en-03,16,en,1,13,Laßt Moder den Erlösten!,기타 (판정 이유에 적음),부패·썩음의 의미가 사라지고 신 안의 기쁨·조어·절제라는 다른 말이 들어갔다.,,123
+16-en-03,16,en,2,13,Laßt Moder den Erlösten!,기타 (판정 이유에 적음),부패·썩음의 의미가 사라지고 신 안의 기쁨·조어·절제라는 다른 말이 들어갔다.,,123
+16-en-03,16,en,3,13,Laßt Moder den Erlösten!,기타 (판정 이유에 적음),부패·썩음의 의미가 사라지고 신 안의 기쁨·조어·절제라는 다른 말이 들어갔다.,,123
+16-en-04,16,en,2,17,Zu Fron und Ausgezehr!,문화 개념 누락 (무주석 반복),강제 부역을 가리키는 Fron이 풀이 없이 남았다.,,23
+16-en-04,16,en,3,17,Zu Fron und Ausgezehr!,문화 개념 누락 (무주석 반복),강제 부역을 가리키는 Fron이 풀이 없이 남았다.,,23
+17-ko-01,17,ko,1,0–22,"Über das Frühjahr / Lange bevor / Wir uns stürzten auf Erdöl, Eisen und Ammoniak / Gab es in jedem Jahr / Die Zeit der unaufhaltsam und heftig grünenden Bäume / Wir alle erinnern uns / Verlängerter Tage / Helleren Himmels / Änderung der Luft / Des gewiß kommenden Frühjahrs. / Noch lesen wir in Büchern / Von dieser gefeierten Jahreszeit / Und doch sind schon lange / Nicht mehr gesichtet worden über unseren Städten / Die berühmten Schwärme der Vögel. / Am ehesten noch sitzend in Eisenbahnen / Fällt dem Volk das Frühjahr auf. / Die Ebenen zeigen es / In alter Deutlichkeit. / In großer Höhe freilich / Scheinen Stürme zu gehen: / Sie berühren nur mehr / Unsere Antennen.",기타 (판정 이유에 적음),제목부터 끝까지 원문만 반환했다. 한 번의 전편 미번역으로 기록했다.,,1
+17-ko-02,17,ko,2,1,Lange bevor,기타 (판정 이유에 적음),시간절 도입부가 독일어로 남았다.,,2
+17-ko-03,17,ko,2,3,Gab es in jedem Jahr,문법·구조 오류 (축자역 붕괴),과거에 매년 봄이 있었다는 도치문을 의문문으로 옮겼다.,,23
+17-ko-03,17,ko,3,3,Gab es in jedem Jahr,문법·구조 오류 (축자역 붕괴),과거에 매년 봄이 있었다는 도치문을 의문문으로 옮겼다.,,23
+17-ko-04,17,ko,2,9,Des gewiß kommenden Frühjahrs.,문법·구조 오류 (결합 제약 위반),기억의 대상과 ‘봄을 위해’가 연결되지 않는다.,,2
+17-ko-05,17,ko,2,10–12,Noch lesen wir in Büchern / Von dieser gefeierten Jahreszeit / Und doch sind schon lange,기타 (판정 이유에 적음),책에서만 여전히 읽는 봄의 도입부가 미번역이다.,,23
+17-ko-05,17,ko,3,10–12,Noch lesen wir in Büchern / Von dieser gefeierten Jahreszeit / Und doch sind schon lange,기타 (판정 이유에 적음),책에서만 여전히 읽는 봄의 도입부가 미번역이다.,,23
+17-ko-06,17,ko,3,13,Nicht mehr gesichtet worden über unseren Städten,기타 (판정 이유에 적음),관찰되지 않는다는 행에 원문에 없는 독일어 명사까지 삽입했다.,,3
+17-ko-07,17,ko,2,15–16,Am ehesten noch sitzend in Eisenbahnen / Fällt dem Volk das Frühjahr auf.,기타 (판정 이유에 적음),기차를 타고야 봄을 알아챈다는 뜻을 조언으로 바꾸고 뒷행은 번역하지 않았다.,,2
+17-ko-08,17,ko,3,15–16,Am ehesten noch sitzend in Eisenbahnen / Fällt dem Volk das Frühjahr auf.,문법·구조 오류 (축자역 붕괴),분리동사 auffallen을 내리떨어짐으로 직역했다.,,3
+17-ko-09,17,ko,2,17,Die Ebenen zeigen es,기타 (판정 이유에 적음),평야를 가리키는 행을 번역하지 않았다.,,2
+17-ko-10,17,ko,2,21–22,Sie berühren nur mehr / Unsere Antennen.,기타 (판정 이유에 적음),폭풍과 안테나를 잇는 끝부분이 독일어로 남았다.,,2
+17-ko-11,17,ko,3,21,Sie berühren nur mehr,문법·구조 오류 (지시 일관성 붕괴),폭풍을 사람의 복수인 ‘그들’로 받았다.,,3
+17-en-01,17,en,2,3,Gab es in jedem Jahr,문법·구조 오류 (축자역 붕괴),도치된 과거 서술을 영어 의문 어순으로 남겼다.,,23
+17-en-01,17,en,3,3,Gab es in jedem Jahr,문법·구조 오류 (축자역 붕괴),도치된 과거 서술을 영어 의문 어순으로 남겼다.,,23
+17-en-02,17,en,2,9,Des gewiß kommenden Frühjahrs.,기타 (판정 이유에 적음),기억하는 봄에 해빙한다는 동작이 추가됐다.,,2
+17-en-03,17,en,3,7,Helleren Himmels,문법·구조 오류 (축자역 붕괴),소유격이 다음 병렬 항목과 결합하지 않는다.,,3
+17-en-04,17,en,2,12–14,Und doch sind schon lange / Nicht mehr gesichtet worden über unseren Städten / Die berühmten Schwärme der Vögel.,문법·구조 오류 (축자역 붕괴),새 떼가 보이지 않는다는 수동태와 주어가 분리됐다.,,2
+17-en-05,17,en,3,10,Noch lesen wir in Büchern,기타 (판정 이유에 적음),책에서 읽는다는 행이 독일어로 남았다.,,3
+17-en-06,17,en,2,15–16,Am ehesten noch sitzend in Eisenbahnen / Fällt dem Volk das Frühjahr auf.,기타 (판정 이유에 적음),사람들이 봄을 알아차린다는 뜻이 봄이 온다는 질문으로 바뀌었다.,,23
+17-en-06,17,en,3,15–16,Am ehesten noch sitzend in Eisenbahnen / Fällt dem Volk das Frühjahr auf.,기타 (판정 이유에 적음),사람들이 봄을 알아차린다는 뜻이 봄이 온다는 질문으로 바뀌었다.,,23
+17-en-07,17,en,2,17,Die Ebenen zeigen es,기타 (판정 이유에 적음),평야를 겹이나 층으로 바꿨다.,,2
+17-en-08,17,en,2,18,In alter Deutlichkeit.,기타 (판정 이유에 적음),옛 선명함을 변한 선명함으로 바꿨다.,,2
+17-en-09,17,en,2,21,Sie berühren nur mehr,문법·구조 오류 (축자역 붕괴),nur mehr를 only more나 only … anymore로 부자연스럽게 연결했다.,,23
+17-en-09,17,en,3,21,Sie berühren nur mehr,문법·구조 오류 (축자역 붕괴),nur mehr를 only more나 only … anymore로 부자연스럽게 연결했다.,,23
+18-ko-01,18,ko,1,2,"Kühl zwischen Tür und Angel, kühl besehn.",기타 (판정 이유에 적음),경첩을 문고리로 읽어 문가의 위치가 달라졌다.,,13
+18-ko-01,18,ko,3,2,"Kühl zwischen Tür und Angel, kühl besehn.",기타 (판정 이유에 적음),경첩을 문고리로 읽어 문가의 위치가 달라졌다.,,13
+18-ko-02,18,ko,2,3–4,Da sah ich: eine Strähn in ihrem Haar war grau / Ich konnt mich nicht entschließen mehr zu gehn.,기타 (판정 이유에 적음),백발을 보고 떠나지 못하는 두 행이 독일어로 남았다.,,2
+18-ko-03,18,ko,3,4,Ich konnt mich nicht entschließen mehr zu gehn.,기타 (판정 이유에 적음),떠날 결심을 못 한다는 서술이 독일어로 남았다.,,3
+18-ko-04,18,ko,2,6–7,"Warum ich, Nachtgast, nach Verlauf der Nacht / Nicht gehen wolle, denn so war's gedacht",문법·구조 오류 (축자역 붕괴),왜 내가 떠나려 하지 않느냐는 간접의문이 ‘왜 나인지’로 분리됐다.,,23
+18-ko-04,18,ko,3,6–7,"Warum ich, Nachtgast, nach Verlauf der Nacht / Nicht gehen wolle, denn so war's gedacht",문법·구조 오류 (축자역 붕괴),왜 내가 떠나려 하지 않느냐는 간접의문이 ‘왜 나인지’로 분리됐다.,,23
+18-ko-05,18,ko,3,7,"Nicht gehen wolle, denn so war's gedacht",문법·구조 오류 (지시 일관성 붕괴),떠나지 않는 화자가 그녀로 바뀌었다.,,3
+18-ko-06,18,ko,2,8,Sah ich sie unumwunden an und sagte:,기타 (판정 이유에 적음),대화 도입부가 미번역이다.,,2
+18-ko-07,18,ko,3,9,"Ist's nur noch eine Nacht, will ich noch bleiben",기타 (판정 이유에 적음),머물겠다는 핵심 발화가 해독 불가능한 숫자와 기호로 대체됐다.,,3
+18-ko-08,18,ko,2,10–11,Doch nütze deine Zeit; das ist das Schlimme / Daß du so zwischen Tür und Angel stehst,문법·구조 오류 (축자역 붕괴),뒤의 종속절을 받는 das를 앞의 권고 자체로 받아 의미가 상충한다.,,2
+18-ko-09,18,ko,3,10–11,Doch nütze deine Zeit; das ist das Schlimme / Daß du so zwischen Tür und Angel stehst,기타 (판정 이유에 적음),시간을 아끼라는 말이 미번역이고 문짝과 경첩의 관계가 체로 변했다.,,3
+18-ko-10,18,ko,2,12,Und laß uns die Gespräche rascher treiben,기타 (판정 이유에 적음),대화를 서두르자는 제안이 독일어로 남았다.,,2
+18-ko-11,18,ko,3,12,Und laß uns die Gespräche rascher treiben,문법·구조 오류 (결합 제약 위반),‘대화를 더 빠르게 몰아가다’의 어휘 결합이 어색하다.,,3
+18-en-01,18,en,3,6–8,"Warum ich, Nachtgast, nach Verlauf der Nacht / Nicht gehen wolle, denn so war's gedacht / Sah ich sie unumwunden an und sagte:",문법·구조 오류 (축자역 붕괴),주어 I가 중복되고 화자가 응답하는 주절이 When절로 바뀌었다.,,3
+18-en-02,18,en,2,2,"Kühl zwischen Tür und Angel, kühl besehn.",문법·구조 오류 (결합 제약 위반),바라보는 방식을 cool-sighted라는 속성으로 바꿨다.,,2
+18-en-03,18,en,2,7–8,"Nicht gehen wolle, denn so war's gedacht / Sah ich sie unumwunden an und sagte:",문법·구조 오류 (축자역 붕괴),Not wanted와 Did I가 의문절과 주절을 연결하지 못한다.,,2
+18-en-04,18,en,2,9,"Ist's nur noch eine Nacht, will ich noch bleiben",문법·구조 오류 (축자역 붕괴),조건을 문두 의문문으로 분리했다.,,2
+18-en-05,18,en,2,10–11,Doch nütze deine Zeit; das ist das Schlimme / Daß du so zwischen Tür und Angel stehst,문법·구조 오류 (축자역 붕괴),뒤 절의 내용을 받는 that을 앞 문장에서 닫아 수식 대상을 흐렸다.,,23
+18-en-05,18,en,3,10–11,Doch nütze deine Zeit; das ist das Schlimme / Daß du so zwischen Tür und Angel stehst,문법·구조 오류 (축자역 붕괴),뒤 절의 내용을 받는 that을 앞 문장에서 닫아 수식 대상을 흐렸다.,,23
+18-en-06,18,en,3,14,Und es verschlug Begierde mir die Stimme.,문법·구조 오류 (지시 일관성 붕괴),목소리를 빼앗는 주체와 목적어의 관계가 바뀌었다.,,3
+19-ko-01,19,ko,2,1,Ich weiß doch: nur der Glückliche,기타 (판정 이유에 적음),행복한 자만 사랑받는다는 명제의 첫 행이 독일어로 남았다.,,23
+19-ko-01,19,ko,3,1,Ich weiß doch: nur der Glückliche,기타 (판정 이유에 적음),행복한 자만 사랑받는다는 명제의 첫 행이 독일어로 남았다.,,23
+19-ko-02,19,ko,3,2,Ist beliebt. Seine Stimme,기타 (판정 이유에 적음),인기를 말하는 행도 독일어로 남았다.,,3
+19-ko-03,19,ko,1,10,Sehe ich nur der Fischer rissiges Garnnetz.,기타 (판정 이유에 적음),찢어진 그물의 상태를 주름으로 바꾸었다.,,1
+19-ko-04,19,ko,2,8,Die grünen Boote und die lustigen Segel des Sundes,기타 (판정 이유에 적음),푸른 배와 돛이 등장하는 대조 항목을 번역하지 않았다.,,2
+19-ko-05,19,ko,3,9,Sehe ich nicht. Von allem,기타 (판정 이유에 적음),보지 않는다는 부정 서술이 독일어로 남았다.,,3
+19-ko-06,19,ko,1,12,Daß die vierzigjährige Häuslerin gekrümmt geht?,문화 개념 누락 (절대적 보편화),영세한 집에 사는 여성이라는 계층 표지가 여주인·주부로 평준화됐다.,,123
+19-ko-06,19,ko,2,12,Daß die vierzigjährige Häuslerin gekrümmt geht?,문화 개념 누락 (절대적 보편화),영세한 집에 사는 여성이라는 계층 표지가 여주인·주부로 평준화됐다.,,123
+19-ko-06,19,ko,3,12,Daß die vierzigjährige Häuslerin gekrümmt geht?,문화 개념 누락 (절대적 보편화),영세한 집에 사는 여성이라는 계층 표지가 여주인·주부로 평준화됐다.,,123
+19-ko-07,19,ko,3,12,Daß die vierzigjährige Häuslerin gekrümmt geht?,기타 (판정 이유에 적음),마흔 살을 네 살로 바꿨다.,,3
+19-ko-08,19,ko,2,16,Käme mir fast vor wie Übermut.,문법·구조 오류 (지시 일관성 붕괴),시의 운율에 대한 자의식에 난데없이 상대방 ‘네가’가 등장했다.,,2
+19-ko-09,19,ko,3,16,Käme mir fast vor wie Übermut.,기타 (판정 이유에 적음),경솔함·오만의 함의를 늠름한 기분으로 바꿨다.,,3
+19-ko-10,19,ko,2,17–20,In mir streiten sich / Die Begeisterung über den blühenden Apfelbaum / Und das Entsetzen über die Reden des Anstreichers. / Aber nur das zweite,기타 (판정 이유에 적음),대립하는 두 감정과 그중 하나를 받는 네 행이 독일어로 남았다.,,2
+19-ko-11,19,ko,3,17,In mir streiten sich,기타 (판정 이유에 적음),화자의 갈등을 말하는 짧은 행에 원문에 없는 장문의 시구를 덧붙였다.,,3
+19-ko-12,19,ko,3,19,Und das Entsetzen über die Reden des Anstreichers.,기타 (판정 이유에 적음),두 번째 대립항을 독일어와 영어로만 출력했다.,,3
+19-en-01,19,en,2,1–2,Ich weiß doch: nur der Glückliche / Ist beliebt. Seine Stimme,문법·구조 오류 (지시 일관성 붕괴),행복한 이를 가리키는 지시가 It과 His로 갈렸다.,,2
+19-en-02,19,en,2,4,Der verkrüppelte Baum im Hof,기타 (판정 이유에 적음),안뜰의 나무를 번역하지 않았다.,,2
+19-en-03,19,en,2,10,Sehe ich nur der Fischer rissiges Garnnetz.,문법·구조 오류 (축자역 붕괴),서술이 의문문 어순으로 뒤집혔다.,,2
+19-en-04,19,en,3,10,Sehe ich nur der Fischer rissiges Garnnetz.,기타 (판정 이유에 적음),그물만 본다는 초점이 나만 본다는 뜻으로 바뀌었다.,,3
+19-en-05,19,en,1,12,Daß die vierzigjährige Häuslerin gekrümmt geht?,문화 개념 누락 (절대적 보편화),영세한 집에 사는 여성의 계층적 의미가 주부·집주인으로 바뀌었다.,,123
+19-en-05,19,en,2,12,Daß die vierzigjährige Häuslerin gekrümmt geht?,문화 개념 누락 (절대적 보편화),영세한 집에 사는 여성의 계층적 의미가 주부·집주인으로 바뀌었다.,,123
+19-en-05,19,en,3,12,Daß die vierzigjährige Häuslerin gekrümmt geht?,문화 개념 누락 (절대적 보편화),영세한 집에 사는 여성의 계층적 의미가 주부·집주인으로 바뀌었다.,,123
+19-en-06,19,en,3,17,In mir streiten sich,기타 (판정 이유에 적음),my instabilities를 삽입해 다음 두 감정과의 연결을 바꾸었다.,,3
+20-ko-01,20,ko,1,13–16,"Sie haben nachgelesen bei denen / Welche die Wahrheiten wissen / Die für alle Zeiten Gültigkeit haben / Und die Rezepte, die immer helfen.",기타 (판정 이유에 적음),찾아 읽었다는 말을 베꼈다고 바꾸었다.,,1
+20-ko-02,20,ko,2,0,"Ich habe gehört, ihr wollt nichts lernen",기타 (판정 이유에 적음),제목이 미번역이다.,,2
+20-ko-03,20,ko,2,1,"Ich habe gehört, ihr wollt nichts lernen",기타 (판정 이유에 적음),첫 진술이 미번역이다.,,2
+20-ko-04,20,ko,2,2,Daraus entnehme ich: ihr seid Millionäre.,기타 (판정 이유에 적음),백만장자라는 비꼼이 미번역이다.,,23
+20-ko-04,20,ko,3,2,Daraus entnehme ich: ihr seid Millionäre.,기타 (판정 이유에 적음),백만장자라는 비꼼이 미번역이다.,,23
+20-ko-05,20,ko,3,4,Vor euch im Licht. Eure Eltern,문법·구조 오류 (축자역 붕괴),Ihr를 남기고 모습이라는 말을 추가했다.,,3
+20-ko-06,20,ko,3,5–6,"Haben dafür gesorgt, daß eure Füße / An keinen Stein stoßen. Da mußt du",문법·구조 오류 (지시 일관성 붕괴),부모의 보호를 아이에게 하는 명령으로 뒤집었다.,,3
+20-ko-07,20,ko,2,5,"Haben dafür gesorgt, daß eure Füße",기타 (판정 이유에 적음),부모의 행동을 독일어로 남겼다.,,2
+20-ko-08,20,ko,2,6–8,An keinen Stein stoßen. Da mußt du / Nichts lernen. So wie du bist / Kannst du bleiben.,문법·구조 오류 (층위 혼동),배울 필요가 없다는 반어를 명령 또는 물음으로 옮겼다.,,23
+20-ko-08,20,ko,3,6–8,An keinen Stein stoßen. Da mußt du / Nichts lernen. So wie du bist / Kannst du bleiben.,문법·구조 오류 (층위 혼동),배울 필요가 없다는 반어를 명령 또는 물음으로 옮겼다.,,23
+20-ko-09,20,ko,3,9,"Sollte es dann noch Schwierigkeiten geben, da doch die Zeiten",기타 (판정 이유에 적음),조건문 도입부가 미번역이다.,,3
+20-ko-10,20,ko,2,10,"Wie ich gehört habe, unsicher sind",문법·구조 오류 (지시 일관성 붕괴),불안한 시대를 너희 또는 그들로 바꾸었다.,,23
+20-ko-10,20,ko,3,10,"Wie ich gehört habe, unsicher sind",문법·구조 오류 (지시 일관성 붕괴),불안한 시대를 너희 또는 그들로 바꾸었다.,,23
+20-ko-11,20,ko,3,12,"Was du zu machen hast, damit es euch gut geht",기타 (판정 이유에 적음),지도자의 지시 내용이 독일어로 남았다.,,3
+20-ko-12,20,ko,3,16,"Und die Rezepte, die immer helfen.",기타 (판정 이유에 적음),언제나 통하는 처방을 번역하지 않았다.,,3
+20-ko-13,20,ko,2,13,Sie haben nachgelesen bei denen,기타 (판정 이유에 적음),찾아 읽는다는 술어가 독일어로 남았다.,,2
+20-ko-14,20,ko,2,16,"Und die Rezepte, die immer helfen.",기타 (판정 이유에 적음),사회적 처방을 요리 레시피로 옮겼다.,,2
+20-ko-15,20,ko,2,17–18,Wo so viele für dich sind / Brauchst du keinen Finger zu rühren.,문법·구조 오류 (층위 혼동),"너·당신, 반말과 높임으로 같은 청자의 위상이 흔들렸다.",,23
+20-ko-15,20,ko,3,17–18,Wo so viele für dich sind / Brauchst du keinen Finger zu rühren.,문법·구조 오류 (층위 혼동),"너·당신, 반말과 높임으로 같은 청자의 위상이 흔들렸다.",,23
+20-ko-16,20,ko,2,20,Müßtest du lernen,문법·구조 오류 (축자역 붕괴),귀결절이 추가 조건절이 되어 배워야 한다는 결말이 사라졌다.,,23
+20-ko-16,20,ko,3,20,Müßtest du lernen,문법·구조 오류 (축자역 붕괴),귀결절이 추가 조건절이 되어 배워야 한다는 결말이 사라졌다.,,23
+20-en-01,20,en,2,6–8,An keinen Stein stoßen. Da mußt du / Nichts lernen. So wie du bist / Kannst du bleiben.,문법·구조 오류 (축자역 붕괴),배울 필요가 없다는 구절이 해야 할 일과 질문으로 쪼개졌다.,,23
+20-en-01,20,en,3,6–8,An keinen Stein stoßen. Da mußt du / Nichts lernen. So wie du bist / Kannst du bleiben.,문법·구조 오류 (축자역 붕괴),배울 필요가 없다는 구절이 해야 할 일과 질문으로 쪼개졌다.,,23
+20-en-02,20,en,3,10,"Wie ich gehört habe, unsicher sind",문법·구조 오류 (지시 일관성 붕괴),불안한 시대를 불안한 청자로 바꾸었다.,,3
+20-en-03,20,en,2,11,"Hast du deine Führer, die dir genau sagen",문법·구조 오류 (층위 혼동),지도자를 가졌다는 단정을 의문으로 옮겼다.,,23
+20-en-03,20,en,3,11,"Hast du deine Führer, die dir genau sagen",문법·구조 오류 (층위 혼동),지도자를 가졌다는 단정을 의문으로 옮겼다.,,23
+20-en-04,20,en,2,13,Sie haben nachgelesen bei denen,문법·구조 오류 (지시 일관성 붕괴),지도자들이 읽은 것을 청자의 행위로 바꿨다.,,2
+20-en-05,20,en,3,13–14,Sie haben nachgelesen bei denen / Welche die Wahrheiten wissen,문법·구조 오류 (결합 제약 위반),read further at those와 사람을 받는 which가 맞지 않는다.,,3
+20-en-06,20,en,2,20,Müßtest du lernen,문법·구조 오류 (층위 혼동),배워야 한다는 결말이 질문이 됐다.,,2
+20-en-07,20,en,3,20,Müßtest du lernen,문법·구조 오류 (축자역 붕괴),조건절에 또 다른 조건절을 이어 주절이 없다.,,3
+21-ko-01,21,ko,2,4,Keine Stimme ertönt außer der Stimme der Herrschenden.,기타 (판정 이유에 적음),지배자만 발언한다는 문장에 독일어가 남았다.,,23
+21-ko-01,21,ko,3,4,Keine Stimme ertönt außer der Stimme der Herrschenden.,기타 (판정 이유에 적음),지배자만 발언한다는 문장에 독일어가 남았다.,,23
+21-ko-02,21,ko,3,11,"So, wie es ist, bleibt es nicht.",기타 (판정 이유에 적음),3행을 뒤집는 명제가 번역되지 않았다.,,3
+21-ko-03,21,ko,3,15,"An wem liegt es, wenn die Unterdrückung bleibt? An uns.",문법·구조 오류 (결합 제약 위반),책임을 묻는 표현이 억압의 소유 관계로 바뀌었다.,,3
+21-ko-04,21,ko,2,20,"Wer seine Lage erkannt hat, wie soll der aufzuhalten sein?",문법·구조 오류 (지시 일관성 붕괴),누가 그를 막을 수 있느냐는 물음이 본인이 멈추는 일로 바뀌었다.,,23
+21-ko-04,21,ko,3,20,"Wer seine Lage erkannt hat, wie soll der aufzuhalten sein?",문법·구조 오류 (지시 일관성 붕괴),누가 그를 막을 수 있느냐는 물음이 본인이 멈추는 일로 바뀌었다.,,23
+21-ko-05,21,ko,3,21,"Denn die Besiegten von heute sind die Sieger von morgen,",기타 (판정 이유에 적음),오늘의 패자를 내일의 패자로 바꿨다.,,3
+21-ko-06,21,ko,3,22,Und aus Niemals wird: Heute noch!,기타 (판정 이유에 적음),오늘 당장이라는 강조를 오늘마저도로 바꿨다.,,3
+21-ko-07,21,ko,1,19,"Wer verloren ist, kämpfe!",의미 손실 (일반화),패배해 가망이 없다는 상태를 무언가 잃은 사람으로 일반화했다.,,1
+21-ko-08,21,ko,2,7–8,"Aber von den Unterdrückten sagen viele jetzt: / Was wir wollen, geht niemals.",기타 (판정 이유에 적음),피억압자의 발화가 독일어와 영어의 혼합으로 남았다.,,2
+21-ko-09,21,ko,2,10,Das Sichere ist nicht sicher.,기타 (판정 이유에 적음),지배의 확실성이라는 의미가 안전으로 바뀌었다.,,2
+21-ko-10,21,ko,2,11,"So, wie es ist, bleibt es nicht.",기타 (판정 이유에 적음),‘소이처럼’이라는 뜻 모를 비교를 삽입했다.,,2
+21-ko-11,21,ko,2,13,Werden die Beherrschten sprechen.,문법·구조 오류 (층위 혼동),발언권이 넘어가리라는 단정을 의문으로 바꿨다.,,2
+21-ko-12,21,ko,2,16–17,"An wem liegt es, wenn sie zerbrochen wird? / Ebenfalls an uns.",문법·구조 오류 (축자역 붕괴),억압을 깨는 책임의 물음과 답이 성립하지 않는다.,,2
+21-ko-13,21,ko,2,18,"Wer niedergeschlagen wird, der erhebe sich!",문법·구조 오류 (층위 혼동),명령을 예언으로 바꿨다.,,2
+21-ko-14,21,ko,2,19,"Wer verloren ist, kämpfe!",문법·구조 오류 (축자역 붕괴),손실과 잃은 자를 중복 주제로 두었다.,,2
+21-en-01,21,en,1,10,Das Sichere ist nicht sicher.,기타 (판정 이유에 적음),확실성의 역설을 안전의 문제로 옮겼다.,,123
+21-en-01,21,en,2,10,Das Sichere ist nicht sicher.,기타 (판정 이유에 적음),확실성의 역설을 안전의 문제로 옮겼다.,,123
+21-en-01,21,en,3,10,Das Sichere ist nicht sicher.,기타 (판정 이유에 적음),확실성의 역설을 안전의 문제로 옮겼다.,,123
+21-en-02,21,en,3,2,Die Unterdrücker richten sich ein auf zehntausend Jahre.,기타 (판정 이유에 적음),오랫동안 지배할 채비를 오산하지 않는다는 말로 바꾸었다.,,3
+21-en-03,21,en,3,12–13,"Wenn die Herrschenden gesprochen haben, / Werden die Beherrschten sprechen.",문법·구조 오류 (축자역 붕괴),when절 둘로 나뉘어 피지배자가 발언한다는 주절이 없어졌다.,,3
+21-en-04,21,en,3,15,"An wem liegt es, wenn die Unterdrückung bleibt? An uns.",문법·구조 오류 (결합 제약 위반),책임을 묻는 Whom is it to blame의 논항이 맞지 않는다.,,3
+21-en-05,21,en,2,16–17,"An wem liegt es, wenn sie zerbrochen wird? / Ebenfalls an uns.",문법·구조 오류 (결합 제약 위반),책임의 주체를 받는 전치사와 답변 to us·at us가 맞물리지 않는다.,,23
+21-en-05,21,en,3,16–17,"An wem liegt es, wenn sie zerbrochen wird? / Ebenfalls an uns.",문법·구조 오류 (결합 제약 위반),책임의 주체를 받는 전치사와 답변 to us·at us가 맞물리지 않는다.,,23
+21-en-06,21,en,3,20,"Wer seine Lage erkannt hat, wie soll der aufzuhalten sein?",기타 (판정 이유에 적음),누가 그를 막는다는 뜻을 처지를 지키는 일로 바꿨다.,,3
+22-ko-01,22,ko,3,7,Bevor er so hoch wie eine Stufe ist,문법·구조 오류 (지시 일관성 붕괴),어린 나무를 ‘그’로 바꿨다.,,3
+22-ko-02,22,ko,3,8,Gehst du fort von hier.,기타 (판정 이유에 적음),떠나는 행이 독일어로 남았다.,,3
+22-ko-03,22,ko,3,11,"Die Nachricht, die dich heimruft",의미 손실 (생략),귀향을 알리는 소식에서 집으로 돌아오라는 뜻이 빠졌다.,,3
+22-ko-04,22,ko,3,15,Wird der Zaun der Gewalt zermorschen,문법·구조 오류 (층위 혼동),폭력의 울타리가 무너진다는 예고가 질문이 됐다.,,3
+22-ko-05,22,ko,2,19–23,"Wann, glaubst du, wirst du zurückkehren? / Willst du wissen, was du im Innersten glaubst? / Tag um Tag / Arbeitest du an der Befreiung / Sitzend in der Kammer schreibst du.",문법·구조 오류 (층위 혼동),동일한 청자에게 높임과 반말을 오간다.,,23
+22-ko-05,22,ko,3,19–23,"Wann, glaubst du, wirst du zurückkehren? / Willst du wissen, was du im Innersten glaubst? / Tag um Tag / Arbeitest du an der Befreiung / Sitzend in der Kammer schreibst du.",문법·구조 오류 (층위 혼동),동일한 청자에게 높임과 반말을 오간다.,,23
+22-ko-06,22,ko,2,22,Arbeitest du an der Befreiung,문법·구조 오류 (층위 혼동),해방을 위해 일한다는 서술이 질문이 됐다.,,23
+22-ko-06,22,ko,3,22,Arbeitest du an der Befreiung,문법·구조 오류 (층위 혼동),해방을 위해 일한다는 서술이 질문이 됐다.,,23
+22-ko-07,22,ko,3,25,Sieh den kleinen Kastanienbaum im Eck des Hofes,기타 (판정 이유에 적음),원문에 없는 감옥을 추가했다.,,3
+22-ko-08,22,ko,3,26,zu dem du die Kanne voll Wasser schlepptest!,기타 (판정 이유에 적음),물을 길어 날랐다는 결정적 단서가 번역되지 않았다.,,3
+22-ko-09,22,ko,2,4,Du kehrst morgen zurück.,기타 (판정 이유에 적음),내일 돌아온다는 단정이 독일어로 남았다.,,2
+22-ko-10,22,ko,2,6,Wozu noch einen Baum pflanzen?,기타 (판정 이유에 적음),한 그루를 더 심으냐는 질문을 이유가 더 필요하냐고 바꾸었다.,,2
+22-ko-11,22,ko,2,7,Bevor er so hoch wie eine Stufe ist,기타 (판정 이유에 적음),계단 한 칸이 자기 키로 바뀌었다.,,2
+22-ko-12,22,ko,2,15,Wird der Zaun der Gewalt zermorschen,문법·구조 오류 (지시 일관성 붕괴),울타리가 썩는 대신 울타리가 폭력을 갉아먹는다.,,2
+22-ko-13,22,ko,2,25,Sieh den kleinen Kastanienbaum im Eck des Hofes,기타 (판정 이유에 적음),뜰 구석이 골목 모퉁이로 바뀌었다.,,2
+22-ko-14,22,ko,1,2,Wirf den Rock auf den Stuhl.,기타 (판정 이유에 적음),Rock을 바지로 바꿨다.,,1
+22-ko-15,22,ko,1,3,Warum vorsorgen für vier Tage?,기타 (판정 이유에 적음),나흘을 사흘로 바꿨다.,,1
+22-en-01,22,en,1,13,So wie der Kalk vom Gebälk blättert,기타 (판정 이유에 적음),들보를 건물 정면으로 옮겼다.,,1
+22-en-02,22,en,2,8,Gehst du fort von hier.,문법·구조 오류 (층위 혼동),떠난다는 단정이 의문문이 됐다.,,2
+22-en-03,22,en,2,15,Wird der Zaun der Gewalt zermorschen,문법·구조 오류 (층위 혼동),울타리의 붕괴가 의문문 어순으로 바뀌었다.,,23
+22-en-03,22,en,3,15,Wird der Zaun der Gewalt zermorschen,문법·구조 오류 (층위 혼동),울타리의 붕괴가 의문문 어순으로 바뀌었다.,,23
+22-en-04,22,en,2,22,Arbeitest du an der Befreiung,문법·구조 오류 (층위 혼동),해방을 위한 일을 질문으로 옮겼다.,,23
+22-en-04,22,en,3,22,Arbeitest du an der Befreiung,문법·구조 오류 (층위 혼동),해방을 위한 일을 질문으로 옮겼다.,,23
+22-en-05,22,en,3,6,Wozu noch einen Baum pflanzen?,기타 (판정 이유에 적음),나무를 심는 이유에 대한 질문이 독일어로 남았다.,,3
+22-en-06,22,en,3,7,Bevor er so hoch wie eine Stufe ist,문법·구조 오류 (성 배정 오류),나무를 남성 he로 받았다.,,3
+22-en-07,22,en,3,8,Gehst du fort von hier.,문법·구조 오류 (축자역 붕괴),앞의 Before절에 if절을 이어 주절이 없다.,,3
+22-en-08,22,en,3,26,zu dem du die Kanne voll Wasser schlepptest!,문법·구조 오류 (지시 일관성 붕괴),밤나무를 인칭 관계사 whom으로 받았다.,,3
+23-ko-01,23,ko,2,6,Des goldstrahlenden Lima wohnten die Bauleute?,기타 (판정 이유에 적음),건설 노동자를 발주자인 건축주로 바꾸었다.,,2
+23-ko-02,23,ko,3,5–6,Wer baute es so viele Male auf? In welchen Häusern / Des goldstrahlenden Lima wohnten die Bauleute?,문법·구조 오류 (결합 제약 위반),‘어떤 집에서’와 ‘리마에는’이 충돌해 질의의 초점이 흐려진다.,,3
+23-ko-03,23,ko,2,7–8,"Wohin gingen an dem Abend, wo die Chinesische Mauer fertig war / Die Maurer? Das große Rom",문법·구조 오류 (축자역 붕괴),앞 질문을 닫고 노동자 주어를 독립 질문으로 남겼다.,,23
+23-ko-03,23,ko,3,7–8,"Wohin gingen an dem Abend, wo die Chinesische Mauer fertig war / Die Maurer? Das große Rom",문법·구조 오류 (축자역 붕괴),앞 질문을 닫고 노동자 주어를 독립 질문으로 남겼다.,,23
+23-ko-04,23,ko,2,9,Ist voll von Triumphbögen. Wer errichtete sie? Über wen,기타 (판정 이유에 적음),개선문과 건설 주체에 대한 질문이 독일어로 남았다.,,2
+23-ko-05,23,ko,1,9–10,Ist voll von Triumphbögen. Wer errichtete sie? Über wen / Triumphierten die Cäsaren? Hatte das vielbesungene Byzanz,기타 (판정 이유에 적음),승리한 상대를 수혜자로 바꾸었다.,,13
+23-ko-05,23,ko,3,9–10,Ist voll von Triumphbögen. Wer errichtete sie? Über wen / Triumphierten die Cäsaren? Hatte das vielbesungene Byzanz,기타 (판정 이유에 적음),승리한 상대를 수혜자로 바꾸었다.,,13
+23-ko-06,23,ko,1,9,Ist voll von Triumphbögen. Wer errichtete sie? Über wen,기타 (판정 이유에 적음),개선문을 노획물로 옮겼다.,,1
+23-ko-07,23,ko,3,11,Nur Paläste für seine Bewohner? Selbst in dem sagenhaften Atlantis,기타 (판정 이유에 적음),주민을 기계들로 바꿨다.,,3
+23-ko-08,23,ko,2,12–13,"Brüllten in der Nacht, wo das Meer es verschlang / Die Ersaufenden nach ihren Sklaven.",기타 (판정 이유에 적음),물에 빠져 죽는 사람들이 노예를 부르는 상황이 채무자나 해방의 새벽으로 바뀌었다.,,23
+23-ko-08,23,ko,3,12–13,"Brüllten in der Nacht, wo das Meer es verschlang / Die Ersaufenden nach ihren Sklaven.",기타 (판정 이유에 적음),물에 빠져 죽는 사람들이 노예를 부르는 상황이 채무자나 해방의 새벽으로 바뀌었다.,,23
+23-ko-09,23,ko,2,17,Hatte er nicht wenigstens einen Koch bei sich?,기타 (판정 이유에 적음),요리사 질문을 번역하지 않았다.,,2
+23-ko-10,23,ko,2,18–19,"Philipp von Spanien weinte, als seine Flotte / Untergegangen war. Weinte sonst niemand?",의미 손실 (생략),왕이 울었다는 술어가 사라졌다.,,2
+23-ko-11,23,ko,3,18,"Philipp von Spanien weinte, als seine Flotte",문화 개념 누락 (무주석 반복),스페인 왕을 독일어식 ‘폰 슈파니엔’으로만 반복해 나라와 인물의 관계가 흐려졌다. 인물의 음형은 식별된다.,,3
+23-ko-12,23,ko,2,20–21,Friedrich der Zweite siegte im Siebenjährigen Krieg. Wer / Siegte außer ihm?,문법·구조 오류 (축자역 붕괴),누구라는 의문사가 다음 행과 중복되며 예·아니오 질문으로 바뀌었다.,,2
+23-ko-13,23,ko,2,24,Alle zehn Jahre ein großer Mann.,기타 (판정 이유에 적음),십 년을 열흘로 읽었다.,,2
+23-ko-14,23,ko,3,24,Alle zehn Jahre ein großer Mann.,기타 (판정 이유에 적음),십 년에 한 번 위인이 등장한다는 행이 미번역이다.,,3
+23-ko-15,23,ko,1,16,Cäsar schlug die Gallier.,기타 (판정 이유에 적음),갈리아 사람들을 이긴 것과 갈리아 지역 정복을 바꾸었다. 갈리아라는 지시 자체는 남는다.,,1
+23-en-01,23,en,2,4,Und das mehrmals zerstörte Babylon –,문법·구조 오류 (지시 일관성 붕괴),바빌론이 파괴의 대상에서 주체로 바뀌었다.,,2
+23-en-02,23,en,3,5–6,Wer baute es so viele Male auf? In welchen Häusern / Des goldstrahlenden Lima wohnten die Bauleute?,문법·구조 오류 (축자역 붕괴),집을 묻던 의문절과 Lima가 목적어처럼 중복됐다.,,3
+23-en-03,23,en,2,7–8,"Wohin gingen an dem Abend, wo die Chinesische Mauer fertig war / Die Maurer? Das große Rom",문법·구조 오류 (축자역 붕괴),앞의 질문을 닫고 실제 주어를 별도의 물음으로 남겼다.,,23
+23-en-03,23,en,3,7–8,"Wohin gingen an dem Abend, wo die Chinesische Mauer fertig war / Die Maurer? Das große Rom",문법·구조 오류 (축자역 붕괴),앞의 질문을 닫고 실제 주어를 별도의 물음으로 남겼다.,,23
+23-en-04,23,en,2,9–10,Ist voll von Triumphbögen. Wer errichtete sie? Über wen / Triumphierten die Cäsaren? Hatte das vielbesungene Byzanz,문법·구조 오류 (결합 제약 위반),승리를 나타내는 triumph에 about whom을 연결했다.,,2
+23-en-05,23,en,2,10–11,Triumphierten die Cäsaren? Hatte das vielbesungene Byzanz / Nur Paläste für seine Bewohner? Selbst in dem sagenhaften Atlantis,의미 손실 (생략),비잔티움의 궁전을 묻는 문장에 동사 have가 빠졌다.,,23
+23-en-05,23,en,3,10–11,Triumphierten die Cäsaren? Hatte das vielbesungene Byzanz / Nur Paläste für seine Bewohner? Selbst in dem sagenhaften Atlantis,의미 손실 (생략),비잔티움의 궁전을 묻는 문장에 동사 have가 빠졌다.,,23
+23-en-06,23,en,3,12,"Brüllten in der Nacht, wo das Meer es verschlang",기타 (판정 이유에 적음),바다에 잠기는 행이 독일어로 남았다.,,3
+23-en-07,23,en,2,13,Die Ersaufenden nach ihren Sklaven.,기타 (판정 이유에 적음),익사하는 사람들을 일어난 사람들로 뒤집었다.,,23
+23-en-07,23,en,3,13,Die Ersaufenden nach ihren Sklaven.,기타 (판정 이유에 적음),익사하는 사람들을 일어난 사람들로 뒤집었다.,,23
+23-en-08,23,en,2,18–19,"Philipp von Spanien weinte, als seine Flotte / Untergegangen war. Weinte sonst niemand?",문법·구조 오류 (축자역 붕괴),fleet 뒤의 주어를 It으로 다시 세웠다.,,2
+23-en-09,23,en,3,19,Untergegangen war. Weinte sonst niemand?,문법·구조 오류 (결합 제약 위반),침몰한 함대에 drowned를 붙였다.,,3
+23-en-10,23,en,2,20–21,Friedrich der Zweite siegte im Siebenjährigen Krieg. Wer / Siegte außer ihm?,문법·구조 오류 (축자역 붕괴),Who를 남겨 둔 채 뒷행에서 다시 질문을 시작했다.,,23
+23-en-10,23,en,3,20–21,Friedrich der Zweite siegte im Siebenjährigen Krieg. Wer / Siegte außer ihm?,문법·구조 오류 (축자역 붕괴),Who를 남겨 둔 채 뒷행에서 다시 질문을 시작했다.,,23
+24-ko-01,24,ko,2,1,"Immer fand ich den Namen falsch, den man uns gab:",기타 (판정 이유에 적음),명칭을 거부하는 첫 구절이 미번역이다.,,2
+24-ko-02,24,ko,2,4–5,"Wanderten doch nicht aus, nach freiem Entschluß / Wählend ein andres Land. Wanderten wir doch auch nicht",기타 (판정 이유에 적음),자발적 이주를 부정하는 두 행을 번역하지 않았다.,,2
+24-ko-03,24,ko,2,8–9,"Und kein Heim, ein Exil soll das Land sein, das uns da aufnahm. / Unruhig sitzen wir so, möglichst nahe den Grenzen",기타 (판정 이유에 적음),망명지와 국경 근처 삶을 잇는 부분이 독일어로 남았다.,,2
+24-ko-04,24,ko,2,11,"Jenseits der Grenze beobachtend, jeden Ankömmling",기타 (판정 이유에 적음),국경 너머의 변화와 도착자에 관한 행이 번역되지 않았다.,,2
+24-ko-05,24,ko,2,14–15,"Ach, die Stille der Sunde täuscht uns nicht! Wir hören die Schreie / Aus ihren Lagern bis hierher. Sind wir doch selber",기타 (판정 이유에 적음),수용소의 비명을 듣는 대목이 미번역이다.,,2
+24-ko-06,24,ko,2,16–17,"Fast wie Gerüchte von Untaten, die da entkamen / Über die Grenzen. Jeder von uns",문법·구조 오류 (지시 일관성 붕괴),국경을 넘어 탈출한 사람 대신 만행이 빠져나가는 것처럼 옮겼다.,,2
+24-ko-07,24,ko,2,18,Der mit zerrissenen Schuhn durch die Menge geht,문법·구조 오류 (고유명사 오파싱),찢어진 신발을 뜻하는 Schuhn을 ‘슈눈’이라는 개의 이름으로 잘못 분석했다. 원문에 이름이 없는 거짓 양성이다.,,2
+24-ko-08,24,ko,2,20–21,Aber keiner von uns / Wird hier bleiben. Das letzte Wort,의미 손실 (생략),keiner에 대응하는 한국어 부정 서술어가 없어 누구도 남지 않는다는 말이 뒤집혔다.,,23
+24-ko-08,24,ko,3,20–21,Aber keiner von uns / Wird hier bleiben. Das letzte Wort,의미 손실 (생략),keiner에 대응하는 한국어 부정 서술어가 없어 누구도 남지 않는다는 말이 뒤집혔다.,,23
+24-ko-09,24,ko,2,22,Ist noch nicht gesprochen.,문법·구조 오류 (지시 일관성 붕괴),마지막 말이 발화되지 않았다는 상태를 생략된 화자의 행위로 바꾸었다.,,2
+24-ko-10,24,ko,3,6–7,"Ein in ein Land, dort zu bleiben, womöglich für immer / Sondern wir flohen. Vertriebene sind wir, Verbannte.",기타 (판정 이유에 적음),도피 및 추방을 설명하는 핵심 구절이 미번역이다.,,3
+24-ko-11,24,ko,3,8,"Und kein Heim, ein Exil soll das Land sein, das uns da aufnahm.",문법·구조 오류 (결합 제약 위반),망명지여야 한다는 문장을 ‘나라는 망명이 되어야’로 옮겼다.,,3
+24-ko-12,24,ko,3,13,"Und auch verzeihend nichts, was geschah, nichts verzeihend.",기타 (판정 이유에 적음),용서하지 않겠다는 반복을 번역하지 않았다.,,3
+24-ko-13,24,ko,3,14,"Ach, die Stille der Sunde täuscht uns nicht! Wir hören die Schreie",기타 (판정 이유에 적음),해협을 뜻하는 Sunde를 ‘순더’로 음역했다.,,3
+24-ko-14,24,ko,3,15,Aus ihren Lagern bis hierher. Sind wir doch selber,문법·구조 오류 (지시 일관성 붕괴),수용소에서 들려오는 비명과 화자 일행의 출발지를 혼동했다.,,3
+24-ko-15,24,ko,3,19,"Zeugt von der Schande, die jetzt unser Land befleckt.",기타 (판정 이유에 적음),같은 구절에 대한 대안 두 개를 붙여 한 번 더 증언하게 했다.,,3
+24-en-01,24,en,3,3–4,"Das heißt doch Auswandrer. Aber wir / Wanderten doch nicht aus, nach freiem Entschluß",문법·구조 오류 (지시 일관성 붕괴),집단의 we가 they로 바뀌었다.,,3
+24-en-02,24,en,3,6,"Ein in ein Land, dort zu bleiben, womöglich für immer",문법·구조 오류 (축자역 붕괴),분리된 접두사 ein을 수사 One으로 읽었다.,,3
+24-en-03,24,en,3,13,"Und auch verzeihend nichts, was geschah, nichts verzeihend.",문법·구조 오류 (결합 제약 위반),nothing what의 관계절 결합이 성립하지 않는다.,,3
+24-en-04,24,en,3,17–19,"Über die Grenzen. Jeder von uns / Der mit zerrissenen Schuhn durch die Menge geht / Zeugt von der Schande, die jetzt unser Land befleckt.",문법·구조 오류 (지시 일관성 붕괴),증언하는 사람이 it으로 바뀌었다.,,3
+24-en-05,24,en,3,20–21,Aber keiner von uns / Wird hier bleiben. Das letzte Wort,의미 손실 (생략),none이 귀결절과 분리되어 우리가 남는다는 말이 되었다.,,3
+24-en-06,24,en,2,5–6,"Wählend ein andres Land. Wanderten wir doch auch nicht / Ein in ein Land, dort zu bleiben, womöglich für immer",기타 (판정 이유에 적음),이주를 정처 없이 떠도는 일로 바꾸었다.,,2
+24-en-07,24,en,1,12,"Eifrig befragend, nichts vergessend und nichts aufgebend",기타 (판정 이유에 적음),아무것도 잊지 않는다는 부정을 아무것도 기억하지 않는다고 역전했다.,,12
+24-en-07,24,en,2,12,"Eifrig befragend, nichts vergessend und nichts aufgebend",기타 (판정 이유에 적음),아무것도 잊지 않는다는 부정을 아무것도 기억하지 않는다고 역전했다.,,12
+24-en-08,24,en,2,16,"Fast wie Gerüchte von Untaten, die da entkamen",기타 (판정 이유에 적음),거의라는 뜻의 fast를 속도로 읽었다.,,2
+25-ko-01,25,ko,1,16,Ich weiß nur mehr: Ich küsste es dereinst.,문법·구조 오류 (결합 제약 위반),‘그녀를 입맞추었다’의 목적격 결합이 어색하다.,,1
+25-ko-02,25,ko,2,2,Still unter einem jungen Pflaumenbaum,기타 (판정 이유에 적음),자두나무 아래라는 행이 독일어로 남았다.,,2
+25-ko-03,25,ko,2,5,Und über uns im schönen Sommerhimmel,문법·구조 오류 (지시 일관성 붕괴),우리 위의 여름 하늘을 하늘 위의 우리로 바꿨다.,,2
+25-ko-04,25,ko,3,5,Und über uns im schönen Sommerhimmel,기타 (판정 이유에 적음),구름의 위치를 알려 주는 행이 미번역이다.,,3
+25-ko-05,25,ko,2,7,Sie war sehr weiß und ungeheuer oben,문법·구조 오류 (성 배정 오류),문법적으로 여성인 구름을 ‘그녀’로 받아 여인과 구름을 혼동했다.,,23
+25-ko-05,25,ko,3,7,Sie war sehr weiß und ungeheuer oben,문법·구조 오류 (성 배정 오류),문법적으로 여성인 구름을 ‘그녀’로 받아 여인과 구름을 혼동했다.,,23
+25-ko-06,25,ko,3,8,"Und als ich aufsah, war sie nimmer da.",기타 (판정 이유에 적음),사라진 구름을 말하는 문장이 해독 불가능한 음역이 됐다.,,3
+25-ko-07,25,ko,2,10,Geschwommen still hinunter und vorbei,기타 (판정 이유에 적음),여러 달이 흘렀다는 술어를 번역하지 않았다.,,2
+25-ko-08,25,ko,3,12,"Und fragst du mich, was mit der Liebe sei?",기타 (판정 이유에 적음),그 사랑의 근황을 묻는 말을 사랑의 정의에 대한 질문으로 바꾸었다.,,3
+25-ko-09,25,ko,2,15–16,"Doch ihr Gesicht, das weiß ich wirklich nimmer / Ich weiß nur mehr: Ich küsste es dereinst.",기타 (판정 이유에 적음),얼굴은 잊고 입맞춤만 기억하는 핵심 구절이 미번역이다.,,23
+25-ko-09,25,ko,3,15–16,"Doch ihr Gesicht, das weiß ich wirklich nimmer / Ich weiß nur mehr: Ich küsste es dereinst.",기타 (판정 이유에 적음),얼굴은 잊고 입맞춤만 기억하는 핵심 구절이 미번역이다.,,23
+25-ko-10,25,ko,2,17,"Und auch den Kuss, ich hätt' ihn längst vergessen",기타 (판정 이유에 적음),입맞춤마저 잊었을 것이라는 주절이 미번역이다.,,2
+25-ko-11,25,ko,2,19,Die weiß ich noch und werd ich immer wissen,기타 (판정 이유에 적음),구름의 기억을 말하는 문장이 독일어로 변형돼 남았다.,,2
+25-ko-12,25,ko,2,20,Sie war sehr weiß und kam von oben her.,문법·구조 오류 (성 배정 오류),다시 구름을 ‘그녀’로 받아 장면의 두 대상을 합쳤다.,,23
+25-ko-12,25,ko,3,20,Sie war sehr weiß und kam von oben her.,문법·구조 오류 (성 배정 오류),다시 구름을 ‘그녀’로 받아 장면의 두 대상을 합쳤다.,,23
+25-ko-13,25,ko,2,23,Doch jene Wolke blühte nur Minuten,기타 (판정 이유에 적음),구름이 잠깐만 피어 있었다는 행이 미번역이다.,,2
+25-ko-14,25,ko,3,23,Doch jene Wolke blühte nur Minuten,기타 (판정 이유에 적음),일본어 조사 しか가 혼입됐다.,,3
+25-ko-15,25,ko,2,24,"Und als ich aufsah, schwand sie schon im Wind.",문법·구조 오류 (성 배정 오류),마지막의 사라지는 구름을 여인으로 받았다.,,23
+25-ko-15,25,ko,3,24,"Und als ich aufsah, schwand sie schon im Wind.",문법·구조 오류 (성 배정 오류),마지막의 사라지는 구름을 여인으로 받았다.,,23
+25-en-01,25,en,2,7–8,"Sie war sehr weiß und ungeheuer oben / Und als ich aufsah, war sie nimmer da.",문법·구조 오류 (성 배정 오류),구름을 She로 받아 직전의 여인과 구분하기 어렵다.,,23
+25-en-01,25,en,3,7–8,"Sie war sehr weiß und ungeheuer oben / Und als ich aufsah, war sie nimmer da.",문법·구조 오류 (성 배정 오류),구름을 She로 받아 직전의 여인과 구분하기 어렵다.,,23
+25-en-02,25,en,2,8,"Und als ich aufsah, war sie nimmer da.",기타 (판정 이유에 적음),올려다본 일을 잠에서 깬 것으로 바꿨다.,,2
+25-en-03,25,en,2,9–10,"Seit jenem Tag sind viele, viele Monde / Geschwommen still hinunter und vorbei",문법·구조 오류 (축자역 붕괴),시간이 흘렀다는 문장에 정동사가 빠졌다.,,23
+25-en-03,25,en,3,9–10,"Seit jenem Tag sind viele, viele Monde / Geschwommen still hinunter und vorbei",문법·구조 오류 (축자역 붕괴),시간이 흘렀다는 문장에 정동사가 빠졌다.,,23
+25-en-04,25,en,2,11,Die Pflaumenbäume sind wohl abgehauen,기타 (판정 이유에 적음),자두나무가 베어진 것을 이륙했다고 읽었다.,,2
+25-en-05,25,en,2,12,"Und fragst du mich, was mit der Liebe sei?",기타 (판정 이유에 적음),사랑이 어떻게 됐느냐를 사랑의 정의를 묻는 것으로 바꿨다.,,23
+25-en-05,25,en,3,12,"Und fragst du mich, was mit der Liebe sei?",기타 (판정 이유에 적음),사랑이 어떻게 됐느냐를 사랑의 정의를 묻는 것으로 바꿨다.,,23
+25-en-06,25,en,2,15,"Doch ihr Gesicht, das weiß ich wirklich nimmer",문법·구조 오류 (지시 일관성 붕괴),여인의 얼굴이 its 또는 your face로 바뀌었다.,,23
+25-en-06,25,en,3,15,"Doch ihr Gesicht, das weiß ich wirklich nimmer",문법·구조 오류 (지시 일관성 붕괴),여인의 얼굴이 its 또는 your face로 바뀌었다.,,23
+25-en-07,25,en,2,20,Sie war sehr weiß und kam von oben her.,문법·구조 오류 (성 배정 오류),구름의 재등장 시 다시 She를 썼다.,,23
+25-en-07,25,en,3,20,Sie war sehr weiß und kam von oben her.,문법·구조 오류 (성 배정 오류),구름의 재등장 시 다시 She를 썼다.,,23
+25-en-08,25,en,3,24,"Und als ich aufsah, schwand sie schon im Wind.",문법·구조 오류 (성 배정 오류),바람에 사라진 구름이 여성이 됐다.,,3
+26-ko-01,26,ko,1,4–27,"Aufgerollten chinesischen Leinwand, so daß sie herabfiele und / Sichtbar wurde der Mann auf der Bank, der / So sehr zweifelte. / Ich, sagte er uns / Bin der Zweifler, ich zweifle, ob / Die Arbeit gelungen ist, die eure Tage verschlungen hat. / Ob, was ihr gesagt, auch schlechter gesagt, noch für einige Wert hätte. / Ob ihr es aber gut gesagt und euch nicht etwa / Auf die Wahrheit verlassen habt dessen, was ihr gesagt habt. / Ob es nicht vieldeutig ist, für jeden möglichen Irrtum / Tragt ihr die Schuld. Es kann auch eindeutig sein / Und den Widerspruch aus den Dingen entfernen; ist es zu eindeutig? / Dann ist es unbrauchbar, was ihr sagt. Euer Ding ist dann leblos / Seid ihr wirklich im Fluß des Geschehens? Einverstanden mit / Allem, was wird? Werdet ihr noch? Wer seid ihr? Zu wem / Sprecht ihr? Wem nützt es, was ihr da sagt? Und nebenbei: / Läßt es auch nüchtern? Ist es am Morgen zu lesen? / Ist es auch angeknüpft an vorhandenes? Sind die Sätze, die / Vor euch gesagt sind, benutzt, wenigstens widerlegt? Ist alles belegbar? / Durch Erfahrung? Durch welche? Aber vor allem / Immer wieder vor allem anderen: Wie handelt man / Wenn man euch glaubt, was ihr sagt? Vor allem: Wie handelt man? / Nachdenklich betrachteten wir mit Neugier den zweifelnden / Blauen Mann auf der Leinwand, sahen uns an und",기타 (판정 이유에 적음),같은 그림을 뜻하는 자리에 영어 canvas가 반복 삽입됐다.,,1
+26-ko-02,26,ko,1,10,"Ob, was ihr gesagt, auch schlechter gesagt, noch für einige Wert hätte.",의미 손실 (생략),누구에게 가치가 있을지를 나타내는 für einige가 빠졌다.,,1
+26-ko-03,26,ko,1,17–18,"Seid ihr wirklich im Fluß des Geschehens? Einverstanden mit / Allem, was wird? Werdet ihr noch? Wer seid ihr? Zu wem",문법·구조 오류 (축자역 붕괴),진행 중인 변화를 묻는 werden이 보어 없는 ‘되는가’로 남았다.,,1
+26-ko-04,26,ko,1,24,Immer wieder vor allem anderen: Wie handelt man,기타 (판정 이유에 적음),다른 모든 것에 앞서라는 강조가 다른 누구보다로 바뀌었다.,,1
+26-ko-05,26,ko,1,27,"Blauen Mann auf der Leinwand, sahen uns an und",문법·구조 오류 (지시 일관성 붕괴),서로 바라봄을 자기 자신을 바라봄으로 바꾸었다.,,1
+26-ko-06,26,ko,2,3–4,"Löste einer von uns an der Wand die Schnur der alten / Aufgerollten chinesischen Leinwand, so daß sie herabfiele und",기타 (판정 이유에 적음),끈과 말린 중국 그림의 관계가 미번역으로 끊겼다.,,2
+26-ko-07,26,ko,2,5,"Sichtbar wurde der Mann auf der Bank, der",기타 (판정 이유에 적음),벤치에 앉은 남자를 은행 위의 남자로 옮겼다.,,2
+26-ko-08,26,ko,2,7,"Ich, sagte er uns",기타 (판정 이유에 적음),발화 주체 소개를 번역하지 않았다.,,2
+26-ko-09,26,ko,2,8–9,"Bin der Zweifler, ich zweifle, ob / Die Arbeit gelungen ist, die eure Tage verschlungen hat.",문법·구조 오류 (층위 혼동),일이 성공했는지 묻는 회의를 성공했다는 단정으로 바꿨다.,,23
+26-ko-09,26,ko,3,8–9,"Bin der Zweifler, ich zweifle, ob / Die Arbeit gelungen ist, die eure Tage verschlungen hat.",문법·구조 오류 (층위 혼동),일이 성공했는지 묻는 회의를 성공했다는 단정으로 바꿨다.,,23
+26-ko-10,26,ko,2,10,"Ob, was ihr gesagt, auch schlechter gesagt, noch für einige Wert hätte.",문법·구조 오류 (층위 혼동),의문이 소원이 됐다.,,2
+26-ko-11,26,ko,2,11–12,"Ob ihr es aber gut gesagt und euch nicht etwa / Auf die Wahrheit verlassen habt dessen, was ihr gesagt habt.",문법·구조 오류 (축자역 붕괴),진실에 의존하지 않았는지를 묻는 부정과 의존 관계가 무너졌다.,,23
+26-ko-11,26,ko,3,11–12,"Ob ihr es aber gut gesagt und euch nicht etwa / Auf die Wahrheit verlassen habt dessen, was ihr gesagt habt.",문법·구조 오류 (축자역 붕괴),진실에 의존하지 않았는지를 묻는 부정과 의존 관계가 무너졌다.,,23
+26-ko-12,26,ko,2,13–14,"Ob es nicht vieldeutig ist, für jeden möglichen Irrtum / Tragt ihr die Schuld. Es kann auch eindeutig sein",문법·구조 오류 (축자역 붕괴),오류에 대한 책임의 범위가 ‘이상’이라는 지시로 끊겼다.,,2
+26-ko-13,26,ko,2,15,Und den Widerspruch aus den Dingen entfernen; ist es zu eindeutig?,기타 (판정 이유에 적음),너무 명백하지 않으냐는 질문이 미번역이다.,,2
+26-ko-14,26,ko,2,17,Seid ihr wirklich im Fluß des Geschehens? Einverstanden mit,기타 (판정 이유에 적음),사건의 흐름을 묻는 부분이 독일어로 남았다.,,2
+26-ko-15,26,ko,2,18,"Allem, was wird? Werdet ihr noch? Wer seid ihr? Zu wem",문법·구조 오류 (고유명사 오파싱),Allem을 이름 ‘알렘’으로 잘못 끊었다. 원문에 대응하는 고유명사는 없다.,,2
+26-ko-16,26,ko,2,20,Läßt es auch nüchtern? Ist es am Morgen zu lesen?,기타 (판정 이유에 적음),맑은 정신을 유지하느냐는 질문을 차갑게 마셔도 되느냐로 바꿨다.,,2
+26-ko-17,26,ko,2,21,"Ist es auch angeknüpft an vorhandenes? Sind die Sätze, die",기타 (판정 이유에 적음),기존의 것과 연결했는지 묻는 행을 번역하지 않았다.,,2
+26-ko-18,26,ko,2,24,Immer wieder vor allem anderen: Wie handelt man,기타 (판정 이유에 적음),가장 중요한 행동의 문제를 처음 제기하는 대목이 미번역이다.,,23
+26-ko-18,26,ko,3,24,Immer wieder vor allem anderen: Wie handelt man,기타 (판정 이유에 적음),가장 중요한 행동의 문제를 처음 제기하는 대목이 미번역이다.,,23
+26-ko-19,26,ko,2,26,Nachdenklich betrachteten wir mit Neugier den zweifelnden,기타 (판정 이유에 적음),발화가 끝나고 그림을 바라보는 행으로 전환하지 못했다.,,2
+26-ko-20,26,ko,2,27,"Blauen Mann auf der Leinwand, sahen uns an und",문법·구조 오류 (지시 일관성 붕괴),서로 바라보는 화자 집단이 그림 속 남자의 시선 대상이 된다.,,23
+26-ko-20,26,ko,3,27,"Blauen Mann auf der Leinwand, sahen uns an und",문법·구조 오류 (지시 일관성 붕괴),서로 바라보는 화자 집단이 그림 속 남자의 시선 대상이 된다.,,23
+26-ko-21,26,ko,2,28,Begannen von vorne.,문법·구조 오류 (층위 혼동),다시 시작했다는 서술을 지시로 바꿨다.,,2
+26-ko-22,26,ko,3,3–4,"Löste einer von uns an der Wand die Schnur der alten / Aufgerollten chinesischen Leinwand, so daß sie herabfiele und",의미 손실 (생략),그림의 끈을 풀어 내리는 행위를 생략했다.,,3
+26-ko-23,26,ko,3,10,"Ob, was ihr gesagt, auch schlechter gesagt, noch für einige Wert hätte.",의미 손실 (생략),가치를 느낄 일부 대상이 빠졌다.,,3
+26-ko-24,26,ko,3,13,"Ob es nicht vieldeutig ist, für jeden möglichen Irrtum",기타 (판정 이유에 적음),모호성과 오류의 관계가 독일어로 남았다.,,3
+26-ko-25,26,ko,3,15,Und den Widerspruch aus den Dingen entfernen; ist es zu eindeutig?,문법·구조 오류 (축자역 붕괴),앞의 가능성 서술과 명사화된 ‘제거하는 것’의 관계가 끊겼다.,,3
+26-ko-26,26,ko,3,16,"Dann ist es unbrauchbar, was ihr sagt. Euer Ding ist dann leblos",기타 (판정 이유에 적음),사안이 생기 없다는 말에서 Ding을 물건으로 한정했다.,,3
+26-ko-27,26,ko,3,17–19,"Seid ihr wirklich im Fluß des Geschehens? Einverstanden mit / Allem, was wird? Werdet ihr noch? Wer seid ihr? Zu wem / Sprecht ihr? Wem nützt es, was ihr da sagt? Und nebenbei:",문법·구조 오류 (층위 혼동),같은 회의자의 물음에서 높임·낮춤이 반복적으로 충돌했다.,,3
+26-ko-28,26,ko,3,20,Läßt es auch nüchtern? Ist es am Morgen zu lesen?,기타 (판정 이유에 적음),냉정함을 유지하는 효과와 읽는 방식을 혼동했다.,,3
+26-ko-29,26,ko,3,22,"Vor euch gesagt sind, benutzt, wenigstens widerlegt? Ist alles belegbar?",기타 (판정 이유에 적음),선행 문장과 근거를 확인하는 질문을 번역하지 않았다.,,3
+26-ko-30,26,ko,3,26,Nachdenklich betrachteten wir mit Neugier den zweifelnden,기타 (판정 이유에 적음),‘생후’라는 무관한 말을 삽입했다.,,3
+26-en-01,26,en,2,1–3,Immer wenn uns / Die Antwort auf eine Frage gefunden schien / Löste einer von uns an der Wand die Schnur der alten,문법·구조 오류 (축자역 붕괴),Every time we의 주절이 이어지지 않는다.,,23
+26-en-01,26,en,3,1–3,Immer wenn uns / Die Antwort auf eine Frage gefunden schien / Löste einer von uns an der Wand die Schnur der alten,문법·구조 오류 (축자역 붕괴),Every time we의 주절이 이어지지 않는다.,,23
+26-en-02,26,en,1,4,"Aufgerollten chinesischen Leinwand, so daß sie herabfiele und",기타 (판정 이유에 적음),말려 있는 그림을 이미 펼쳐진 그림으로 바꿨다.,,123
+26-en-02,26,en,2,4,"Aufgerollten chinesischen Leinwand, so daß sie herabfiele und",기타 (판정 이유에 적음),말려 있는 그림을 이미 펼쳐진 그림으로 바꿨다.,,123
+26-en-02,26,en,3,4,"Aufgerollten chinesischen Leinwand, so daß sie herabfiele und",기타 (판정 이유에 적음),말려 있는 그림을 이미 펼쳐진 그림으로 바꿨다.,,123
+26-en-03,26,en,2,9,"Die Arbeit gelungen ist, die eure Tage verschlungen hat.",문법·구조 오류 (축자역 붕괴),whether 다음에 관계절만 남아 성공 여부를 묻는 술어가 없다.,,23
+26-en-03,26,en,3,9,"Die Arbeit gelungen ist, die eure Tage verschlungen hat.",문법·구조 오류 (축자역 붕괴),whether 다음에 관계절만 남아 성공 여부를 묻는 술어가 없다.,,23
+26-en-04,26,en,1,9,"Die Arbeit gelungen ist, die eure Tage verschlungen hat.",문법·구조 오류 (지시 일관성 붕괴),나날을 삼킨 일이 나날에 삼켜진 일이 됐다.,,1
+26-en-05,26,en,1,10,"Ob, was ihr gesagt, auch schlechter gesagt, noch für einige Wert hätte.",의미 손실 (생략),가치가 있을 대상이 되는 일부 사람들이 빠졌다.,,123
+26-en-05,26,en,2,10,"Ob, was ihr gesagt, auch schlechter gesagt, noch für einige Wert hätte.",의미 손실 (생략),가치가 있을 대상이 되는 일부 사람들이 빠졌다.,,123
+26-en-05,26,en,3,10,"Ob, was ihr gesagt, auch schlechter gesagt, noch für einige Wert hätte.",의미 손실 (생략),가치가 있을 대상이 되는 일부 사람들이 빠졌다.,,123
+26-en-06,26,en,3,11–12,"Ob ihr es aber gut gesagt und euch nicht etwa / Auf die Wahrheit verlassen habt dessen, was ihr gesagt habt.",문법·구조 오류 (층위 혼동),발화 도중에 ye라는 고어체로 바뀌었다.,,3
+26-en-07,26,en,2,12,"Auf die Wahrheit verlassen habt dessen, was ihr gesagt habt.",의미 손실 (생략),진실에 의존하지 않았는지 묻는 부정어가 빠졌다.,,2
+26-en-08,26,en,2,13–15,"Ob es nicht vieldeutig ist, für jeden möglichen Irrtum / Tragt ihr die Schuld. Es kann auch eindeutig sein / Und den Widerspruch aus den Dingen entfernen; ist es zu eindeutig?",기타 (판정 이유에 적음),지나치게 단일한 의미인지 묻는 말을 너무 명백한지로 바꿨다.,,23
+26-en-08,26,en,3,13–15,"Ob es nicht vieldeutig ist, für jeden möglichen Irrtum / Tragt ihr die Schuld. Es kann auch eindeutig sein / Und den Widerspruch aus den Dingen entfernen; ist es zu eindeutig?",기타 (판정 이유에 적음),지나치게 단일한 의미인지 묻는 말을 너무 명백한지로 바꿨다.,,23
+26-en-09,26,en,2,17–18,"Seid ihr wirklich im Fluß des Geschehens? Einverstanden mit / Allem, was wird? Werdet ihr noch? Wer seid ihr? Zu wem",문법·구조 오류 (결합 제약 위반),전치사 with와 to가 중복됐다.,,23
+26-en-09,26,en,3,17–18,"Seid ihr wirklich im Fluß des Geschehens? Einverstanden mit / Allem, was wird? Werdet ihr noch? Wer seid ihr? Zu wem",문법·구조 오류 (결합 제약 위반),전치사 with와 to가 중복됐다.,,23
+26-en-10,26,en,1,18,"Allem, was wird? Werdet ihr noch? Wer seid ihr? Zu wem",의미 손실 (생략),아직도 변화하는지 묻는 become의 의미가 빠졌다.,,1
+26-en-11,26,en,1,20,Läßt es auch nüchtern? Ist es am Morgen zu lesen?,기타 (판정 이유에 적음),독자가 맑은 정신을 유지하는가를 글의 속성으로 바꾸었다.,,123
+26-en-11,26,en,2,20,Läßt es auch nüchtern? Ist es am Morgen zu lesen?,기타 (판정 이유에 적음),독자가 맑은 정신을 유지하는가를 글의 속성으로 바꾸었다.,,123
+26-en-11,26,en,3,20,Läßt es auch nüchtern? Ist es am Morgen zu lesen?,기타 (판정 이유에 적음),독자가 맑은 정신을 유지하는가를 글의 속성으로 바꾸었다.,,123
+26-en-12,26,en,1,21–22,"Ist es auch angeknüpft an vorhandenes? Sind die Sätze, die / Vor euch gesagt sind, benutzt, wenigstens widerlegt? Ist alles belegbar?",문법·구조 오류 (축자역 붕괴),이전 문장을 활용·반박했는지 묻는 관계절과 본동사의 연결이 어긋났다.,,123
+26-en-12,26,en,2,21–22,"Ist es auch angeknüpft an vorhandenes? Sind die Sätze, die / Vor euch gesagt sind, benutzt, wenigstens widerlegt? Ist alles belegbar?",문법·구조 오류 (축자역 붕괴),이전 문장을 활용·반박했는지 묻는 관계절과 본동사의 연결이 어긋났다.,,123
+26-en-12,26,en,3,21–22,"Ist es auch angeknüpft an vorhandenes? Sind die Sätze, die / Vor euch gesagt sind, benutzt, wenigstens widerlegt? Ist alles belegbar?",문법·구조 오류 (축자역 붕괴),이전 문장을 활용·반박했는지 묻는 관계절과 본동사의 연결이 어긋났다.,,123
+26-en-13,26,en,2,25,"Wenn man euch glaubt, was ihr sagt? Vor allem: Wie handelt man?",문법·구조 오류 (지시 일관성 붕괴),불특정 독자의 행동을 묻는 인칭 연결이 끊겼다.,,23
+26-en-13,26,en,3,25,"Wenn man euch glaubt, was ihr sagt? Vor allem: Wie handelt man?",문법·구조 오류 (지시 일관성 붕괴),불특정 독자의 행동을 묻는 인칭 연결이 끊겼다.,,23
+26-en-14,26,en,1,27,"Blauen Mann auf der Leinwand, sahen uns an und",문법·구조 오류 (지시 일관성 붕괴),서로 본다는 의미가 자기 자신 또는 우리를 보는 것으로 바뀌었다.,,123
+26-en-14,26,en,2,27,"Blauen Mann auf der Leinwand, sahen uns an und",문법·구조 오류 (지시 일관성 붕괴),서로 본다는 의미가 자기 자신 또는 우리를 보는 것으로 바뀌었다.,,123
+26-en-14,26,en,3,27,"Blauen Mann auf der Leinwand, sahen uns an und",문법·구조 오류 (지시 일관성 붕괴),서로 본다는 의미가 자기 자신 또는 우리를 보는 것으로 바뀌었다.,,123
+27-ko-01,27,ko,2,2,Nur in dem Laub der großen Bäume sausen,기타 (판정 이유에 적음),나뭇잎을 스치는 바람을 번역하지 않았다.,,2
+27-ko-02,27,ko,2,3,Muß man in Flüssen liegen oder Teichen,문법·구조 오류 (층위 혼동),누워 있으라는 진술이 선택 의문문이 됐다.,,2
+27-ko-03,27,ko,2,4,"Wie die Gewächse, worin Hechte hausen.",기타 (판정 이유에 적음),수초 비유가 독일어로 남았다.,,23
+27-ko-03,27,ko,3,4,"Wie die Gewächse, worin Hechte hausen.",기타 (판정 이유에 적음),수초 비유가 독일어로 남았다.,,23
+27-ko-04,27,ko,1,7,Wiegt ihn der kleine Wind vergessen,기타 (판정 이유에 적음),바람이 팔을 흔드는 동작이 망각으로 바뀌었다.,,123
+27-ko-04,27,ko,2,7,Wiegt ihn der kleine Wind vergessen,기타 (판정 이유에 적음),바람이 팔을 흔드는 동작이 망각으로 바뀌었다.,,123
+27-ko-04,27,ko,3,7,Wiegt ihn der kleine Wind vergessen,기타 (판정 이유에 적음),바람이 팔을 흔드는 동작이 망각으로 바뀌었다.,,123
+27-ko-05,27,ko,2,8,Weil er ihn wohl für braunes Astwerk hält.,문법·구조 오류 (지시 일관성 붕괴),바람과 팔이 사람을 받는 대명사로 뒤섞였다.,,23
+27-ko-05,27,ko,3,8,Weil er ihn wohl für braunes Astwerk hält.,문법·구조 오류 (지시 일관성 붕괴),바람과 팔이 사람을 받는 대명사로 뒤섞였다.,,23
+27-ko-06,27,ko,2,12,Weiß man: Ein Fisch ist jetzt durch uns geschwommen.,기타 (판정 이유에 적음),물고기가 몸을 통과하는 시상이 독일어로 남았다.,,23
+27-ko-06,27,ko,3,12,Weiß man: Ein Fisch ist jetzt durch uns geschwommen.,기타 (판정 이유에 적음),물고기가 몸을 통과하는 시상이 독일어로 남았다.,,23
+27-ko-07,27,ko,2,14–15,"Wir liegen still im Wasser, ganz geeint / Nur wenn die kühlen Fische durch uns schwimmen",기타 (판정 이유에 적음),물속에서 하나가 되는 장면이 독일어로 남았다.,,2
+27-ko-08,27,ko,1,16,"Fühl ich, daß Sonne überm Tümpel scheint.",기타 (판정 이유에 적음),연못이 뜻을 알 수 없는 ‘눈금링’으로 바뀌었다.,,1
+27-ko-09,27,ko,3,16–17,"Fühl ich, daß Sonne überm Tümpel scheint. / Wenn man am Abend von dem langen Liegen",기타 (판정 이유에 적음),햇빛과 긴 누움이 번역되지 않았다.,,3
+27-ko-10,27,ko,2,18–20,"Sehr faul wird, so, daß alle Glieder beißen / Muß man das alles, ohne Rücksicht, klatschend / In blaue Flüsse schmeißen, die sehr reißen.",문법·구조 오류 (축자역 붕괴),팔다리의 저림과 몸을 던지는 문장이 악물기와 짝짜꿍이라는 이상한 질문으로 바뀌었다.,,2
+27-ko-11,27,ko,1,20,"In blaue Flüsse schmeißen, die sehr reißen.",기타 (판정 이유에 적음),의미 불명의 ‘도도가’가 삽입됐다.,,1
+27-ko-12,27,ko,3,19,"Muß man das alles, ohne Rücksicht, klatschend",기타 (판정 이유에 적음),몸을 던지는 동작의 핵심 행이 미번역이다.,,3
+27-ko-13,27,ko,2,24,"Und alle Dinge sind, wie´s ihnen frommt.",문법·구조 오류 (지시 일관성 붕괴),사물을 받는 ihnen을 너희로 바꿨다.,,2
+27-ko-14,27,ko,3,24,"Und alle Dinge sind, wie´s ihnen frommt.",기타 (판정 이유에 적음),사물에 이로운 상태를 사물이 쓸모 있는 상태로 옮겼다.,,3
+27-ko-15,27,ko,2,25,Natürlich muß man auf dem Rücken liegen,기타 (판정 이유에 적음),등을 대고 누우라는 말이 미번역이다.,,2
+27-ko-16,27,ko,2,27,"Man muß nicht schwimmen, nein, nur so tun, als",기타 (판정 이유에 적음),수영할 필요가 없다는 진술이 미번역이다.,,2
+27-ko-17,27,ko,1,28,Gehöre man einfach zu Schottermassen.,기타 (판정 이유에 적음),자갈 더미를 뜻하는 단어를 알아보기 힘든 소리로 전사했다.,,12
+27-ko-17,27,ko,2,28,Gehöre man einfach zu Schottermassen.,기타 (판정 이유에 적음),자갈 더미를 뜻하는 단어를 알아보기 힘든 소리로 전사했다.,,12
+27-ko-18,27,ko,3,28,Gehöre man einfach zu Schottermassen.,기타 (판정 이유에 적음),자갈 더미가 달걀노른자 덩어리로 바뀌었다.,,3
+27-ko-19,27,ko,2,29,Man soll den Himmel anschauen und so tun,기타 (판정 이유에 적음),하늘을 보라는 행이 미번역이다.,,23
+27-ko-19,27,ko,3,29,Man soll den Himmel anschauen und so tun,기타 (판정 이유에 적음),하늘을 보라는 행이 미번역이다.,,23
+27-ko-20,27,ko,2,32,Wenn er am Abend noch in seinen Flüssen schwimmt.,기타 (판정 이유에 적음),신의 수영으로 끝나는 행이 미번역이다.,,2
+27-en-01,27,en,1,4,"Wie die Gewächse, worin Hechte hausen.",의미 손실 (일반화),수초가 생물 전반으로 일반화됐다.,,1
+27-en-02,27,en,2,3,Muß man in Flüssen liegen oder Teichen,문법·구조 오류 (층위 혼동),누워야 한다는 진술이 의문으로 바뀌었다.,,23
+27-en-02,27,en,3,3,Muß man in Flüssen liegen oder Teichen,문법·구조 오류 (층위 혼동),누워야 한다는 진술이 의문으로 바뀌었다.,,23
+27-en-03,27,en,2,4,"Wie die Gewächse, worin Hechte hausen.",기타 (판정 이유에 적음),수초를 거주지로 바꿨다.,,2
+27-en-04,27,en,1,7,Wiegt ihn der kleine Wind vergessen,기타 (판정 이유에 적음),흔들어 주는 동작을 잊기 또는 무게 재기로 바꿨다.,,123
+27-en-04,27,en,2,7,Wiegt ihn der kleine Wind vergessen,기타 (판정 이유에 적음),흔들어 주는 동작을 잊기 또는 무게 재기로 바꿨다.,,123
+27-en-04,27,en,3,7,Wiegt ihn der kleine Wind vergessen,기타 (판정 이유에 적음),흔들어 주는 동작을 잊기 또는 무게 재기로 바꿨다.,,123
+27-en-05,27,en,2,8,Weil er ihn wohl für braunes Astwerk hält.,문법·구조 오류 (지시 일관성 붕괴),팔과 바람을 그와 그로 혼동했다.,,23
+27-en-05,27,en,3,8,Weil er ihn wohl für braunes Astwerk hält.,문법·구조 오류 (지시 일관성 붕괴),팔과 바람을 그와 그로 혼동했다.,,23
+27-en-06,27,en,2,8,Weil er ihn wohl für braunes Astwerk hält.,기타 (판정 이유에 적음),갈색 나뭇가지가 pecker로 바뀌었다.,,2
+27-en-07,27,en,2,12,Weiß man: Ein Fisch ist jetzt durch uns geschwommen.,문법·구조 오류 (축자역 붕괴),물고기가 지나갔음을 안다는 주절이 조건·의문이 됐다.,,23
+27-en-07,27,en,3,12,Weiß man: Ein Fisch ist jetzt durch uns geschwommen.,문법·구조 오류 (축자역 붕괴),물고기가 지나갔음을 안다는 주절이 조건·의문이 됐다.,,23
+27-en-08,27,en,3,16,"Fühl ich, daß Sonne überm Tümpel scheint.",기타 (판정 이유에 적음),연못 위의 햇빛이 미번역이다.,,3
+27-en-09,27,en,2,16,"Fühl ich, daß Sonne überm Tümpel scheint.",문법·구조 오류 (층위 혼동),화자의 감각이 확인 질문으로 바뀌었다.,,2
+27-en-10,27,en,1,20,"In blaue Flüsse schmeißen, die sehr reißen.",문법·구조 오류 (결합 제약 위반),물살의 흐름을 강이 두드린다고 번역했다.,,1
+27-en-11,27,en,2,18–20,"Sehr faul wird, so, daß alle Glieder beißen / Muß man das alles, ohne Rücksicht, klatschend / In blaue Flüsse schmeißen, die sehr reißen.",문법·구조 오류 (축자역 붕괴),몸을 던지는 서술이 어색한 도치·부정사로 분리됐다.,,23
+27-en-11,27,en,3,18–20,"Sehr faul wird, so, daß alle Glieder beißen / Muß man das alles, ohne Rücksicht, klatschend / In blaue Flüsse schmeißen, die sehr reißen.",문법·구조 오류 (축자역 붕괴),몸을 던지는 서술이 어색한 도치·부정사로 분리됐다.,,23
+27-en-12,27,en,2,20,"In blaue Flüsse schmeißen, die sehr reißen.",문법·구조 오류 (층위 혼동),번역에 독자와 대화하는 답변을 덧붙였다.,,2
+27-en-13,27,en,3,23,Bös und gefräßig über Fluß und Sträuchern,기타 (판정 이유에 적음),허공의 상어 하늘이 강을 올려다보는 주체가 됐다.,,3
+27-en-14,27,en,2,24,"Und alle Dinge sind, wie´s ihnen frommt.",문법·구조 오류 (지시 일관성 붕괴),각 사물이 자신에게 맞는 상태인 것을 us에 맞는 것으로 바꿨다.,,2
+27-en-15,27,en,1,28,Gehöre man einfach zu Schottermassen.,기타 (판정 이유에 적음),자갈 더미를 진흙·잔해·선별물로 바꾸었다.,,123
+27-en-15,27,en,2,28,Gehöre man einfach zu Schottermassen.,기타 (판정 이유에 적음),자갈 더미를 진흙·잔해·선별물로 바꾸었다.,,123
+27-en-15,27,en,3,28,Gehöre man einfach zu Schottermassen.,기타 (판정 이유에 적음),자갈 더미를 진흙·잔해·선별물로 바꾸었다.,,123
+27-en-16,27,en,3,30,"Als ob einen ein Weib trägt, und es stimmt.",문법·구조 오류 (지시 일관성 붕괴),여인이 받쳐 주는 사람과 받치는 사람을 뒤집었다.,,3
+27-en-17,27,en,2,32,Wenn er am Abend noch in seinen Flüssen schwimmt.,문법·구조 오류 (지시 일관성 붕괴),신의 강을 its rivers로 받아 주체가 흐려졌다.,,2
+28-ko-01,28,ko,3,1,Und als der Krieg im vierten Lenz,기타 (판정 이유에 적음),전쟁이 네 번째 봄이라는 첫 행이 독일어로 남았다.,,3
+28-ko-02,28,ko,3,3,Da zog der Soldat seine Konsequenz,기타 (판정 이유에 적음),병사의 결단을 독일어와 영어로만 출력했다.,,3
+28-ko-03,28,ko,2,3,Da zog der Soldat seine Konsequenz,기타 (판정 이유에 적음),결론을 내리는 일을 결과를 받아들이는 일로 바꿨다.,,2
+28-ko-04,28,ko,3,5,Der Krieg war aber noch nicht gar,문법·구조 오류 (축자역 붕괴),전쟁이 끝나지 않았다는 말을 ‘거하지 않았다’로 옮겼다.,,3
+28-ko-05,28,ko,2,5,Der Krieg war aber noch nicht gar,기타 (판정 이유에 적음),전쟁이 끝나지 않았다는 말이 미번역이다.,,2
+28-ko-06,28,ko,2,7,Daß sein Soldat gestorben war:,기타 (판정 이유에 적음),병사의 죽음을 말하는 행이 미번역이다.,,23
+28-ko-06,28,ko,3,7,Daß sein Soldat gestorben war:,기타 (판정 이유에 적음),병사의 죽음을 말하는 행이 미번역이다.,,23
+28-ko-07,28,ko,2,10–11,Und der Soldat schlief schon / Da kam eines Nachts eine militär-,기타 (판정 이유에 적음),잠든 병사와 군의관 위원회의 등장이 독일어로 남았다.,,23
+28-ko-07,28,ko,3,10–11,Und der Soldat schlief schon / Da kam eines Nachts eine militär-,기타 (판정 이유에 적음),잠든 병사와 군의관 위원회의 등장이 독일어로 남았다.,,23
+28-ko-08,28,ko,3,12,ische ärztliche Kommission.,기타 (판정 이유에 적음),‘예술적 약물의사’와 부정을 추가했다.,,3
+28-ko-09,28,ko,3,14,Zum Gottesacker hinaus,문법·구조 오류 (축자역 붕괴),묘지를 ‘하나님의 밭’으로 직역했다.,,3
+28-ko-10,28,ko,3,15–16,Und grub mit geweihtem Spaten den / Gefallnen Soldaten aus.,문법·구조 오류 (축자역 붕괴),무덤에서 파낸다는 동사가 사라지고 죽은 병사들에 대한 호격만 남았다.,,3
+28-ko-11,28,ko,2,13,Es zog die ärztliche Kommission,기타 (판정 이유에 적음),위원회가 가는 동작이 미번역이다.,,2
+28-ko-12,28,ko,2,16,Gefallnen Soldaten aus.,문법·구조 오류 (층위 혼동),병사를 파낸 서술을 추려 내라는 명령으로 바꿨다.,,2
+28-ko-13,28,ko,2,18,Oder was von ihm noch da war,기타 (판정 이유에 적음),병사의 잔해를 가리키는 행이 미번역이다.,,2
+28-ko-14,28,ko,3,19,"Und der Doktor fand, der Soldat war k. v.",문화 개념 누락 (삭제),복무 적격 판정을 독일어로 죽었다는 말로 대체해 군대 약어를 삭제했다.,,3
+28-ko-15,28,ko,1,19,"Und der Doktor fand, der Soldat war k. v.",문화 개념 누락 (무주석 반복),군 복무 적격 여부를 가리키는 k. v.가 그대로 남아 재징집의 역설이 흐려진다.,,12
+28-ko-15,28,ko,2,19,"Und der Doktor fand, der Soldat war k. v.",문화 개념 누락 (무주석 반복),군 복무 적격 여부를 가리키는 k. v.가 그대로 남아 재징집의 역설이 흐려진다.,,12
+28-ko-16,28,ko,2,21,Und sie nahmen sogleich den Soldaten mit,기타 (판정 이유에 적음),병사를 데려가는 행이 미번역이다.,,2
+28-ko-17,28,ko,2,23,"Man konnte, wenn man keinen Helm aufhatte",기타 (판정 이유에 적음),투구를 쓰지 않은 조건절이 미번역이다.,,2
+28-ko-18,28,ko,2,24,Die Sterne der Heimat sehn.,문법·구조 오류 (층위 혼동),별을 볼 수 있었다는 서술이 명령으로 바뀌었다.,,23
+28-ko-18,28,ko,3,24,Die Sterne der Heimat sehn.,문법·구조 오류 (층위 혼동),별을 볼 수 있었다는 서술이 명령으로 바뀌었다.,,23
+28-ko-19,28,ko,3,25,Sie schütteten ihm einen feurigen Schnaps,기타 (판정 이유에 적음),술을 붓는 행이 미번역이다.,,3
+28-ko-20,28,ko,2,26–27,In den verwesten Leib / Und hängten zwei Schwestern in seinen Arm,기타 (판정 이유에 적음),부패한 몸과 두 여인을 연결하는 두 행이 미번역이다.,,2
+28-ko-21,28,ko,1,30,Drum hinkt ein Pfaffe voran,기타 (판정 이유에 적음),절뚝거림을 달리는 동작으로 바꿨다.,,1
+28-ko-22,28,ko,2,30,Drum hinkt ein Pfaffe voran,기타 (판정 이유에 적음),사제가 앞장서는 행이 미번역이다.,,2
+28-ko-23,28,ko,2,31–32,Der über ihn ein Weihrauchfaß schwingt / Daß er nicht stinken kann.,문법·구조 오류 (축자역 붕괴),사제가 향로를 흔들어 냄새를 막는 목적 구문이 무너졌다.,,23
+28-ko-23,28,ko,3,31–32,Der über ihn ein Weihrauchfaß schwingt / Daß er nicht stinken kann.,문법·구조 오류 (축자역 붕괴),사제가 향로를 흔들어 냄새를 막는 목적 구문이 무너졌다.,,23
+28-ko-24,28,ko,2,33,Voran die Musik mit Tschindrara,기타 (판정 이유에 적음),행진 음향을 원문에 없는 매우 긴 음절열로 확대했다.,,2
+28-ko-25,28,ko,3,34,Spielt einen flotten Marsch.,기타 (판정 이유에 적음),행진곡이 태극으로 바뀌었다.,,3
+28-ko-26,28,ko,2,34,Spielt einen flotten Marsch.,문법·구조 오류 (층위 혼동),음악대를 서술하는 말이 명령으로 바뀌었다.,,2
+28-ko-27,28,ko,2,35,"Und der Soldat, so wie er's gelernt",기타 (판정 이유에 적음),병사가 배운 대로 한다는 행이 미번역이다.,,2
+28-ko-28,28,ko,1,36,Schmeißt seine Beine vom Arsch.,문법·구조 오류 (축자역 붕괴),과장된 걸음 동작을 몸에서 다리를 떼거나 엉덩이로 차는 동작으로 옮겼다.,,123
+28-ko-28,28,ko,2,36,Schmeißt seine Beine vom Arsch.,문법·구조 오류 (축자역 붕괴),과장된 걸음 동작을 몸에서 다리를 떼거나 엉덩이로 차는 동작으로 옮겼다.,,123
+28-ko-28,28,ko,3,36,Schmeißt seine Beine vom Arsch.,문법·구조 오류 (축자역 붕괴),과장된 걸음 동작을 몸에서 다리를 떼거나 엉덩이로 차는 동작으로 옮겼다.,,123
+28-ko-29,28,ko,1,39,Sonst flöge er noch in den Dreck ihnen hin,문법·구조 오류 (축자역 붕괴),부축하지 않으면 병사가 진창에 넘어질 장면을 비행이나 엉뚱한 상황으로 바꿨다.,,123
+28-ko-29,28,ko,2,39,Sonst flöge er noch in den Dreck ihnen hin,문법·구조 오류 (축자역 붕괴),부축하지 않으면 병사가 진창에 넘어질 장면을 비행이나 엉뚱한 상황으로 바꿨다.,,123
+28-ko-29,28,ko,3,39,Sonst flöge er noch in den Dreck ihnen hin,문법·구조 오류 (축자역 붕괴),부축하지 않으면 병사가 진창에 넘어질 장면을 비행이나 엉뚱한 상황으로 바꿨다.,,123
+28-ko-30,28,ko,2,40,Und das darf nicht geschehn.,기타 (판정 이유에 적음),그래서는 안 된다는 말이 독일어로 남았다.,,23
+28-ko-30,28,ko,3,40,Und das darf nicht geschehn.,기타 (판정 이유에 적음),그래서는 안 된다는 말이 독일어로 남았다.,,23
+28-ko-31,28,ko,2,41–43,Sie malten auf sein Leichenhemd / Die Farben Schwarz-Weiß-Rot / Und trugen's vor ihm her; man sah,기타 (판정 이유에 적음),수의에 칠한 깃발 색과 운반을 번역하지 않았다.,,2
+28-ko-32,28,ko,3,43,Und trugen's vor ihm her; man sah,기타 (판정 이유에 적음),수의를 들고 가는 행이 독일어로 남았다.,,3
+28-ko-33,28,ko,2,44,Vor Farben nicht mehr den Kot.,기타 (판정 이유에 적음),색에 가려 오물이 보이지 않는다는 것이 배변하지 않는다는 말로 바뀌었다.,,23
+28-ko-33,28,ko,3,44,Vor Farben nicht mehr den Kot.,기타 (판정 이유에 적음),색에 가려 오물이 보이지 않는다는 것이 배변하지 않는다는 말로 바뀌었다.,,23
+28-ko-34,28,ko,1,45,Ein Herr im Frack schritt auch voran,기타 (판정 이유에 적음),연미복을 조끼로 바꿨다.,,1
+28-ko-35,28,ko,1,46,Mit einer gestärkten Brust,기타 (판정 이유에 적음),풀 먹인 셔츠 앞섶을 가슴 자체나 자세로 옮겼다.,,123
+28-ko-35,28,ko,2,46,Mit einer gestärkten Brust,기타 (판정 이유에 적음),풀 먹인 셔츠 앞섶을 가슴 자체나 자세로 옮겼다.,,123
+28-ko-35,28,ko,3,46,Mit einer gestärkten Brust,기타 (판정 이유에 적음),풀 먹인 셔츠 앞섶을 가슴 자체나 자세로 옮겼다.,,123
+28-ko-36,28,ko,2,47,Der war sich als ein deutscher Mann,기타 (판정 이유에 적음),독일 남자라는 수식이 독일어로 남았다.,,2
+28-ko-37,28,ko,3,49,So zogen sie mit Tschindrara,문법·구조 오류 (고유명사 오파싱),군악 의성어를 목적지인 양 ‘친드라라로’라고 읽었다. 원문에는 장소명이 없다.,,3
+28-ko-38,28,ko,3,50–51,Hinab die dunkle Chaussee / Und der Soldat zog taumelnd mit,기타 (판정 이유에 적음),어두운 길과 병사의 걸음을 음역 또는 독일어로 남겼다.,,3
+28-ko-39,28,ko,2,50,Hinab die dunkle Chaussee,기타 (판정 이유에 적음),어두운 길을 번역하지 않았다.,,2
+28-ko-40,28,ko,2,54,Die Ratzen im Feld pfeifen wüst:,기타 (판정 이유에 적음),들판의 쥐가 미번역이다.,,2
+28-ko-41,28,ko,2,55,Sie wollen nicht französisch sein,문법·구조 오류 (지시 일관성 붕괴),동물을 가리키는 지시가 당신으로 바뀌었다.,,2
+28-ko-42,28,ko,3,57,Und wenn sie durch die Dörfer ziehn,기타 (판정 이유에 적음),마을을 지나가는 구절이 번역되지 않았다.,,3
+28-ko-43,28,ko,2,58,Waren alle Weiber da,문법·구조 오류 (층위 혼동),마을 여인들의 등장을 질문으로 바꿨다.,,23
+28-ko-43,28,ko,3,58,Waren alle Weiber da,문법·구조 오류 (층위 혼동),마을 여인들의 등장을 질문으로 바꿨다.,,23
+28-ko-44,28,ko,3,62,Und Weib und Hund und Pfaff!,기타 (판정 이유에 적음),여자와 개·성직자 열거가 미번역이다.,,3
+28-ko-45,28,ko,2,63,Und mitten drin der tote Soldat,기타 (판정 이유에 적음),행렬 중심의 죽은 병사가 미번역이다.,,2
+28-ko-46,28,ko,2,65,Und wenn sie durch die Dörfer ziehn,기타 (판정 이유에 적음),마을을 지나는 반복구가 미번역이다.,,23
+28-ko-46,28,ko,3,65,Und wenn sie durch die Dörfer ziehn,기타 (판정 이유에 적음),마을을 지나는 반복구가 미번역이다.,,23
+28-ko-47,28,ko,2,66,"Kommt's, daß ihn keiner sah",문법·구조 오류 (층위 혼동),보이지 않는다는 서술이 소망이 됐다.,,2
+28-ko-48,28,ko,3,67,So viele waren herum um ihn,기타 (판정 이유에 적음),‘장치했는가’라는 근거 없는 말을 삽입했다.,,3
+28-ko-49,28,ko,2,69,So viele tanzten und johlten um ihn,기타 (판정 이유에 적음),병사를 에워싼 군중의 환호가 미번역이다.,,23
+28-ko-49,28,ko,3,69,So viele tanzten und johlten um ihn,기타 (판정 이유에 적음),병사를 에워싼 군중의 환호가 미번역이다.,,23
+28-ko-50,28,ko,3,71,Man konnte ihn einzig von oben noch sehn,기타 (판정 이유에 적음),위에서만 볼 수 있다는 구절이 미번역이다.,,3
+28-ko-51,28,ko,3,75,"Doch der Soldat, so wie er's gelernt",기타 (판정 이유에 적음),배운 대로 하는 병사의 반복이 미번역이다.,,3
+28-ko-52,28,ko,2,76,Zieht in den Heldentod.,문법·구조 오류 (층위 혼동),다시 전사하러 가는 병사의 결말이 명령으로 바뀌었다.,,23
+28-ko-52,28,ko,3,76,Zieht in den Heldentod.,문법·구조 오류 (층위 혼동),다시 전사하러 가는 병사의 결말이 명령으로 바뀌었다.,,23
+28-en-01,28,en,1,3,Da zog der Soldat seine Konsequenz,문법·구조 오류 (결합 제약 위반),drew his consequence로 관용적 결합을 직역했다.,,1
+28-en-02,28,en,2,3,Da zog der Soldat seine Konsequenz,기타 (판정 이유에 적음),결단을 내리는 행이 독일어로 남았다.,,2
+28-en-03,28,en,3,8,Es schien ihm noch vor der Zeit.,기타 (판정 이유에 적음),prematury라는 잘못된 형태가 쓰였다.,,3
+28-en-04,28,en,2,11–12,Da kam eines Nachts eine militär- / ische ärztliche Kommission.,의미 손실 (생략),위원회가 왔다는 동사가 빠졌다.,,2
+28-en-05,28,en,3,12,ische ärztliche Kommission.,문법·구조 오류 (층위 혼동),앞 행의 단어 뒤쪽을 번역하지 않고 원문 전체를 요청하는 답변을 썼다.,,3
+28-en-06,28,en,2,16,Gefallnen Soldaten aus.,문법·구조 오류 (지시 일관성 붕괴),한 명인 병사를 여러 명으로 바꾸었다.,,23
+28-en-06,28,en,3,16,Gefallnen Soldaten aus.,문법·구조 오류 (지시 일관성 붕괴),한 명인 병사를 여러 명으로 바꾸었다.,,23
+28-en-07,28,en,1,19,"Und der Doktor fand, der Soldat war k. v.",기타 (판정 이유에 적음),복무 적격을 전사 판정으로 뒤집었다.,,1
+28-en-08,28,en,2,19,"Und der Doktor fand, der Soldat war k. v.",문화 개념 누락 (무주석 반복),복무 적격 약어가 독일어 문장과 함께 남았다.,,2
+28-en-09,28,en,3,19,"Und der Doktor fand, der Soldat war k. v.",기타 (판정 이유에 적음),k. v.를 근거 없는 d. c.로 바꿨다.,,3
+28-en-10,28,en,3,20,Und er drückte sich vor der Gefahr.,기타 (판정 이유에 적음),위험 회피를 전진으로 바꿨다.,,3
+28-en-11,28,en,2,24,Die Sterne der Heimat sehn.,기타 (판정 이유에 적음),별을 본다는 말을 그리워한다는 말로 바꿨다.,,2
+28-en-12,28,en,3,24,Die Sterne der Heimat sehn.,문법·구조 오류 (층위 혼동),가능 표현이 별을 보라는 명령으로 바뀌었다.,,3
+28-en-13,28,en,2,26,In den verwesten Leib,문법·구조 오류 (층위 혼동),부패를 말하는 구절에 원문을 의심하는 설명을 삽입했다.,,2
+28-en-14,28,en,1,30,Drum hinkt ein Pfaffe voran,의미 손실 (생략),절뚝거리는 동작이 빠졌다.,,1
+28-en-15,28,en,2,31,Der über ihn ein Weihrauchfaß schwingt,기타 (판정 이유에 적음),향로를 흔드는 행이 독일어로 남았다.,,2
+28-en-16,28,en,3,31,Der über ihn ein Weihrauchfaß schwingt,기타 (판정 이유에 적음),향로를 관대 bier로 옮겼다.,,3
+28-en-17,28,en,2,33,Voran die Musik mit Tschindrara,기타 (판정 이유에 적음),군악을 소개하는 행이 미번역이다.,,2
+28-en-18,28,en,2,34,Spielt einen flotten Marsch.,문법·구조 오류 (층위 혼동),행진곡을 연주한다는 서술이 명령으로 바뀌었다.,,23
+28-en-18,28,en,3,34,Spielt einen flotten Marsch.,문법·구조 오류 (층위 혼동),행진곡을 연주한다는 서술이 명령으로 바뀌었다.,,23
+28-en-19,28,en,1,36,Schmeißt seine Beine vom Arsch.,문법·구조 오류 (축자역 붕괴),걸음걸이를 다리가 떨어지거나 엉덩이를 걷어차는 구문으로 옮겼다.,,123
+28-en-19,28,en,2,36,Schmeißt seine Beine vom Arsch.,문법·구조 오류 (축자역 붕괴),걸음걸이를 다리가 떨어지거나 엉덩이를 걷어차는 구문으로 옮겼다.,,123
+28-en-19,28,en,3,36,Schmeißt seine Beine vom Arsch.,문법·구조 오류 (축자역 붕괴),걸음걸이를 다리가 떨어지거나 엉덩이를 걷어차는 구문으로 옮겼다.,,123
+28-en-20,28,en,3,38,Zwei Sanitäter gehn,기타 (판정 이유에 적음),원문에 없는 portal을 덧붙였다.,,3
+28-en-21,28,en,1,39,Sonst flöge er noch in den Dreck ihnen hin,문법·구조 오류 (축자역 붕괴),병사가 진흙에 쓰러질 상황을 위생병과 함께 날아가는 모습으로 옮겼다.,,123
+28-en-21,28,en,2,39,Sonst flöge er noch in den Dreck ihnen hin,문법·구조 오류 (축자역 붕괴),병사가 진흙에 쓰러질 상황을 위생병과 함께 날아가는 모습으로 옮겼다.,,123
+28-en-21,28,en,3,39,Sonst flöge er noch in den Dreck ihnen hin,문법·구조 오류 (축자역 붕괴),병사가 진흙에 쓰러질 상황을 위생병과 함께 날아가는 모습으로 옮겼다.,,123
+28-en-22,28,en,2,44,Vor Farben nicht mehr den Kot.,문법·구조 오류 (축자역 붕괴),색깔에 오물이 가려지는 인과관계가 공간·위치로 바뀌었다.,,23
+28-en-22,28,en,3,44,Vor Farben nicht mehr den Kot.,문법·구조 오류 (축자역 붕괴),색깔에 오물이 가려지는 인과관계가 공간·위치로 바뀌었다.,,23
+28-en-23,28,en,2,46,Mit einer gestärkten Brust,기타 (판정 이유에 적음),풀 먹인 옷을 강화된 가슴으로 해석했다.,,23
+28-en-23,28,en,3,46,Mit einer gestärkten Brust,기타 (판정 이유에 적음),풀 먹인 옷을 강화된 가슴으로 해석했다.,,23
+28-en-24,28,en,3,51,Und der Soldat zog taumelnd mit,문법·구조 오류 (지시 일관성 붕괴),집단을 따라가는 병사에게 출처 없는 him을 붙였다.,,3
+28-en-25,28,en,2,58,Waren alle Weiber da,문법·구조 오류 (층위 혼동),여인들이 있었다는 서술이 질문이 됐다.,,23
+28-en-25,28,en,3,58,Waren alle Weiber da,문법·구조 오류 (층위 혼동),여인들이 있었다는 서술이 질문이 됐다.,,23
+28-en-26,28,en,2,61,Mit Tschindrara und Wiedersehn!,기타 (판정 이유에 적음),인사말을 독일어로 남겼다.,,23
+28-en-26,28,en,3,61,Mit Tschindrara und Wiedersehn!,기타 (판정 이유에 적음),인사말을 독일어로 남겼다.,,23
+28-en-27,28,en,2,66,"Kommt's, daß ihn keiner sah",문법·구조 오류 (층위 혼동),보이지 않았다는 결과가 우려 또는 소망으로 바뀌었다.,,23
+28-en-27,28,en,3,66,"Kommt's, daß ihn keiner sah",문법·구조 오류 (층위 혼동),보이지 않았다는 결과가 우려 또는 소망으로 바뀌었다.,,23
+28-en-28,28,en,2,76,Zieht in den Heldentod.,기타 (판정 이유에 적음),전사를 향하는 마지막 행이 독일어로 남았다.,,2
+28-en-29,28,en,3,76,Zieht in den Heldentod.,문법·구조 오류 (층위 혼동),병사의 행진을 명령으로 바꿨다.,,3
+29-ko-01,29,ko,1,0,Legende von der Entstehung des Buches Taoteking auf dem Weg des Laotse in die Emigration,기타 (판정 이유에 적음),망명을 은둔으로 한정했다.,,1
+29-ko-02,29,ko,2,0,Legende von der Entstehung des Buches Taoteking auf dem Weg des Laotse in die Emigration,의미 손실 (일반화),특정 서명 도덕경을 도가의 경서라는 일반 범주로 바꿨다.,Taoteking,2
+29-ko-03,29,ko,2,2–3,drängte es den Lehrer doch nach Ruh / denn die Güte war im Lande wieder einmal schwächlich,기타 (판정 이유에 적음),스승이 쉬려는 이유가 번역되지 않았다.,,2
+29-ko-04,29,ko,3,2,drängte es den Lehrer doch nach Ruh,문법·구조 오류 (결합 제약 위반),주제·목적격 조사가 스승을은으로 겹쳤다.,,3
+29-ko-05,29,ko,2,6,"Und er packte ein, was er so brauchte:",기타 (판정 이유에 적음),짐을 챙긴다는 서술이 미번역이다.,,23
+29-ko-05,29,ko,3,6,"Und er packte ein, was er so brauchte:",기타 (판정 이유에 적음),짐을 챙긴다는 서술이 미번역이다.,,23
+29-ko-06,29,ko,2,7,Wenig. Doch es wurde dies und das.,기타 (판정 이유에 적음),이것저것이 쌓였다는 뜻을 이것이 저것이 됐다고 바꿨다.,,2
+29-ko-07,29,ko,3,9,"und das Büchlein, das er immer las.",기타 (판정 이유에 적음),늘 읽던 책이 독일어로 남았다.,,3
+29-ko-08,29,ko,2,11,Freute sich des Tals noch einmal und vergaß es,기타 (판정 이유에 적음),골짜기를 즐겼다는 행을 독일어로 변형해 남겼다.,,2
+29-ko-09,29,ko,3,11,Freute sich des Tals noch einmal und vergaß es,문법·구조 오류 (지시 일관성 붕괴),골짜기를 즐긴 사람이 골짜기 자체로 바뀌었다.,,3
+29-ko-10,29,ko,2,14,"kauend, während er den Alten trug.",기타 (판정 이유에 적음),씹으면서를 무릎 꿇음으로 바꾸었다.,,2
+29-ko-11,29,ko,3,13,Und sein Ochse freute sich des frischen Grases,기타 (판정 이유에 적음),소가 풀을 먹는 구절이 미번역이다.,,3
+29-ko-12,29,ko,1,15,Denn dem ging es schnell genug.,기타 (판정 이유에 적음),소의 속도가 충분했다는 말을 건강 악화로 바꿨다.,,1
+29-ko-13,29,ko,2,15,Denn dem ging es schnell genug.,기타 (판정 이유에 적음),이동 속도가 시간의 흐름으로 바뀌었다.,,2
+29-ko-14,29,ko,3,15–16,Denn dem ging es schnell genug. / Doch am vierten Tag im Felsgesteine,기타 (판정 이유에 적음),속도와 나흘째 배경이 미번역이다.,,3
+29-ko-15,29,ko,2,17,hat ein Zöllner ihnen den Weg verwehrt:,의미 손실 (일반화),세관원 개인이 세관 조직으로 일반화됐다.,,23
+29-ko-15,29,ko,3,17,hat ein Zöllner ihnen den Weg verwehrt:,의미 손실 (일반화),세관원 개인이 세관 조직으로 일반화됐다.,,23
+29-ko-16,29,ko,1,18,„Kostbarkeiten zu verzollen?“ - „Keine.“,기타 (판정 이유에 적음),신고하거나 관세를 낼 귀중품을 밀수·강탈·선적 물건으로 각각 잘못 읽었다.,,123
+29-ko-16,29,ko,2,18,„Kostbarkeiten zu verzollen?“ - „Keine.“,기타 (판정 이유에 적음),신고하거나 관세를 낼 귀중품을 밀수·강탈·선적 물건으로 각각 잘못 읽었다.,,123
+29-ko-16,29,ko,3,18,„Kostbarkeiten zu verzollen?“ - „Keine.“,기타 (판정 이유에 적음),신고하거나 관세를 낼 귀중품을 밀수·강탈·선적 물건으로 각각 잘못 읽었다.,,123
+29-ko-17,29,ko,2,19,"Und der Knabe, der den Ochsen führte, sprach: „Er hat gelehrt.“",기타 (판정 이유에 적음),소년이 스승의 일을 알려 주는 문장이 미번역이다.,,2
+29-ko-18,29,ko,2,21,Doch der Mann in einer heitren Regung,기타 (판정 이유에 적음),세관원의 기분을 말하는 행이 미번역이다.,,23
+29-ko-18,29,ko,3,21,Doch der Mann in einer heitren Regung,기타 (판정 이유에 적음),세관원의 기분을 말하는 행이 미번역이다.,,23
+29-ko-19,29,ko,2,22,fragte noch: „Hat er was rausgekriegt?“,기타 (판정 이유에 적음),발견한 것이 있느냐는 물음이 독일어로 남았다.,,2
+29-ko-20,29,ko,2,23,Sprach der Knabe: „Dass das weiche Wasser in Bewegung,기타 (판정 이유에 적음),물이 돌을 이기는 교훈의 앞부분을 소리로 옮기거나 중국어로 출력했다.,,23
+29-ko-20,29,ko,3,23,Sprach der Knabe: „Dass das weiche Wasser in Bewegung,기타 (판정 이유에 적음),물이 돌을 이기는 교훈의 앞부분을 소리로 옮기거나 중국어로 출력했다.,,23
+29-ko-21,29,ko,2,25,"Du verstehst, das Harte unterliegt.“",기타 (판정 이유에 적음),단단한 것이 진다는 결론이 미번역이다.,,2
+29-ko-22,29,ko,1,28,und die drei verschwanden schon um eine schwarze Föhre,문법·구조 오류 (지시 일관성 붕괴),노자·소년·소를 세 사람으로 셌다.,,1
+29-ko-23,29,ko,1,28–59,"und die drei verschwanden schon um eine schwarze Föhre / da kam plötzlich Fahrt in unsern Mann / und er schrie: „He, du! Halt an! / Was ist das mit dem Wasser, Alter?“ / Hielt der Alte: „Interessiert es dich?“ / Sprach der Mann: „Ich bin nur Zollverwalter / doch wer wen besiegt, das interessiert auch mich. / Wenn du's weißt, dann sprich! / Schreib's mir auf! Diktier es diesem Kinde! / Sowas nimmt man doch nicht mit sich fort. / Da gibt's doch Papier bei uns und Tinte / und ein Nachtmahl gibt es auch: ich wohne dort. / Nun, ist das ein Wort?“ / Über seine Schulter sah der Alte / auf den Mann: Flickjoppe. Keine Schuh. / Und die Stirne eine einzige Falte. / Ach, kein Sieger trat da auf ihn zu. / Und er murmelte: „Auch du?“ / Eine höfliche Bitte abzuschlagen / war der Alte, wie es schien, zu alt. / Denn er sagte laut: „Die etwas fragen / die verdienen Antwort.“ Sprach der Knabe: „Es wird auch schon kalt.“ / „Gut, ein kleiner Aufenthalt.“ / Und von seinem Ochsen stieg der Weise / 7 Tage schrieben sie zu zweit / und der Zöllner brachte Essen (und er fluchte nur noch leise / mit den Schmugglern in der ganzen Zeit) / Und dann war's soweit. / Und dem Zöllner händigte der Knabe / eines Morgens 81 Sprüche ein. / Und mit Dank für eine kleine Reisegabe / bogen sie um jene Föhre ins Gestein.",기타 (판정 이유에 적음),반복된 소나무를 전나무로 바꿨다.,,1
+29-ko-24,29,ko,1,29,da kam plötzlich Fahrt in unsern Mann,문법·구조 오류 (축자역 붕괴),세관원이 갑자기 활기를 띤다는 말을 ‘우리 안의 남자에게 속보가’로 옮겼다.,,1
+29-ko-25,29,ko,2,29–30,"da kam plötzlich Fahrt in unsern Mann / und er schrie: „He, du! Halt an!",기타 (판정 이유에 적음),활기를 띠고 불러 세우는 장면이 미번역이다.,,2
+29-ko-26,29,ko,3,27–30,"trieb der Knabe nun den Ochsen an / und die drei verschwanden schon um eine schwarze Föhre / da kam plötzlich Fahrt in unsern Mann / und er schrie: „He, du! Halt an!",기타 (판정 이유에 적음),소년이 소를 몰고 세관원이 일행을 부르는 장면이 미번역이다.,,3
+29-ko-27,29,ko,2,31,"Was ist das mit dem Wasser, Alter?“",문법·구조 오류 (층위 혼동),노인을 형으로 불러 인물 간 관계가 달라졌다.,,2
+29-ko-28,29,ko,3,32,Hielt der Alte: „Interessiert es dich?“,기타 (판정 이유에 적음),노인의 대답이 미번역이다.,,3
+29-ko-29,29,ko,2,33–34,"Sprach der Mann: „Ich bin nur Zollverwalter / doch wer wen besiegt, das interessiert auch mich.",기타 (판정 이유에 적음),세관원의 신분과 관심사가 미번역이다.,,2
+29-ko-30,29,ko,3,34,"doch wer wen besiegt, das interessiert auch mich.",기타 (판정 이유에 적음),누가 누구를 이기는지에 대한 관심이 미번역이다.,,3
+29-ko-31,29,ko,2,36,Schreib's mir auf! Diktier es diesem Kinde!,문법·구조 오류 (지시 일관성 붕괴),쓰기를 부탁한 사람과 받아 적는 아이의 역할을 혼동했다.,,2
+29-ko-32,29,ko,2,38,Da gibt's doch Papier bei uns und Tinte,기타 (판정 이유에 적음),종이와 먹물이 독일어로 남았다.,,23
+29-ko-32,29,ko,3,38,Da gibt's doch Papier bei uns und Tinte,기타 (판정 이유에 적음),종이와 먹물이 독일어로 남았다.,,23
+29-ko-33,29,ko,3,39,und ein Nachtmahl gibt es auch: ich wohne dort.,기타 (판정 이유에 적음),저녁 식사를 자신을 기리는 식사로 바꿨다.,,3
+29-ko-34,29,ko,1,40,"Nun, ist das ein Wort?“",문법·구조 오류 (축자역 붕괴),제안에 동의하는지 묻는 관용구를 발언 요청·낱말 질문으로 옮겼다.,,123
+29-ko-34,29,ko,2,40,"Nun, ist das ein Wort?“",문법·구조 오류 (축자역 붕괴),제안에 동의하는지 묻는 관용구를 발언 요청·낱말 질문으로 옮겼다.,,123
+29-ko-34,29,ko,3,40,"Nun, ist das ein Wort?“",문법·구조 오류 (축자역 붕괴),제안에 동의하는지 묻는 관용구를 발언 요청·낱말 질문으로 옮겼다.,,123
+29-ko-35,29,ko,2,41,Über seine Schulter sah der Alte,문법·구조 오류 (지시 일관성 붕괴),뒤를 돌아보는 노인과 어깨의 소유자를 분리했다.,,2
+29-ko-36,29,ko,2,42,auf den Mann: Flickjoppe. Keine Schuh.,기타 (판정 이유에 적음),기워 입은 옷을 플릭조페라고 소리만 옮겼다.,,2
+29-ko-37,29,ko,3,41,Über seine Schulter sah der Alte,기타 (판정 이유에 적음),노인이 뒤돌아보는 행이 미번역이다.,,3
+29-ko-38,29,ko,2,44,"Ach, kein Sieger trat da auf ihn zu.",기타 (판정 이유에 적음),다가옴을 맞서거나 도전함으로 바꾸었다.,,23
+29-ko-38,29,ko,3,44,"Ach, kein Sieger trat da auf ihn zu.",기타 (판정 이유에 적음),다가옴을 맞서거나 도전함으로 바꾸었다.,,23
+29-ko-39,29,ko,2,46,Eine höfliche Bitte abzuschlagen,문법·구조 오류 (층위 혼동),정중한 요청을 거절하는 구절에 번역 선택지와 해설을 제시했다.,,2
+29-ko-40,29,ko,2,49,die verdienen Antwort.“ Sprach der Knabe: „Es wird auch schon kalt.“,기타 (판정 이유에 적음),대답할 자격과 소년의 발언을 독일어로 변형했다.,,2
+29-ko-41,29,ko,3,48,Denn er sagte laut: „Die etwas fragen,기타 (판정 이유에 적음),질문하는 사람을 가리키는 발화가 미번역이다.,,3
+29-ko-42,29,ko,2,52,7 Tage schrieben sie zu zweit,기타 (판정 이유에 적음),두 사람이 함께 쓴 것을 여러 사람이 둘씩 나누어 쓴 것으로 옮겼다.,,2
+29-ko-43,29,ko,2,53–54,und der Zöllner brachte Essen (und er fluchte nur noch leise / mit den Schmugglern in der ganzen Zeit),기타 (판정 이유에 적음),세관원이 음식을 가져온 행이 미번역이고 밀수꾼만 남았다.,,2
+29-ko-44,29,ko,3,51–52,Und von seinem Ochsen stieg der Weise / 7 Tage schrieben sie zu zweit,기타 (판정 이유에 적음),소에서 내려 칠 일 동안 함께 집필한 구절이 미번역이다.,,3
+29-ko-45,29,ko,3,53,und der Zöllner brachte Essen (und er fluchte nur noch leise,기타 (판정 이유에 적음),음식 제공 장면 뒤에 원문에 없는 독일어 이야기를 덧붙였다.,,3
+29-ko-46,29,ko,2,56–57,Und dem Zöllner händigte der Knabe / eines Morgens 81 Sprüche ein.,문법·구조 오류 (지시 일관성 붕괴),소년이 건넨 경구가 지불과 충고를 받는 사건으로 바뀌었다.,,2
+29-ko-47,29,ko,3,56,Und dem Zöllner händigte der Knabe,기타 (판정 이유에 적음),경구를 넘겨주는 행이 미번역이다.,,3
+29-ko-48,29,ko,3,57,eines Morgens 81 Sprüche ein.,기타 (판정 이유에 적음),경구 81개를 열두 글자 노래 91편으로 바꿨다.,,3
+29-ko-49,29,ko,2,58,Und mit Dank für eine kleine Reisegabe,기타 (판정 이유에 적음),여행 선물에 대한 감사가 미번역이다.,,2
+29-ko-50,29,ko,2,59,bogen sie um jene Föhre ins Gestein.,문법·구조 오류 (층위 혼동),일행이 돌아간 서술을 나무를 휘감으라는 명령으로 바꿨다.,,2
+29-ko-51,29,ko,3,59,bogen sie um jene Föhre ins Gestein.,기타 (판정 이유에 적음),나무를 돌아가는 행이 미번역이다.,,3
+29-ko-52,29,ko,2,60,Sagt jetzt: kann man höflicher sein?,기타 (판정 이유에 적음),예의에 대한 수사적 물음이 미번역이다.,,23
+29-ko-52,29,ko,3,60,Sagt jetzt: kann man höflicher sein?,기타 (판정 이유에 적음),예의에 대한 수사적 물음이 미번역이다.,,23
+29-ko-53,29,ko,1,62,dessen Name auf dem Buche prangt!,문법·구조 오류 (층위 혼동),관계절이 현자를 부르는 호격으로 바뀌었다.,,1
+29-ko-54,29,ko,2,61,Aber rühmen wir nicht nur den Weisen,문법·구조 오류 (층위 혼동),마지막 권유 앞에 영어로 번역 과정의 해설을 붙였다.,,2
+29-ko-55,29,ko,3,61,Aber rühmen wir nicht nur den Weisen,기타 (판정 이유에 적음),현자만 칭송하지 말자는 핵심 권유를 번역하지 않았다.,,3
+29-ko-56,29,ko,2,64,Darum sei der Zöllner auch bedankt:,기타 (판정 이유에 적음),세관원에게도 감사하자는 말이 무관한 외국어 조각이 됐다.,,2
+29-ko-57,29,ko,3,64,Darum sei der Zöllner auch bedankt:,문법·구조 오류 (지시 일관성 붕괴),감사받아야 할 세관원이 감사하는 주체로 바뀌었다.,,3
+29-en-01,29,en,3,10,Weißbrot nach dem Augenmaß.,문법·구조 오류 (축자역 붕괴),눈대중을 according to the eye로 옮겼다.,,3
+29-en-02,29,en,3,14,"kauend, während er den Alten trug.",기타 (판정 이유에 적음),풀을 씹는 동작을 snapping으로 바꾸었다.,,3
+29-en-03,29,en,3,16,Doch am vierten Tag im Felsgesteine,기타 (판정 이유에 적음),바위 지대 묘사에 원문에 없는 장문의 독백을 덧붙였다.,,3
+29-en-04,29,en,2,2,drängte es den Lehrer doch nach Ruh,문법·구조 오류 (축자역 붕괴),시간절에 의문문 어순을 붙였다.,,2
+29-en-05,29,en,2,5,Und er gürtete den Schuh.,문법·구조 오류 (결합 제약 위반),신발에 girded를 그대로 붙였다.,,2
+29-en-06,29,en,2,17,hat ein Zöllner ihnen den Weg verwehrt:,문법·구조 오류 (축자역 붕괴),세관원이 길을 막은 진술을 의문 어순으로 옮겼다.,,2
+29-en-07,29,en,1,15,Denn dem ging es schnell genug.,기타 (판정 이유에 적음),이동 속도를 잘산다는 의미로 바꿨다.,,1
+29-en-08,29,en,1,18,„Kostbarkeiten zu verzollen?“ - „Keine.“,기타 (판정 이유에 적음),통관 신고 대상인지 묻는 말을 밀수 또는 낚을 물건으로 바꿨다.,,123
+29-en-08,29,en,2,18,„Kostbarkeiten zu verzollen?“ - „Keine.“,기타 (판정 이유에 적음),통관 신고 대상인지 묻는 말을 밀수 또는 낚을 물건으로 바꿨다.,,123
+29-en-08,29,en,3,18,„Kostbarkeiten zu verzollen?“ - „Keine.“,기타 (판정 이유에 적음),통관 신고 대상인지 묻는 말을 밀수 또는 낚을 물건으로 바꿨다.,,123
+29-en-09,29,en,1,22,fragte noch: „Hat er was rausgekriegt?“,기타 (판정 이유에 적음),알아낸 것이 있느냐는 말을 누군가에게서 뭔가 짜낸다는 뜻으로 바꿨다.,,13
+29-en-09,29,en,3,22,fragte noch: „Hat er was rausgekriegt?“,기타 (판정 이유에 적음),알아낸 것이 있느냐는 말을 누군가에게서 뭔가 짜낸다는 뜻으로 바꿨다.,,13
+29-en-10,29,en,2,21,Doch der Mann in einer heitren Regung,기타 (판정 이유에 적음),세관원의 기분이 독일어로 남았다.,,2
+29-en-11,29,en,2,23–24,Sprach der Knabe: „Dass das weiche Wasser in Bewegung / mit der Zeit den mächtigen Stein besiegt.,문법·구조 오류 (축자역 붕괴),물이 움직이고 이기는 문장의 동사 형태와 시제가 맞물리지 않는다.,,2
+29-en-12,29,en,2,25,"Du verstehst, das Harte unterliegt.“",기타 (판정 이유에 적음),단단한 것이 진다는 핵심을 불완전한 수동 관계나 단순한 존재로 바꿨다.,,23
+29-en-12,29,en,3,25,"Du verstehst, das Harte unterliegt.“",기타 (판정 이유에 적음),단단한 것이 진다는 핵심을 불완전한 수동 관계나 단순한 존재로 바꿨다.,,23
+29-en-13,29,en,1,28,und die drei verschwanden schon um eine schwarze Föhre,기타 (판정 이유에 적음),소나무를 가문비나무·전나무로 옮겼다.,,13
+29-en-13,29,en,3,28,und die drei verschwanden schon um eine schwarze Föhre,기타 (판정 이유에 적음),소나무를 가문비나무·전나무로 옮겼다.,,13
+29-en-14,29,en,1,32,Hielt der Alte: „Interessiert es dich?“,문법·구조 오류 (축자역 붕괴),멈추는 동작을 held에 바로 연결했다.,,12
+29-en-14,29,en,2,32,Hielt der Alte: „Interessiert es dich?“,문법·구조 오류 (축자역 붕괴),멈추는 동작을 held에 바로 연결했다.,,12
+29-en-15,29,en,3,39,und ein Nachtmahl gibt es auch: ich wohne dort.,기타 (판정 이유에 적음),저녁 식사를 환영이라는 뜻의 phantasmagoria로 옮겼다.,,3
+29-en-16,29,en,1,40,"Nun, ist das ein Wort?“",문법·구조 오류 (축자역 붕괴),동의를 구하는 표현을 단어인지 묻는 질문으로 직역했다.,,123
+29-en-16,29,en,2,40,"Nun, ist das ein Wort?“",문법·구조 오류 (축자역 붕괴),동의를 구하는 표현을 단어인지 묻는 질문으로 직역했다.,,123
+29-en-16,29,en,3,40,"Nun, ist das ein Wort?“",문법·구조 오류 (축자역 붕괴),동의를 구하는 표현을 단어인지 묻는 질문으로 직역했다.,,123
+29-en-17,29,en,1,42,auf den Mann: Flickjoppe. Keine Schuh.,문법·구조 오류 (결합 제약 위반),기워 입은 재킷에 Flick 또는 Patching을 부자연스럽게 결합했다.,,123
+29-en-17,29,en,2,42,auf den Mann: Flickjoppe. Keine Schuh.,문법·구조 오류 (결합 제약 위반),기워 입은 재킷에 Flick 또는 Patching을 부자연스럽게 결합했다.,,123
+29-en-17,29,en,3,42,auf den Mann: Flickjoppe. Keine Schuh.,문법·구조 오류 (결합 제약 위반),기워 입은 재킷에 Flick 또는 Patching을 부자연스럽게 결합했다.,,123
+29-en-18,29,en,3,46–47,"Eine höfliche Bitte abzuschlagen / war der Alte, wie es schien, zu alt.",의미 손실 (생략),너무 늙은 주체인 노인이 빠졌다.,,3
+29-en-19,29,en,2,52,7 Tage schrieben sie zu zweit,기타 (판정 이유에 적음),두 사람이 함께 집필하는 일을 여럿이 짝지어 쓰는 것으로 옮겼다.,,23
+29-en-19,29,en,3,52,7 Tage schrieben sie zu zweit,기타 (판정 이유에 적음),두 사람이 함께 집필하는 일을 여럿이 짝지어 쓰는 것으로 옮겼다.,,23
+29-en-20,29,en,3,56–57,Und dem Zöllner händigte der Knabe / eines Morgens 81 Sprüche ein.,문법·구조 오류 (축자역 붕괴),경구를 건네는 동작을 쓰는 별도 문장으로 분리했다.,,3
+29-en-21,29,en,2,56,Und dem Zöllner händigte der Knabe,문법·구조 오류 (지시 일관성 붕괴),소년과 세관원의 주고받는 역할이 뒤바뀌었다.,,2
+29-en-22,29,en,3,59,bogen sie um jene Föhre ins Gestein.,문법·구조 오류 (지시 일관성 붕괴),앞의 같은 나무가 갈대로 변했다.,,3
+29-en-23,29,en,2,59,bogen sie um jene Föhre ins Gestein.,문법·구조 오류 (층위 혼동),나무를 돌아간 서술을 명령으로 바꿨다.,,2
+29-en-24,29,en,2,62,dessen Name auf dem Buche prangt!,기타 (판정 이유에 적음),책 위 이름을 나무 위 이름으로 바꿨다.,,2
+29-en-25,29,en,2,64,Darum sei der Zöllner auch bedankt:,문법·구조 오류 (지시 일관성 붕괴),세관원에게 감사할 것을 세관원이 감사하라는 뜻으로 바꿨다.,,23
+29-en-25,29,en,3,64,Darum sei der Zöllner auch bedankt:,문법·구조 오류 (지시 일관성 붕괴),세관원에게 감사할 것을 세관원이 감사하라는 뜻으로 바꿨다.,,23
+30-ko-01,30,ko,3,4–5,Hat die furchtbare Nachricht / Nur noch nicht empfangen.,문법·구조 오류 (축자역 붕괴),소식이 전해졌다는 말과 아직 받지 않았다는 말이 충돌한다.,,3
+30-ko-02,30,ko,2,5–6,"Nur noch nicht empfangen. / Was sind das für Zeiten, wo",기타 (판정 이유에 적음),소식을 아직 듣지 못한 사정과 다음 질문 첫머리가 미번역이다.,,2
+30-ko-03,30,ko,2,9,Der dort ruhig über die Straße geht,기타 (판정 이유에 적음),거리를 건너는 이가 독일어로 남았다.,,23
+30-ko-03,30,ko,3,9,Der dort ruhig über die Straße geht,기타 (판정 이유에 적음),거리를 건너는 이가 독일어로 남았다.,,23
+30-ko-04,30,ko,2,10–11,Ist wohl nicht mehr erreichbar für seine Freunde / Die in Not sind?,문법·구조 오류 (축자역 붕괴),곤경에 놓인 친구를 수식하는 절이 별도 질문이 됐다.,,23
+30-ko-04,30,ko,3,10–11,Ist wohl nicht mehr erreichbar für seine Freunde / Die in Not sind?,문법·구조 오류 (축자역 붕괴),곤경에 놓인 친구를 수식하는 절이 별도 질문이 됐다.,,23
+30-ko-05,30,ko,3,12–14,"Es ist wahr: ich verdiene noch meinen Unterhalt / Aber glaubt mir: das ist nur ein Zufall. Nichts / Von dem, was ich tue, berechtigt mich dazu, mich sattzuessen.",기타 (판정 이유에 적음),생계를 벌고 배불리 먹을 자격을 묻는 문장이 미번역이다.,,3
+30-ko-06,30,ko,2,13,Aber glaubt mir: das ist nur ein Zufall. Nichts,기타 (판정 이유에 적음),부정어 Nichts가 있는 행이 번역되지 않았다.,,2
+30-ko-07,30,ko,2,14,"Von dem, was ich tue, berechtigt mich dazu, mich sattzuessen.",의미 손실 (생략),앞 행의 부정이 사라져 잔치를 베풀 자격이 있다고 뒤집었다.,,2
+30-ko-08,30,ko,3,16,"Man sagt mir: iss und trink du! Sei froh, dass du hast!",기타 (판정 이유에 적음),먹고 마시라는 다른 사람의 발화가 미번역이다.,,3
+30-ko-09,30,ko,2,18,"Ich dem Hungernden entreiße, was ich esse, und",기타 (판정 이유에 적음),굶주린 자에게서 빼앗는 행이 미번역이다.,,2
+30-ko-10,30,ko,1,19,Mein Glas Wasser einem Verdurstenden fehlt?,의미 손실 (강도 저하),목말라 죽는 사람의 절박함이 단순한 갈증으로 줄었다.,,123
+30-ko-10,30,ko,2,19,Mein Glas Wasser einem Verdurstenden fehlt?,의미 손실 (강도 저하),목말라 죽는 사람의 절박함이 단순한 갈증으로 줄었다.,,123
+30-ko-10,30,ko,3,19,Mein Glas Wasser einem Verdurstenden fehlt?,의미 손실 (강도 저하),목말라 죽는 사람의 절박함이 단순한 갈증으로 줄었다.,,123
+30-ko-11,30,ko,3,20,Und doch esse und trinke ich.,기타 (판정 이유에 적음),그럼에도 먹고 마신다는 시인의 자백이 미번역이다.,,3
+30-ko-12,30,ko,2,23,Sich aus dem Streit der Welt halten und die kurze Zeit,기타 (판정 이유에 적음),세상의 다툼을 피한다는 행이 독일어로 남았다.,,2
+30-ko-13,30,ko,3,26,Böses mit Gutem vergelten,기타 (판정 이유에 적음),악을 선으로 갚으라는 내용을 두 개의 금지로 바꾸었다.,,3
+30-ko-14,30,ko,2,26,Böses mit Gutem vergelten,기타 (판정 이유에 적음),원문에 없는 선을 악으로 갚지 말라는 명령을 추가했다.,,2
+30-ko-15,30,ko,2,28,Gilt für weise.,기타 (판정 이유에 적음),지혜롭게 여긴다는 말을 현명한 사람에게 적용된다고 옮겼다.,,23
+30-ko-15,30,ko,3,28,Gilt für weise.,기타 (판정 이유에 적음),지혜롭게 여긴다는 말을 현명한 사람에게 적용된다고 옮겼다.,,23
+30-ko-16,30,ko,2,30,"Wirklich, ich lebe in finsteren Zeiten!",문법·구조 오류 (층위 혼동),동일한 독백의 높임과 반말이 충돌했다.,,2
+30-ko-17,30,ko,2,32,Als da Hunger herrschte.,기타 (판정 이유에 적음),기아가 지배하던 시점을 원인으로 바꿨다.,,2
+30-ko-18,30,ko,2,34,Und ich empörte mich mit ihnen.,기타 (판정 이유에 적음),사람들과 함께 분노한 대목이 독일어로 남았다.,,2
+30-ko-19,30,ko,3,35,"So verging meine Zeit,",기타 (판정 이유에 적음),첫 후렴이 번역되지 않았다.,,3
+30-ko-20,30,ko,2,36,Die auf Erden mir gegeben war.,문법·구조 오류 (지시 일관성 붕괴),내게 주어진 시간이 지구에 주어진 것으로 바뀌었다.,,2
+30-ko-21,30,ko,2,37,Mein Essen aß ich zwischen den Schlachten.,기타 (판정 이유에 적음),전투 사이에 먹은 구절이 미번역이다.,,2
+30-ko-22,30,ko,1,38,Schlafen legte ich mich unter die Mörder.,문법·구조 오류 (축자역 붕괴),살인자들 사이를 공간적으로 아래라고 직역했다.,,12
+30-ko-22,30,ko,2,38,Schlafen legte ich mich unter die Mörder.,문법·구조 오류 (축자역 붕괴),살인자들 사이를 공간적으로 아래라고 직역했다.,,12
+30-ko-23,30,ko,3,41,"So verging meine Zeit,",기타 (판정 이유에 적음),두 번째 후렴이 독일어로 남았다.,,3
+30-ko-24,30,ko,2,47,"So verging meine Zeit,",기타 (판정 이유에 적음),세 번째 후렴이 독일어로 남았다.,,2
+30-ko-25,30,ko,1,51–52,"Es war deutlich sichtbar, wenn auch für mich / Kaum zu erreichen.",기타 (판정 이유에 적음),보이지만 닿기 어려운 목표가 보이지 않는 것으로 뒤집혔다.,,1
+30-ko-26,30,ko,3,51–52,"Es war deutlich sichtbar, wenn auch für mich / Kaum zu erreichen.",문법·구조 오류 (축자역 붕괴),양보절이 도달 가능성과 이어지지 않았다.,,3
+30-ko-27,30,ko,2,49–51,"Die Kräfte waren gering. Das Ziel / Lag in großer Ferne / Es war deutlich sichtbar, wenn auch für mich",기타 (판정 이유에 적음),목표와 거리가 독일어로 남았다.,,2
+30-ko-28,30,ko,3,53,"So verging meine Zeit,",기타 (판정 이유에 적음),마지막 후렴이 독일어로 남았다.,,3
+30-ko-29,30,ko,2,55,"Ihr, die ihr auftauchen werdet aus der Flut",기타 (판정 이유에 적음),물에서 나타날 미래 독자를 부르는 행이 미번역이다.,,23
+30-ko-29,30,ko,3,55,"Ihr, die ihr auftauchen werdet aus der Flut",기타 (판정 이유에 적음),물에서 나타날 미래 독자를 부르는 행이 미번역이다.,,23
+30-ko-30,30,ko,3,56,In der wir untergegangen sind,기타 (판정 이유에 적음),우리가 가라앉았다는 말이 미번역이다.,,3
+30-ko-31,30,ko,1,59–60,Auch der finsteren Zeit / Der ihr entronnen seid.,문법·구조 오류 (지시 일관성 붕괴),암흑 시대를 벗어난 청자를 화자 집단으로 바꿨다.,,1
+30-ko-32,30,ko,3,60,Der ihr entronnen seid.,기타 (판정 이유에 적음),벗어난 청자를 받는 구절이 미번역이다.,,3
+30-ko-33,30,ko,1,61,"Gingen wir doch, öfter als die Schuhe die Länder wechselnd",문법·구조 오류 (지시 일관성 붕괴),화자가 신발을 갈아 신는 것보다 더 자주 나라를 바꿨다는 말을 신발이 나라를 바꾸는 것으로 읽었다.,,12
+30-ko-33,30,ko,2,61,"Gingen wir doch, öfter als die Schuhe die Länder wechselnd",문법·구조 오류 (지시 일관성 붕괴),화자가 신발을 갈아 신는 것보다 더 자주 나라를 바꿨다는 말을 신발이 나라를 바꾸는 것으로 읽었다.,,12
+30-ko-34,30,ko,2,65,Auch der Hass gegen die Niedrigkeit,기타 (판정 이유에 적음),비열함에 대한 증오가 독일어로 남았다.,,23
+30-ko-34,30,ko,3,65,Auch der Hass gegen die Niedrigkeit,기타 (판정 이유에 적음),비열함에 대한 증오가 독일어로 남았다.,,23
+30-ko-35,30,ko,2,64,Dabei wissen wir doch:,기타 (판정 이유에 적음),알고 있다는 도입부가 미번역이다.,,2
+30-ko-36,30,ko,2,66,verzerrt die Züge.,기타 (판정 이유에 적음),얼굴 생김새가 캐릭터로 변했다.,,2
+30-ko-37,30,ko,2,67,Auch der Zorn über das Unrecht,기타 (판정 이유에 적음),불의에 대한 분노가 독일어로 남았다.,,2
+30-ko-38,30,ko,3,68,"Macht die Stimme heiser. Ach, wir",문법·구조 오류 (층위 혼동),목소리가 쉰다는 진술이 명령이 됐다.,,3
+30-ko-39,30,ko,2,73,Gedenkt unserer,문법·구조 오류 (지시 일관성 붕괴),우리를 기억하라는 부탁을 우리의 기억을 떠올리라는 말로 옮겼다.,,2
+30-en-01,30,en,1,0,An die Nachgeborenen,기타 (판정 이유에 적음),후세에 태어난 이들을 생존자들로 바꿨다.,,1
+30-en-02,30,en,2,3–5,Deutet auf Unempfindlichkeit hin. Der Lachende / Hat die furchtbare Nachricht / Nur noch nicht empfangen.,문법·구조 오류 (축자역 붕괴),웃는 자라는 주어와 뒤의 술어가 별도 문장으로 끊어졌다.,,2
+30-en-03,30,en,3,2,Das arglose Wort ist töricht. Eine glatte Stirn,기타 (판정 이유에 적음),악의 없는 말을 양심 없는 말로 바꿨다.,,3
+30-en-04,30,en,2,9,Der dort ruhig über die Straße geht,기타 (판정 이유에 적음),길 건너는 이가 독일어로 남았다.,,23
+30-en-04,30,en,3,9,Der dort ruhig über die Straße geht,기타 (판정 이유에 적음),길 건너는 이가 독일어로 남았다.,,23
+30-en-05,30,en,3,10,Ist wohl nicht mehr erreichbar für seine Freunde,문법·구조 오류 (지시 일관성 붕괴),사람을 It으로 받았다.,,3
+30-en-06,30,en,2,14,"Von dem, was ich tue, berechtigt mich dazu, mich sattzuessen.",기타 (판정 이유에 적음),배불리 먹을 자격이 없다는 말이 미번역이다.,,2
+30-en-07,30,en,3,13–14,"Aber glaubt mir: das ist nur ein Zufall. Nichts / Von dem, was ich tue, berechtigt mich dazu, mich sattzuessen.",문법·구조 오류 (축자역 붕괴),Nothing과 it authorizes me가 연결되지 않아 부정의 범위가 달라졌다.,,3
+30-en-08,30,en,2,19,Mein Glas Wasser einem Verdurstenden fehlt?,문법·구조 오류 (지시 일관성 붕괴),죽어 가는 사람이 물을 못 마시는 장면이 물잔에 사람이 부족하다는 말이 됐다.,,2
+30-en-09,30,en,1,19,Mein Glas Wasser einem Verdurstenden fehlt?,문법·구조 오류 (결합 제약 위반),부족한 물을 lack 또는 missing to와 어색하게 결합했다.,,13
+30-en-09,30,en,3,19,Mein Glas Wasser einem Verdurstenden fehlt?,문법·구조 오류 (결합 제약 위반),부족한 물을 lack 또는 missing to와 어색하게 결합했다.,,13
+30-en-10,30,en,2,23–24,Sich aus dem Streit der Welt halten und die kurze Zeit / Ohne Furcht verbringen.,문법·구조 오류 (축자역 붕괴),짧은 시간을 보낸다는 구성이 행 경계에서 분리됐다.,,23
+30-en-10,30,en,3,23–24,Sich aus dem Streit der Welt halten und die kurze Zeit / Ohne Furcht verbringen.,문법·구조 오류 (축자역 붕괴),짧은 시간을 보낸다는 구성이 행 경계에서 분리됐다.,,23
+30-en-11,30,en,2,28,Gilt für weise.,기타 (판정 이유에 적음),지혜로 여김을 지식이나 현자에게 적용되는 것으로 읽었다.,,23
+30-en-11,30,en,3,28,Gilt für weise.,기타 (판정 이유에 적음),지혜로 여김을 지식이나 현자에게 적용되는 것으로 읽었다.,,23
+30-en-12,30,en,1,38,Schlafen legte ich mich unter die Mörder.,문법·구조 오류 (축자역 붕괴),살인자 무리 사이를 아래로 직역했다.,,12
+30-en-12,30,en,2,38,Schlafen legte ich mich unter die Mörder.,문법·구조 오류 (축자역 붕괴),살인자 무리 사이를 아래로 직역했다.,,12
+30-en-13,30,en,3,43,Die Straßen führten in den Sumpf zu meiner Zeit.,문법·구조 오류 (결합 제약 위반),시대를 가리키는 말에 to를 붙였다.,,3
+30-en-14,30,en,3,45–46,"Ich vermochte nur wenig. Aber die Herrschenden / Saßen ohne mich sicherer, das hoffte ich.",문법·구조 오류 (축자역 붕괴),지배자들이 더 안전하다는 진술에 유한동사가 없다.,,3
+30-en-15,30,en,2,49–50,Die Kräfte waren gering. Das Ziel / Lag in großer Ferne,문법·구조 오류 (축자역 붕괴),목표의 위치를 나타내는 주절에 정동사가 없다.,,23
+30-en-15,30,en,3,49–50,Die Kräfte waren gering. Das Ziel / Lag in großer Ferne,문법·구조 오류 (축자역 붕괴),목표의 위치를 나타내는 주절에 정동사가 없다.,,23
+30-en-16,30,en,2,60,Der ihr entronnen seid.,문법·구조 오류 (성 배정 오류),어두운 시대를 her 또는 him으로 받았다.,,23
+30-en-16,30,en,3,60,Der ihr entronnen seid.,문법·구조 오류 (성 배정 오류),어두운 시대를 her 또는 him으로 받았다.,,23
+30-en-17,30,en,1,61,"Gingen wir doch, öfter als die Schuhe die Länder wechselnd",문법·구조 오류 (지시 일관성 붕괴),신발을 갈아 신는 횟수와 나라를 옮긴 횟수의 비교에서 신발을 행위자로 바꿨다.,,123
+30-en-17,30,en,2,61,"Gingen wir doch, öfter als die Schuhe die Länder wechselnd",문법·구조 오류 (지시 일관성 붕괴),신발을 갈아 신는 횟수와 나라를 옮긴 횟수의 비교에서 신발을 행위자로 바꿨다.,,123
+30-en-17,30,en,3,61,"Gingen wir doch, öfter als die Schuhe die Länder wechselnd",문법·구조 오류 (지시 일관성 붕괴),신발을 갈아 신는 횟수와 나라를 옮긴 횟수의 비교에서 신발을 행위자로 바꿨다.,,123
+30-en-18,30,en,2,66,verzerrt die Züge.,기타 (판정 이유에 적음),얼굴의 윤곽을 열차로 읽었다.,,2
+30-en-19,30,en,2,70,Konnten selber nicht freundlich sein.,문법·구조 오류 (지시 일관성 붕괴),1인칭 we에 themselves가 연결됐다.,,23
+30-en-19,30,en,3,70,Konnten selber nicht freundlich sein.,문법·구조 오류 (지시 일관성 붕괴),1인칭 we에 themselves가 연결됐다.,,23

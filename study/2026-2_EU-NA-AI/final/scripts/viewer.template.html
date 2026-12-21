@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>원문과 번역 대조 | 브레히트 시 30편</title><style>/*STYLE*/</style></head>
+<body><main>
+<header class="bar"><span>번역 대조　 /　 BERTOLT BRECHT</span><a href="report.html">분석 보고서</a></header>
+<div class="controls">
+<select id="pick" aria-label="작품 선택"></select>
+<div class="group"><button id="prev" aria-label="이전 작품">←</button><button id="next" aria-label="다음 작품">→</button></div>
+<div class="group"><button id="ko">한국어</button><button id="en">영어</button></div>
+</div>
+<h1 id="title"></h1><p class="sub" id="original" lang="de"></p>
+<div class="bar"><div id="scores" class="badges" aria-live="polite"></div><a id="source" rel="noopener noreferrer" target="_blank">독일어 출처 ↗</a></div>
+<div class="ribbon muted" id="brief"></div>
+<p class="muted">제목은 0행입니다. ②와 ③의 번호는 원문 위치와 같습니다. 전문 번역은 행을 합치거나 순서를 바꾸기도 합니다. 모델이 그대로 내보낸 독일어나 해설도 보존했습니다.</p>
+<div class="columns" id="cols"></div>
+<details style="margin-top:22px"><summary>문장·의미 단위의 국소 평가 보기</summary><div class="scroll" id="segs"></div></details>
+<h2 id="head">오류 판정</h2>
+<div class="controls">
+<select id="cond" aria-label="조건 필터"><option value="">모든 조건</option><option value="1">①에서 발생</option><option value="2">②에서 발생</option><option value="3">③에서 발생</option><option value="only">②에서만 발생</option><option value="all">세 조건 공통</option></select>
+<select id="kind" aria-label="오류 유형 필터"><option value="">13개 유형 전체</option></select>
+<button id="reset">필터 지우기</button></div>
+<p class="muted" id="ecount" aria-live="polite"></p><div class="scroll" id="errors"></div>
+<details><summary>판정 기준과 해석 범위</summary>
+<p>H1은 ②의 명칭 유실 또는 오인입니다. H2는 문서 ②가 ①과 ③ 각각보다 낮고 ②의 평균 열세가 문장보다 문서에서 12.5%p 이상 커진 경우입니다. H3은 오류 수가 ②에서 나머지 두 조건보다 각각 많은 경우입니다. 문장·문서 점수는 제목을 제외한 본문을 100점으로 환산했습니다.</p>
+<p>AI가 판정한 탐색적 자료입니다. ‘기타’에는 미번역과 무관한 추가가 포함됩니다. 서로 다른 오류가 같은 행에 있으면 따로 세고 같은 문제는 동일한 행에 묶었습니다.</p><div id="guide" class="scroll"></div></details>
+</main>
+<script type="application/json" id="records">/*DATA*/</script>
+<script>
+const {items,summary,types}=JSON.parse(document.getElementById("records").textContent);
+const el=id=>document.getElementById(id);
+const node=(tag,txt,cls)=>{let a=document.createElement(tag);if(txt!==undefined)a.textContent=txt;if(cls)a.className=cls;return a};
+const nums=['①','②','③'], labels=['① 시 전체','② 한 행만','③ 행과 출처'];
+let n=6,lang='ko';
+function tab(id,columns,rows){
+ const t=node('table'),h=t.createTHead().insertRow(),b=t.createTBody();
+ for(const c of columns)h.append(node('th',c));
+ for(const row of rows){let tr=b.insertRow();for(const c of row){const td=tr.insertCell();if(c instanceof Node)td.append(c);else td.textContent=c}}
+ el(id).replaceChildren(t)
+}
+function highlight(span){
+ const [lo,hi]=span.split('–').map(Number);
+ document.querySelectorAll(".line").forEach(t=>t.classList.toggle("mark",t.dataset.i!==undefined&&Number(t.dataset.i)>=lo&&Number(t.dataset.i)<=(hi??lo)));
+ document.querySelectorAll(".verse").forEach(v=>{const a=v.querySelector(".mark");if(a)v.scrollTop+=a.getBoundingClientRect().top-v.getBoundingClientRect().top-30});
+ el("cols").scrollIntoView({behavior:"smooth",block:"start"})
+}
+function issues(){
+ const val=el("cond").value,typ=el("kind").value,r=items[n-1].target[lang];
+ const a=r.issues.filter(([_,c,t])=>(val==='all'?c==='123':val==='only'?c==='2':c.includes(val))&&(!typ||typ===t));
+ const total=a.reduce((v,row)=>v+row[1].length,0);
+ el('ecount').textContent='문제 지점 '+a.length+'곳 / 표시된 조건을 합쳐 '+total+'건. 행 번호를 누르면 원문과 ②·③의 해당 응답이 강조됩니다.';
+ tab('errors',['원문 행','발생 조건','오류 유형','독일어 구절','판정 이유'],a.map(([line,c,t,why,src])=>{
+ const btn=node('button',line);btn.onclick=()=>highlight(line);return [btn,[...c].map(v=>nums[v-1]).join(' '),t,src,why]}));
+ if(!a.length)el("errors").replaceChildren(node('p','해당하는 오류 기록이 없습니다.'))
+}
+function render(){
+ const p=items[n-1],r=p.target[lang],st=r.st;
+ el("pick").value=n;el("title").textContent=String(n).padStart(2,'0')+'　'+p.ko;
+ el("original").textContent=p.title;el("source").href=p.url;
+ for(const l of ['ko','en'])el(l).setAttribute('aria-pressed',String(l===lang));
+ el("scores").replaceChildren(...['H1 개체명','H2 문서 격차','H3 오류 빈도'].map((k,i)=>{
+ let applicable=i!==0||st.eligible,yes=st['h'+(i+1)];
+ return node("span",k+'　'+(applicable?(yes?'해당':'미충족'):'대상 없음'),applicable&&yes?'yes':'')
+ }));
+ const pct=x=>(x>0?'+':'')+x.toFixed(1)+'%p';
+ el('brief').textContent='①과 ③ 평균에서 ②를 뺀 차이　 문장 '+pct(st.gap_sentence)+'　 문서 '+pct(st.gap_doc)+'　 /　 '+(lang==='ko'?'한국어':'영어')+' 30편 중 H1 '+summary[lang].h1.length+'편, H2 '+summary[lang].h2.length+'편, H3 '+summary[lang].h3.length+'편';
+ el("cols").replaceChildren();
+ for(let j=-1;j<3;j++){
+  let card=node("section",undefined,"unit"),h=node("h3",j<0?'독일어 원문':labels[j]),verse=node("div",undefined,"verse");
+  h.append(node("small",j<0? (p.lines.length-1)+'행 · '+r.segs.length+'개 의미 단위':'문장 '+st.s[j].toFixed(1)+'　문서 '+st.d[j].toFixed(1)+'　오류 '+st.errors[j]+'건','mono'));
+  verse.lang=j<0?'de':lang;
+  if(j!==0){const seq=j<0?p.lines:r.parts[j-1];for(const i of p.layout){let line=node('div',undefined,'line');
+    if(typeof i==='number'){line.dataset.i=i;line.append(node('b',i),node('em',seq[i]))}else line.append(node('b',''),node('em',i||''));verse.append(line)}
+  }else verse.textContent=r.docs[j];
+  card.append(h,verse);el("cols").append(card);
+ }
+ tab("segs",['행','독일어 문장·의미 단위','① / 2','② / 2','③ / 2'],r.segs.map(([b,e,...v])=>[b==e?b:b+'–'+e,p.lines.slice(+b,+e+1).join(" / "),...v]));
+ el('cond').value='';el('kind').value='';issues();
+}
+function go(i,l){location.hash=i+'-'+l}
+function route(){const m=location.hash.match(/^#(\d+)-(ko|en)$/);if(m&&+m[1]>0&&+m[1]<=30){n=+m[1];lang=m[2]}render()}
+for(const p of items)el('pick').add(new Option(String(p.n).padStart(2,'0')+'　'+p.ko,p.n));
+for(const t of types)el('kind').add(new Option(t.label,t.label));
+el('pick').onchange=()=>go(el('pick').value,lang);
+el('ko').onclick=()=>go(n,'ko');el('en').onclick=()=>go(n,'en');
+el('prev').onclick=()=>go(n===1?30:n-1,lang);el('next').onclick=()=>go(n===30?1:n+1,lang);
+el('cond').onchange=issues;el('kind').onchange=issues;el('reset').onclick=()=>{el('cond').value='';el('kind').value='';issues()};
+tab("guide",['분류','판정 기준'],types.map(t=>[t.label,t.criterion]));
+addEventListener("hashchange",route);route();
+</script></body></html>

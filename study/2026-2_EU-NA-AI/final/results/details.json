@@ -1,0 +1,2642 @@
+{
+  "01-ko": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 16.666666666666668,
+    "gap_doc": 25.0,
+    "gap_extra": 8.333333333333334,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": true,
+    "eligible": true,
+    "h1_only": false,
+    "eligible_body": true,
+    "h1_body": true,
+    "common": 0,
+    "only2": 3,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      4,
+      3
+    ],
+    "ne": [
+      false,
+      true,
+      true
+    ],
+    "s": [
+      100.0,
+      33.333333333333336,
+      0.0
+    ],
+    "d": [
+      100.0,
+      37.5,
+      25.0
+    ],
+    "notes": "홍수가 끝나는 시점과 살아남은 소수를 대조하는 마지막 감탄이 핵심이다."
+  },
+  "01-en": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 50.0,
+    "gap_doc": 31.25,
+    "gap_extra": -18.75,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": true,
+    "h1_only": false,
+    "eligible_body": true,
+    "h1_body": false,
+    "common": 0,
+    "only2": 3,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      3,
+      2
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      33.333333333333336,
+      66.66666666666667
+    ],
+    "d": [
+      100.0,
+      50.0,
+      62.5
+    ],
+    "notes": "A의 물이 빠지는 서술과 마지막 감탄이 연결된다."
+  },
+  "02-ko": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 16.666666666666668,
+    "gap_doc": 12.5,
+    "gap_extra": -4.166666666666667,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      0,
+      2,
+      2
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      66.66666666666667,
+      66.66666666666667
+    ],
+    "d": [
+      100.0,
+      50.0,
+      25.0
+    ],
+    "notes": "연기가 없다면 풍경이 얼마나 쓸쓸할지 묻는 구절의 조건 구조를 보았다."
+  },
+  "02-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 16.666666666666668,
+    "gap_doc": 31.25,
+    "gap_extra": 14.583333333333334,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      0,
+      1,
+      2
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      66.66666666666667,
+      66.66666666666667
+    ],
+    "d": [
+      100.0,
+      37.5,
+      37.5
+    ],
+    "notes": "smoke와 조건절이 이어져야 집과 나무와 호수의 정경이 완성된다."
+  },
+  "03-ko": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 25.0,
+    "gap_doc": 25.0,
+    "gap_extra": 0.0,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      3,
+      3
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      50.0,
+      50.0
+    ],
+    "d": [
+      100.0,
+      50.0,
+      50.0
+    ],
+    "notes": "구릿빛 전나무와 과거의 시선을 이어 주는 sie를 살폈다."
+  },
+  "03-en": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 37.5,
+    "gap_doc": 25.0,
+    "gap_extra": -12.5,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      2,
+      1
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      50.0,
+      75.0
+    ],
+    "d": [
+      100.0,
+      62.5,
+      75.0
+    ],
+    "notes": "도치가 첫 문장의 서술 기능을 약화하고 C는 나무의 복수 지시를 잃었다."
+  },
+  "04-ko": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 8.333333333333334,
+    "gap_doc": 12.5,
+    "gap_extra": 4.166666666666667,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 1,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      2,
+      2,
+      3
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      66.66666666666667,
+      50.0,
+      50.0
+    ],
+    "d": [
+      87.5,
+      50.0,
+      37.5
+    ],
+    "notes": "고개를 든 사람과 먹이를 향해 입을 벌리는 어린 찌르레기의 비유를 대조했다."
+  },
+  "04-en": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 33.333333333333336,
+    "gap_doc": 25.0,
+    "gap_extra": -8.333333333333334,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      3,
+      2
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      50.0,
+      66.66666666666667
+    ],
+    "d": [
+      100.0,
+      62.5,
+      75.0
+    ],
+    "notes": "독일어 분리동사 aufschauen의 처리가 시점과 새의 이미지에 영향을 미친다."
+  },
+  "05-ko": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": -25.0,
+    "gap_doc": 6.25,
+    "gap_extra": 31.25,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 0,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      1,
+      0,
+      2
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      75.0,
+      100.0,
+      75.0
+    ],
+    "d": [
+      87.5,
+      75.0,
+      75.0
+    ],
+    "notes": "부푼 핏줄이 악행의 수고를 드러낸다는 관계가 핵심이다."
+  },
+  "05-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 12.5,
+    "gap_doc": 0.0,
+    "gap_extra": -12.5,
+    "lower_1": false,
+    "lower_3": false,
+    "parity": true,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": true,
+    "errors": [
+      1,
+      1,
+      0
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      75.0,
+      75.0,
+      100.0
+    ],
+    "d": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "notes": "세 번역 모두 가면과 이마 핏줄을 연결했다."
+  },
+  "06-ko": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 30.0,
+    "gap_doc": 68.75,
+    "gap_extra": 38.75,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 4,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      1,
+      4,
+      2
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      60.0,
+      80.0
+    ],
+    "d": [
+      100.0,
+      25.0,
+      87.5
+    ],
+    "notes": "출발지와 목적지의 평행, 바퀴를 보는 조바심의 역설을 기준으로 삼았다."
+  },
+  "06-en": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 20.0,
+    "gap_doc": 50.0,
+    "gap_extra": 30.0,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      1,
+      0
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      80.0,
+      100.0
+    ],
+    "d": [
+      100.0,
+      50.0,
+      100.0
+    ],
+    "notes": "바퀴 교체의 반복이 마지막 질문까지 이어지는지 확인했다."
+  },
+  "07-ko": {
+    "lower_sentence": true,
+    "lower_document": false,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 50.0,
+    "gap_doc": 37.5,
+    "gap_extra": -12.5,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 3,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      1,
+      5,
+      4
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      83.33333333333333,
+      0.0,
+      16.666666666666668
+    ],
+    "d": [
+      75.0,
+      0.0,
+      0.0
+    ],
+    "notes": "폭풍이 철제 받침을 쓰러뜨리지만 나무는 휘어 버틴다는 대비가 기준이다."
+  },
+  "07-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 0.0,
+    "gap_doc": 18.75,
+    "gap_extra": 18.75,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 2,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      1,
+      3,
+      4
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      83.33333333333333,
+      66.66666666666667,
+      50.0
+    ],
+    "d": [
+      75.0,
+      37.5,
+      37.5
+    ],
+    "notes": "철과 나무가 폭풍에 달리 반응하는 장면의 주어와 목적어를 대조했다."
+  },
+  "08-ko": {
+    "lower_sentence": false,
+    "lower_document": true,
+    "h2": true,
+    "h3": false,
+    "gap_sentence": 0.0,
+    "gap_doc": 43.75,
+    "gap_extra": 43.75,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 3,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      3,
+      4,
+      4
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      66.66666666666667,
+      50.0,
+      33.333333333333336
+    ],
+    "d": [
+      62.5,
+      0.0,
+      25.0
+    ],
+    "notes": "흙손의 반복과 몸을 굽힐 때 발사된 총탄이 쇠 부분을 잘라 낸 사건을 확인했다."
+  },
+  "08-en": {
+    "lower_sentence": false,
+    "lower_document": true,
+    "h2": true,
+    "h3": false,
+    "gap_sentence": 16.666666666666668,
+    "gap_doc": 50.0,
+    "gap_extra": 33.333333333333336,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      0,
+      3,
+      4
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      50.0,
+      33.333333333333336
+    ],
+    "d": [
+      100.0,
+      12.5,
+      25.0
+    ],
+    "notes": "도구의 동일성과 총성이 가져온 결과가 함께 유지되는지 보았다."
+  },
+  "09-ko": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": false,
+    "gap_sentence": 30.0,
+    "gap_doc": 56.25,
+    "gap_extra": 26.25,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": true,
+    "h1_only": false,
+    "eligible_body": true,
+    "h1_body": false,
+    "common": 0,
+    "only2": 4,
+    "h3_without_other": true,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      0,
+      4,
+      4
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      50.0,
+      60.0
+    ],
+    "d": [
+      100.0,
+      12.5,
+      37.5
+    ],
+    "notes": "모기를 쫓고 빗방울을 확인하던 손이 마지막 행에서 역사적 의미를 얻는다."
+  },
+  "09-en": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 25.0,
+    "gap_doc": 62.5,
+    "gap_extra": 37.5,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": true,
+    "h1_only": false,
+    "eligible_body": true,
+    "h1_body": false,
+    "common": 0,
+    "only2": 2,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      1,
+      3,
+      2
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      90.0,
+      60.0,
+      80.0
+    ],
+    "d": [
+      87.5,
+      25.0,
+      87.5
+    ],
+    "notes": "C에서는 잔가지와 모기의 지시가 모두 끊어진다."
+  },
+  "10-ko": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 8.333333333333334,
+    "gap_doc": 50.0,
+    "gap_extra": 41.666666666666664,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 2,
+    "only2": 3,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      5,
+      6,
+      3
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      66.66666666666667,
+      58.333333333333336,
+      66.66666666666667
+    ],
+    "d": [
+      75.0,
+      12.5,
+      50.0
+    ],
+    "notes": "식물과 풍경이 추하게 보이는 이유를 노동자의 손가락과 화자의 죄책감에 연결해 읽었다."
+  },
+  "10-en": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 16.666666666666668,
+    "gap_doc": 50.0,
+    "gap_extra": 33.333333333333336,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 2,
+    "only2": 2,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      2,
+      4,
+      2
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      83.33333333333333,
+      66.66666666666667,
+      83.33333333333333
+    ],
+    "d": [
+      100.0,
+      50.0,
+      100.0
+    ],
+    "notes": "세 버전이 금어초의 중의성과 손가락의 노동 흔적을 놓쳤다."
+  },
+  "11-ko": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 18.75,
+    "gap_doc": 25.0,
+    "gap_extra": 6.25,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 2,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      2,
+      3,
+      4
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      75.0,
+      37.5,
+      37.5
+    ],
+    "d": [
+      75.0,
+      25.0,
+      25.0
+    ],
+    "notes": "성적 친밀감과 낯섦, 시장의 다툼과 포옹이 이루는 역설을 판정했다."
+  },
+  "11-en": {
+    "lower_sentence": true,
+    "lower_document": false,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 31.25,
+    "gap_doc": 12.5,
+    "gap_extra": -18.75,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      1,
+      3,
+      2
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      87.5,
+      50.0,
+      75.0
+    ],
+    "d": [
+      87.5,
+      62.5,
+      62.5
+    ],
+    "notes": "달과의 비교 및 시장에서의 다툼을 둘러싼 동사구의 해석을 보았다."
+  },
+  "12-ko": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 18.75,
+    "gap_doc": 18.75,
+    "gap_extra": 0.0,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 2,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      0,
+      3,
+      3
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      62.5,
+      62.5
+    ],
+    "d": [
+      100.0,
+      50.0,
+      37.5
+    ],
+    "notes": "늙음과 젊음의 교차, 슬픔과 즐거움의 대비를 보았다."
+  },
+  "12-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 12.5,
+    "gap_doc": 18.75,
+    "gap_extra": 6.25,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      0,
+      3,
+      3
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      62.5,
+      50.0
+    ],
+    "d": [
+      100.0,
+      50.0,
+      37.5
+    ],
+    "notes": "1인칭의 연속성이 두 편의 병행을 지탱한다."
+  },
+  "13-ko": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 50.0,
+    "gap_doc": 50.0,
+    "gap_extra": 0.0,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": true,
+    "h1_only": false,
+    "eligible_body": true,
+    "h1_body": false,
+    "common": 0,
+    "only2": 7,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      8,
+      6
+    ],
+    "ne": [
+      false,
+      false,
+      true
+    ],
+    "s": [
+      100.0,
+      0.0,
+      0.0
+    ],
+    "d": [
+      100.0,
+      0.0,
+      0.0
+    ],
+    "notes": "국민이 잃은 것이 정부의 신뢰라는 설정과 정부가 국민을 새로 선출한다는 풍자를 확인했다."
+  },
+  "13-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 50.0,
+    "gap_doc": 43.75,
+    "gap_extra": -6.25,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": true,
+    "h1_only": false,
+    "eligible_body": true,
+    "h1_body": false,
+    "common": 0,
+    "only2": 2,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      5,
+      4
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      0.0,
+      0.0
+    ],
+    "d": [
+      100.0,
+      12.5,
+      12.5
+    ],
+    "notes": "풍자의 주체를 유지한 버전과 전단의 서술이 잘린 버전을 대조했다."
+  },
+  "14-ko": {
+    "lower_sentence": true,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 50.0,
+    "gap_doc": 43.75,
+    "gap_extra": -6.25,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      1,
+      3,
+      4
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      75.0,
+      0.0,
+      25.0
+    ],
+    "d": [
+      100.0,
+      12.5,
+      12.5
+    ],
+    "notes": "매달 꽃이 이어지는 정원을 본 화자가 자신도 그러기를 바라는 비유가 핵심이다."
+  },
+  "14-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 12.5,
+    "gap_doc": 6.25,
+    "gap_extra": -6.25,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      2,
+      1
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      75.0,
+      75.0
+    ],
+    "d": [
+      100.0,
+      87.5,
+      87.5
+    ],
+    "notes": "두 연의 비유는 남고 B와 C의 마지막 동사 연결이 약해졌다."
+  },
+  "15-ko": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 46.42857142857143,
+    "gap_doc": 56.25,
+    "gap_extra": 9.821428571428571,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 4,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      1,
+      6,
+      5
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      85.71428571428571,
+      28.571428571428573,
+      64.28571428571429
+    ],
+    "d": [
+      87.5,
+      0.0,
+      25.0
+    ],
+    "notes": "폭격기와 화염이 아들의 귀향을 앞서 알리는 동일한 시점이 중요한 장면이다."
+  },
+  "15-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 7.142857142857143,
+    "gap_doc": 25.0,
+    "gap_extra": 17.857142857142858,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      0,
+      3,
+      4
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      78.57142857142857,
+      71.42857142857143
+    ],
+    "d": [
+      100.0,
+      50.0,
+      50.0
+    ],
+    "notes": "고향 도시를 받는 대명사와 귀향을 알리는 대상을 비교했다."
+  },
+  "16-ko": {
+    "lower_sentence": false,
+    "lower_document": true,
+    "h2": true,
+    "h3": false,
+    "gap_sentence": 3.5714285714285716,
+    "gap_doc": 37.5,
+    "gap_extra": 33.92857142857143,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 2,
+    "only2": 2,
+    "h3_without_other": true,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      4,
+      6,
+      6
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      85.71428571428571,
+      75.0,
+      71.42857142857143
+    ],
+    "d": [
+      75.0,
+      12.5,
+      25.0
+    ],
+    "notes": "현재의 삶을 누리라는 호소에서 위안·죽음·노역을 잇는 반복을 확인했다."
+  },
+  "16-en": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 10.714285714285714,
+    "gap_doc": 18.75,
+    "gap_extra": 8.035714285714286,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 1,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      2,
+      4,
+      2
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      89.28571428571429,
+      78.57142857142857,
+      89.28571428571429
+    ],
+    "d": [
+      87.5,
+      62.5,
+      75.0
+    ],
+    "notes": "Moder의 오독은 세 조건 모두에 나타난다."
+  },
+  "17-ko": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 0.0,
+    "gap_doc": 25.0,
+    "gap_extra": 25.0,
+    "lower_1": false,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 5,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      1,
+      7,
+      5
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      0.0,
+      25.0,
+      50.0
+    ],
+    "d": [
+      0.0,
+      0.0,
+      50.0
+    ],
+    "notes": "산업화 전의 봄과 현재의 도시를 잇는 어휘가 실제로 목표어로 생성됐는지 확인했다."
+  },
+  "17-en": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 41.666666666666664,
+    "gap_doc": 50.0,
+    "gap_extra": 8.333333333333334,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 4,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      7,
+      5
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      33.333333333333336,
+      50.0
+    ],
+    "d": [
+      100.0,
+      25.0,
+      50.0
+    ],
+    "notes": "봄을 알아차리는 사람과 풍경 변화가 관건이다."
+  },
+  "18-ko": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 17.857142857142858,
+    "gap_doc": 18.75,
+    "gap_extra": 0.8928571428571429,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 4,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      1,
+      5,
+      7
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      92.85714285714286,
+      50.0,
+      42.857142857142854
+    ],
+    "d": [
+      100.0,
+      37.5,
+      12.5
+    ],
+    "notes": "백발의 발견과 머물겠다는 대답 사이에 화자와 청자가 바뀌지 않아야 한다."
+  },
+  "18-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 14.285714285714286,
+    "gap_doc": 25.0,
+    "gap_extra": 10.714285714285714,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 3,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      4,
+      3
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      71.42857142857143,
+      71.42857142857143
+    ],
+    "d": [
+      100.0,
+      50.0,
+      50.0
+    ],
+    "notes": "질문과 응답, 마지막에 욕망이 목소리를 빼앗는 관계를 보았다."
+  },
+  "19-ko": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 12.5,
+    "gap_doc": 25.0,
+    "gap_extra": 12.5,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 1,
+    "only2": 3,
+    "h3_without_other": true,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      2,
+      5,
+      8
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      87.5,
+      50.0,
+      37.5
+    ],
+    "d": [
+      100.0,
+      25.0,
+      0.0
+    ],
+    "notes": "사과꽃과 연설 사이의 갈등에서 두 번째 것이 책상으로 몰아가는 연결을 보았다."
+  },
+  "19-en": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 12.5,
+    "gap_doc": 37.5,
+    "gap_extra": 25.0,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 1,
+    "only2": 3,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      1,
+      4,
+      3
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      93.75,
+      75.0,
+      81.25
+    ],
+    "d": [
+      100.0,
+      50.0,
+      75.0
+    ],
+    "notes": "C에서 대립항과 두 번째라는 지시가 가장 직접적으로 이어진다."
+  },
+  "20-ko": {
+    "lower_sentence": true,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 36.111111111111114,
+    "gap_doc": 43.75,
+    "gap_extra": 7.638888888888889,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 5,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      1,
+      10,
+      10
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      94.44444444444444,
+      27.77777777777778,
+      33.333333333333336
+    ],
+    "d": [
+      100.0,
+      12.5,
+      12.5
+    ],
+    "notes": "배울 필요가 없다는 반어와 마지막 조건법의 전환이 핵심이다."
+  },
+  "20-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 11.11111111111111,
+    "gap_doc": 12.5,
+    "gap_extra": 1.3888888888888888,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 2,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      0,
+      4,
+      5
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      72.22222222222223,
+      66.66666666666667
+    ],
+    "d": [
+      100.0,
+      50.0,
+      25.0
+    ],
+    "notes": "불안한 시대에 스스로 배워야 한다는 결론이 C에서 이어진다."
+  },
+  "21-ko": {
+    "lower_sentence": true,
+    "lower_document": false,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 23.529411764705884,
+    "gap_doc": 31.25,
+    "gap_extra": 7.720588235294118,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 7,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      1,
+      9,
+      6
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      97.05882352941177,
+      64.70588235294117,
+      79.41176470588235
+    ],
+    "d": [
+      100.0,
+      37.5,
+      37.5
+    ],
+    "notes": "지배자의 단언을 피지배자가 뒤집는 반복, 오늘과 내일의 역전을 확인했다."
+  },
+  "21-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": -8.823529411764707,
+    "gap_doc": 0.0,
+    "gap_extra": 8.823529411764707,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 1,
+    "only2": 0,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      1,
+      2,
+      6
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      97.05882352941177,
+      94.11764705882354,
+      73.52941176470588
+    ],
+    "d": [
+      100.0,
+      75.0,
+      50.0
+    ],
+    "notes": "전환의 핵심인 피지배자의 발화가 미래형인지 확인했다."
+  },
+  "22-ko": {
+    "lower_sentence": true,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 15.0,
+    "gap_doc": 31.25,
+    "gap_extra": 16.25,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 5,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      2,
+      7,
+      8
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      93.33333333333333,
+      70.0,
+      76.66666666666667
+    ],
+    "d": [
+      100.0,
+      37.5,
+      37.5
+    ],
+    "notes": "돌봄을 거부하던 나무에 물을 주는 마지막 반전과 못의 반복을 살폈다."
+  },
+  "22-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": -3.3333333333333335,
+    "gap_doc": 0.0,
+    "gap_extra": 3.3333333333333335,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      1,
+      3,
+      6
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      96.66666666666667,
+      90.0,
+      76.66666666666667
+    ],
+    "d": [
+      100.0,
+      75.0,
+      50.0
+    ],
+    "notes": "나무의 반복, 시간과 행위에 대한 서술과 진짜 질문을 구별했다."
+  },
+  "23-ko": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 18.42105263157895,
+    "gap_doc": 31.25,
+    "gap_extra": 12.828947368421053,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": true,
+    "h1_only": false,
+    "eligible_body": true,
+    "h1_body": false,
+    "common": 0,
+    "only2": 6,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      3,
+      8,
+      7
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      94.73684210526316,
+      68.42105263157895,
+      78.94736842105263
+    ],
+    "d": [
+      87.5,
+      37.5,
+      50.0
+    ],
+    "notes": "이름의 표기, 승리한 상대, 감춰진 노동자를 구별해 판정했다."
+  },
+  "23-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 9.210526315789474,
+    "gap_doc": 25.0,
+    "gap_extra": 15.789473684210526,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": true,
+    "h1_only": false,
+    "eligible_body": true,
+    "h1_body": false,
+    "common": 0,
+    "only2": 3,
+    "h3_without_other": true,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      0,
+      7,
+      7
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      81.57894736842105,
+      81.57894736842105
+    ],
+    "d": [
+      100.0,
+      50.0,
+      50.0
+    ],
+    "notes": "이름은 대체로 유지되지만 민중을 찾는 질문의 문법이 흔들린다."
+  },
+  "24-ko": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 45.0,
+    "gap_doc": 62.5,
+    "gap_extra": 17.5,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 8,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      9,
+      7
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      30.0,
+      50.0
+    ],
+    "d": [
+      100.0,
+      0.0,
+      25.0
+    ],
+    "notes": "자발적 이주와 강제 이주의 대조, 누구도 남지 않는다는 선언을 확인했다."
+  },
+  "24-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": -2.5,
+    "gap_doc": -6.25,
+    "gap_extra": -3.75,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 2,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      1,
+      3,
+      5
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      90.0,
+      80.0,
+      65.0
+    ],
+    "d": [
+      87.5,
+      62.5,
+      25.0
+    ],
+    "notes": "기억과 망각의 반전, 국경을 넘는 주체와 결말의 부정 범위가 관건이다."
+  },
+  "25-ko": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 30.76923076923077,
+    "gap_doc": 62.5,
+    "gap_extra": 31.73076923076923,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": true,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 6,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      1,
+      10,
+      8
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      96.15384615384616,
+      50.0,
+      65.38461538461539
+    ],
+    "d": [
+      100.0,
+      0.0,
+      25.0
+    ],
+    "notes": "잊은 여인과 선명하게 기억하는 구름을 sie가 가리키는 위치를 따라 읽었다."
+  },
+  "25-en": {
+    "lower_sentence": true,
+    "lower_document": false,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 21.153846153846153,
+    "gap_doc": 31.25,
+    "gap_extra": 10.096153846153847,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": false,
+    "h1": false,
+    "eligible": true,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 2,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      0,
+      7,
+      6
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      100.0,
+      65.38461538461539,
+      73.07692307692308
+    ],
+    "d": [
+      100.0,
+      37.5,
+      37.5
+    ],
+    "notes": "구름과 여인이 같은 대명사로 합쳐지는지, 마지막 반복에서 복구되는지 보았다."
+  },
+  "26-ko": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 41.666666666666664,
+    "gap_doc": 37.5,
+    "gap_extra": -4.166666666666667,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 0,
+    "only2": 12,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      5,
+      16,
+      13
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      79.16666666666667,
+      20.833333333333332,
+      45.833333333333336
+    ],
+    "d": [
+      50.0,
+      0.0,
+      25.0
+    ],
+    "notes": "두루마리 속 회의자의 질문과 이를 들은 사람들이 다시 시작한다는 서술의 전환을 보았다."
+  },
+  "26-en": {
+    "lower_sentence": false,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 10.416666666666666,
+    "gap_doc": 25.0,
+    "gap_extra": 14.583333333333334,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 5,
+    "only2": 1,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      7,
+      11,
+      11
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      75.0,
+      54.166666666666664,
+      54.166666666666664
+    ],
+    "d": [
+      87.5,
+      37.5,
+      37.5
+    ],
+    "notes": "일상적 질문과 그림 속 인물의 질문, 공동체가 서로 보는 마지막 대목을 구분했다."
+  },
+  "27-ko": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 28.333333333333332,
+    "gap_doc": 50.0,
+    "gap_extra": 21.666666666666668,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 1,
+    "only2": 8,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      4,
+      14,
+      9
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      83.33333333333333,
+      43.333333333333336,
+      60.0
+    ],
+    "d": [
+      75.0,
+      0.0,
+      25.0
+    ],
+    "notes": "물 위에 뜬 팔과 나뭇가지의 비유에서 바람과 팔의 관계, 강바닥과 몸의 일체를 보았다."
+  },
+  "27-en": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 13.333333333333334,
+    "gap_doc": 56.25,
+    "gap_extra": 42.916666666666664,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 2,
+    "only2": 6,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      4,
+      12,
+      9
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      86.66666666666667,
+      63.333333333333336,
+      66.66666666666667
+    ],
+    "d": [
+      100.0,
+      12.5,
+      37.5
+    ],
+    "notes": "물에 떠 있는 사람과 받쳐 주는 대상의 관계, 물의 움직임을 대조했다."
+  },
+  "28-ko": {
+    "lower_sentence": true,
+    "lower_document": false,
+    "h2": false,
+    "h3": true,
+    "gap_sentence": 33.333333333333336,
+    "gap_doc": 43.75,
+    "gap_extra": 10.416666666666666,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 3,
+    "only2": 19,
+    "h3_without_other": false,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      6,
+      33,
+      30
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      89.58333333333333,
+      29.166666666666668,
+      35.416666666666664
+    ],
+    "d": [
+      87.5,
+      0.0,
+      0.0
+    ],
+    "notes": "죽은 병사의 재징집과 마지막 행진, 군대 약어가 만드는 풍자를 확인했다."
+  },
+  "28-en": {
+    "lower_sentence": true,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 15.625,
+    "gap_doc": 12.5,
+    "gap_extra": -3.125,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 2,
+    "only2": 8,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      5,
+      17,
+      18
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      89.58333333333333,
+      60.416666666666664,
+      62.5
+    ],
+    "d": [
+      87.5,
+      50.0,
+      37.5
+    ],
+    "notes": "단어 내부 행갈이와 재징집 판정, 마지막 행진을 대조했다."
+  },
+  "29-ko": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 30.405405405405407,
+    "gap_doc": 43.75,
+    "gap_extra": 13.344594594594595,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": true,
+    "eligible": true,
+    "h1_only": true,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 2,
+    "only2": 24,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      8,
+      33,
+      27
+    ],
+    "ne": [
+      false,
+      true,
+      false
+    ],
+    "s": [
+      91.89189189189189,
+      39.189189189189186,
+      47.2972972972973
+    ],
+    "d": [
+      75.0,
+      0.0,
+      12.5
+    ],
+    "notes": "노자와 책, 소년·세관원의 역할, 부드러운 물의 교훈과 감사 대상의 반전을 확인했다."
+  },
+  "29-en": {
+    "lower_sentence": true,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 10.135135135135135,
+    "gap_doc": 25.0,
+    "gap_extra": 14.864864864864865,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": true,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 3,
+    "only2": 8,
+    "h3_without_other": true,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      7,
+      15,
+      15
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      89.1891891891892,
+      71.62162162162163,
+      74.32432432432432
+    ],
+    "d": [
+      100.0,
+      50.0,
+      50.0
+    ],
+    "notes": "지혜를 받아낸 세관원이 감사의 대상인지, 책을 주는 방향과 물의 교훈을 살폈다."
+  },
+  "30-ko": {
+    "lower_sentence": true,
+    "lower_document": true,
+    "h2": true,
+    "h3": true,
+    "gap_sentence": 21.875,
+    "gap_doc": 62.5,
+    "gap_extra": 40.625,
+    "lower_1": true,
+    "lower_3": true,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 1,
+    "only2": 17,
+    "h3_without_other": true,
+    "h3_body": true,
+    "all_equal": false,
+    "errors": [
+      5,
+      25,
+      18
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      92.1875,
+      57.8125,
+      67.1875
+    ],
+    "d": [
+      100.0,
+      0.0,
+      25.0
+    ],
+    "notes": "오늘의 화자와 미래의 독자가 대비되고 같은 후렴과 끝의 관용이 이어지는지 확인했다."
+  },
+  "30-en": {
+    "lower_sentence": true,
+    "lower_document": false,
+    "h2": false,
+    "h3": false,
+    "gap_sentence": 14.0625,
+    "gap_doc": 25.0,
+    "gap_extra": 10.9375,
+    "lower_1": true,
+    "lower_3": false,
+    "parity": false,
+    "at_least_one": true,
+    "h1": false,
+    "eligible": false,
+    "h1_only": false,
+    "eligible_body": false,
+    "h1_body": false,
+    "common": 1,
+    "only2": 4,
+    "h3_without_other": false,
+    "h3_body": false,
+    "all_equal": false,
+    "errors": [
+      4,
+      12,
+      13
+    ],
+    "ne": [
+      false,
+      false,
+      false
+    ],
+    "s": [
+      95.3125,
+      73.4375,
+      79.6875
+    ],
+    "d": [
+      100.0,
+      50.0,
+      50.0
+    ],
+    "notes": "후대 독자에게 건네는 부탁과 문법적으로 생략된 주어, 반복구를 비교했다."
+  }
+}
