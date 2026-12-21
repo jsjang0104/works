@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<!-- saved from url=(0082)file:///Users/jisoojang/Workspace/git/works/study/2026-2_EU-NA-AI/final/draft.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head><body><title>기말 보고서 도우미</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="stylesheet" href="file:///Users/jisoojang/Workspace/git/works/study/2026-2_EU-NA-AI/final/draft_files/css2">
+<style>
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --ink:#1b2430; --muted:#5d6a78; --line:#d9dfe6;
+  --accent:#1f5f8b; --accent-soft:#e3eef6; --tag:#eef1f4;
+  --ok:#2e7d4f; --ok-soft:#e4f3ea; --warn:#a15c07; --warn-soft:#fbf0de; --bad:#b3261e; --bad-soft:#fbe7e5;
+  --f-body:"IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12171d; --surface:#1a2129; --ink:#e4e9ef; --muted:#9aa7b4; --line:#2c3642;
+  --accent:#7db7e0; --accent-soft:#1d3142; --tag:#232c36;
+  --ok:#7fcf9c; --ok-soft:#18301f; --warn:#e7b066; --warn-soft:#33261a; --bad:#f08a80; --bad-soft:#3a1d1b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12171d; --surface:#1a2129; --ink:#e4e9ef; --muted:#9aa7b4; --line:#2c3642;
+  --accent:#7db7e0; --accent-soft:#1d3142; --tag:#232c36;
+  --ok:#7fcf9c; --ok-soft:#18301f; --warn:#e7b066; --warn-soft:#33261a; --bad:#f08a80; --bad-soft:#3a1d1b; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.65;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding-block:20px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin-bottom:18px}
+header.top h1{font-size:20px;margin:0;font-weight:700;letter-spacing:-.01em}
+header.top .sub{color:var(--muted);font-size:13px}
+.savebox{display:flex;align-items:center;gap:10px;margin-left:auto}
+#saveState.ok{color:var(--ok)}
+#saveState.bad{color:var(--bad)}
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;align-items:start}
+nav.steps{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);display:flex;flex-direction:column;gap:2px}
+nav.steps button{all:unset;cursor:pointer;display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:center;padding:7px 10px;border-radius:6px;font-size:14px;color:var(--muted)}
+nav.steps button:hover{background:var(--tag)}
+nav.steps button:focus-visible{outline:2px solid var(--accent)}
+nav.steps button[aria-current="step"]{background:var(--accent-soft);color:var(--ink);font-weight:600}
+.dot{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:11px;font-family:var(--f-mono)}
+.dot.done{background:var(--ok);border-color:var(--ok);color:var(--surface)}
+.dot.part{border-color:var(--warn);color:var(--warn)}
+.progress{display:none;height:4px;background:var(--line);border-radius:2px;overflow:hidden;margin-bottom:14px}
+.progress i{display:block;height:100%;background:var(--accent);transition:width .2s}
+main.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px clamp(16px,3vw,32px);min-width:0}
+.eyebrow{font-size:12px;color:var(--muted);letter-spacing:.04em;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:4px}
+h2{font-size:22px;margin:0 0 6px;text-wrap:balance;letter-spacing:-.01em}
+.lead{color:var(--muted);margin:0 0 20px;max-width:68ch}
+.tag{font-family:var(--f-mono);font-size:12px;background:var(--tag);border:1px solid var(--line);padding:1px 6px;border-radius:4px;color:var(--ink);white-space:nowrap}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:18px}
+.field > label, .lbl{font-weight:600;font-size:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.hint{font-size:13px;color:var(--muted);margin:0}
+input[type=text],textarea,select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:8px 10px;width:100%;min-width:0}
+textarea{min-height:70px;resize:vertical}
+textarea.tall{min-height:200px}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-offset:-1px;border-color:var(--accent)}
+.row{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;flex-wrap:wrap}
+.seg label{padding:6px 14px;cursor:pointer;font-weight:500;font-size:14px;border-right:1px solid var(--line)}
+.seg label:last-child{border-right:0}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:var(--accent);color:var(--surface)}
+.check{display:flex;gap:8px;align-items:flex-start;font-size:14px;cursor:pointer}
+.check input{margin-top:5px;accent-color:var(--accent)}
+.box{border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:16px}
+.box h3{margin:0 0 8px;font-size:15px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.box .rm{margin-left:auto}
+.prompt{font-family:var(--f-mono);font-size:14px;background:var(--tag);border-radius:6px;padding:10px 12px;overflow-wrap:anywhere}
+button.btn,label.btn{font:inherit;font-size:14px;font-weight:600;border-radius:6px;padding:8px 16px;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+button.btn:focus-visible,label.btn:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+button.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+button.btn.small,label.btn.small{padding:4px 10px;font-size:13px}
+button.btn:disabled{opacity:.45;cursor:not-allowed}
+.navbar{display:flex;justify-content:space-between;gap:12px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line);flex-wrap:wrap}
+.note{border-radius:6px;padding:10px 12px;font-size:14px;margin-bottom:16px}
+.note.info{background:var(--accent-soft)}
+.note.warn{background:var(--warn-soft);color:var(--ink)}
+.note.ok{background:var(--ok-soft)}
+.output-view{font-size:14px;background:var(--tag);border-radius:6px;padding:8px 12px;max-height:200px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0 0}
+.found{font-size:12px;margin-top:3px}
+.found.y{color:var(--ok)} .found.n{color:var(--warn)}
+table.defs{border-collapse:collapse;font-size:13px;width:100%}
+table.defs td,table.defs th{border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+table.defs th{font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto}
+details.midref{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:10px 14px;background:var(--bg)}
+details.midref[open]{max-height:none}
+.midsec{margin:0 0 12px}.midlbl{font-weight:600;font-size:13px;margin-bottom:4px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.midtxt{font-size:13.5px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:8px 10px;max-height:220px;overflow:auto;overflow-wrap:anywhere}
+.midtw{overflow-x:auto;max-height:320px;overflow-y:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table.midtbl{border-collapse:collapse;font-size:12.5px;min-width:640px;width:100%}
+table.midtbl th,table.midtbl td{border-bottom:1px solid var(--line);padding:5px 7px;text-align:left;vertical-align:top}
+table.midtbl th{position:sticky;top:0;background:var(--tag);white-space:nowrap}
+.midhint{margin:0 0 14px}
+.refs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
+button.chip{font:inherit;font-size:12.5px;padding:3px 9px;border-radius:999px;border:1px dashed var(--accent);background:var(--accent-soft);color:var(--ink);cursor:pointer}
+button.chip{position:relative}
+button.chip:hover{border-style:solid}
+button.chip[data-tip]:not([data-tip=""]):hover::after,button.chip[data-tip]:not([data-tip=""]):focus-visible::after{content:attr(data-tip);position:absolute;left:0;bottom:calc(100% + 8px);z-index:20;width:max-content;max-width:min(360px,80vw);white-space:pre-wrap;text-align:left;font-size:12.5px;line-height:1.55;padding:8px 10px;border-radius:6px;background:var(--ink);color:var(--surface);box-shadow:0 4px 14px rgba(0,0,0,.18);pointer-events:none}
+button.chip:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.refs-empty{margin-top:6px}
+.refbox{margin-top:8px}
+.refg{font-size:12px;color:var(--muted);min-width:52px}
+details{margin-bottom:16px}
+summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--accent)}
+ul.miss{margin:6px 0 0;padding-left:20px}
+.counter{font-size:12px;color:var(--muted);text-align:right}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:6px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.demo-badge{font-size:12px;background:var(--warn-soft);color:var(--warn);border-radius:4px;padding:1px 8px;font-weight:600}
+@media (max-width:820px){
+  .layout{grid-template-columns:1fr}
+  nav.steps{display:none}
+  .progress{display:block}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>기말 보고서 작성 도우미</h1>
+      <div class="sub">멀티링구얼 AI 텍스트분석과 적용 · 기말 보고서 · 그 언어를 읽지 못하는 팀장이 읽습니다</div>
+    </div>
+    <div class="savebox"><span id="saveState" class="hint ok" aria-live="polite">이 브라우저에 저장됨 · 23:29:11</span><button class="btn small" id="saveNow" type="button">임시저장</button><button class="btn small" id="backupNow" type="button">파일로 백업</button></div><div id="bkState" class="hint" style="width: 100%; text-align: right;">마지막 파일 백업 12/21 21:08</div>
+    <div id="demoSlot"></div>
+  </header>
+  <div class="progress" aria-hidden="true"><i id="bar" style="width: 90.9091%;"></i></div>
+  <div class="layout">
+    <nav class="steps" id="nav" aria-label="작성 단계"><button data-go="0"><span class="dot "></span><span>시작하기</span></button><button data-go="1"><span class="dot done">✓</span><span>제출자와 의뢰 정보</span></button><button data-go="2"><span class="dot done">✓</span><span>② 진단 : 세트와 코퍼스</span></button><button data-go="3"><span class="dot done">✓</span><span>② 진단 : 가설과 비교</span></button><button data-go="4"><span class="dot done">✓</span><span>③ 오류 유형과 심각도</span></button><button data-go="5"><span class="dot done">✓</span><span>④ 리스크 맵</span></button><button data-go="6"><span class="dot done">✓</span><span>⑤ 운용 가이드라인</span></button><button data-go="7"><span class="dot done">✓</span><span>⑥ 시연</span></button><button data-go="8"><span class="dot done">✓</span><span>⑦ 실행 기록</span></button><button data-go="9"><span class="dot done">✓</span><span>① Executive Summary</span></button><button data-go="10" aria-current="step"><span class="dot part"></span><span>부록</span></button><button data-go="11"><span class="dot "></span><span>점검과 내려받기</span></button></nav>
+    <main class="card" id="main" aria-live="polite">
+    <div class="eyebrow">10 / 11 <span class="tag">[A-1~A-4]</span></div>
+    <h2>부록</h2>
+    
+  <div class="field"><label for="f-sources"><span class="tag">[A-1]</span> 코퍼스 30건 출처 목록 <span class="hint">한 줄에 하나. 제목, 매체, 날짜, 링크</span></label><textarea id="f-sources" data-k="sources" class="tall" placeholder="">1. 베르톨트 브레히트, 〈Beim Lesen des Horaz (호라티우스 읽기)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/beim-lesen-des-horaz.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)
+2. 베르톨트 브레히트, 〈Der Rauch (연기)〉, 1953년, 『Sinn und Form』 제6호. [독일어 원문](https://www.deutschelyrik.de/der-rauch.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)
+3. 베르톨트 브레히트, 〈Tannen (전나무)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/tannen.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)
+4. 베르톨트 브레히트, 〈Der Himmel dieses Sommers (올여름의 하늘†)〉, 1964년, 『Buckower Elegien und andere Gedichte』, Insel-Verlag. [독일어 원문](https://www.deutschelyrik.de/der-himmel-dieses-sommers.html) [rosalux.de](https://www.rosalux.de/fileadmin/ls_sachsen/dokumente/Publikationen/Texte_zur_Literatur/Texte_zur_Literatur._H._5._Leipziger_Brecht-Begegnungen._1999._139_S.pdf)
+5. 베르톨트 브레히트, 〈Die Maske des Bösen (악한 형상의 가면)〉, 1947년, 독일어·영어 대역본 『Selected Poems』, Reynal &amp; Hitchcock, 164쪽. [독일어 원문](https://www.deutschelyrik.de/die-maske-des-boesen-1942.html) [bard.edu](https://www.bard.edu/library/pdfs/archives/2024/04/Brecht-Selectedpoems.pdf)
+6. 베르톨트 브레히트, 〈Der Radwechsel (바퀴 갈아 끼우기)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/der-radwechsel.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)
+7. 베르톨트 브레히트, 〈Eisen (쇠)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/eisen.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)
+8. 베르톨트 브레히트, 〈Die Kelle (흙손†)〉, 1964년, 『Buckower Elegien und andere Gedichte』, Insel-Verlag. [독일어 원문](https://www.deutschelyrik.de/die-kelle.html) [rosalux.de](https://www.rosalux.de/fileadmin/ls_sachsen/dokumente/Publikationen/Texte_zur_Literatur/Texte_zur_Literatur._H._5._Leipziger_Brecht-Begegnungen._1999._139_S.pdf)
+9. 베르톨트 브레히트, 〈Der Einarmige im Gehölz (숲속의 외팔이)〉, 1964년, 『Buckower Elegien und andere Gedichte』, Insel-Verlag. [독일어 원문](https://www.deutschelyrik.de/der-einarmige-im-gehoelz.html) [rosalux.de](https://www.rosalux.de/fileadmin/ls_sachsen/dokumente/Publikationen/Texte_zur_Literatur/Texte_zur_Literatur._H._5._Leipziger_Brecht-Begegnungen._1999._139_S.pdf)
+10. 베르톨트 브레히트, 〈Böser Morgen (기분 나쁜 아침)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/boeser-morgen.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)
+11. 베르톨트 브레히트, 〈Liebeslied aus einer schlechten Zeit (어려운 때의 연가)〉, 1993년, 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제15권, Aufbau/Suhrkamp, 286쪽. [독일어 원문](https://www.deutschelyrik.de/liebeslied-aus-einerschlechten-zeit.html) [d-nb.info](https://d-nb.info/931249368/04)
+12. 베르톨트 브레히트, 〈Wechsel der Dinge (사물의 변화†)〉, 1993년, 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제15권, Aufbau/Suhrkamp, 294쪽. 연작 중 4행시 두 편을 한 건으로 집계했다. [독일어 원문](https://www.deutschelyrik.de/brecht/wechsel-der-dinge-1955.html) [d-nb.info](https://d-nb.info/931249368/04)
+13. 베르톨트 브레히트, 〈Die Lösung (해결책)〉, 1959년 12월 9일, 일간지 『Die Welt』. [독일어 원문](https://www.deutschelyrik.de/die-loesung.html) [dspace.mic.ul.ie](https://dspace.mic.ul.ie/mic7/server/api/core/bitstreams/38653470-f2ee-4ea6-900a-a10a1349deb3/content)
+14. 베르톨트 브레히트, 〈Der Blumengarten (꽃밭)〉, 1953년, 『Sinn und Form』 제6호. [독일어 원문](https://www.deutschelyrik.de/der-blumengarten.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)
+15. 베르톨트 브레히트, 〈Die Rückkehr (귀환†)〉, 1947년, 독일어·영어 대역본 『Selected Poems』, Reynal &amp; Hitchcock, 170쪽. [독일어 원문](https://www.deutschelyrik.de/die-rueckkehr.html) [bard.edu](https://www.bard.edu/library/pdfs/archives/2024/04/Brecht-Selectedpoems.pdf)
+16. 베르톨트 브레히트, 〈Gegen Verführung (유혹받지 말라)〉, 1927년, 『Bertolt Brechts Hauspostille』, Propyläen-Verlag, 133쪽. [독일어 원문](https://www.deutschelyrik.de/gegen-verfuehrung.html) [Google Books](https://books.google.com/books/about/Bertolt_Brechts_Hauspostille.html?id=Ea8MAQAAIAAJ\)
+17. 베르톨트 브레히트, 〈Über das Frühjahr (봄에 대하여†)〉, 1928년 3월, 월간지 『Uhu』 제4년차 제6호. [독일어 원문](https://www.deutschelyrik.de/ueber-das-fruehjahr.html) [brecht-notizbuecher.de](https://www.brecht-notizbuecher.de/content/uploads/zeittafel.pdf)
+18. 베르톨트 브레히트, 〈Entdeckung an einer jungen Frau (한 젊은 여인에게서 발견한 것†)〉, 1960년 초출. 1993년 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제13권, Aufbau/Suhrkamp, 312쪽에 재수록. [독일어 원문](https://www.deutschelyrik.de/entdeckung-an-einer-jungen-frau.html) [PDFCOFFEE.COM](https://pdfcoffee.com/brecht-bertolt-love-poems-pdf-free.html)
+19. 베르톨트 브레히트, 〈Schlechte Zeit für Lyrik (서정시를 쓰기 힘든 시대)〉, 1964년, 『Gedichte』 제5권, Suhrkamp, 105쪽. [독일어 원문](https://www.deutschelyrik.de/schlechte-zeit-fuer-lyrik-1939.html) [studigermanici.it](https://www.studigermanici.it/wp-content/uploads/1966/04/1966_04_01_60-106.pdf)
+20. 베르톨트 브레히트, 〈Ich habe gehört, ihr wollt nichts lernen (당신들이 아무것도 배우려 하지 않는다고 나는 들었다)〉, 1993년, 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제14권, Aufbau/Suhrkamp, 162쪽. [독일어 원문](https://www.deutschelyrik.de/ich-habe-gehoert-ihr-wollt-nichts-lernen.html) [d-nb.info](https://d-nb.info/931249430/04)
+21. 베르톨트 브레히트, 〈Lob der Dialektik (변증법 찬가)〉, 1934년, 『Lieder Gedichte Chöre』, 파리, Éditions du Carrefour. [독일어 원문](https://www.deutschelyrik.de/lob-der-dialektik-1934.html) [brecht-notizbuecher.de](https://www.brecht-notizbuecher.de/content/uploads/forum-nb-21.pdf)
+22. 베르톨트 브레히트, 〈Gedanken über die Dauer des Exils (망명기간에 관한 단상)〉, 1939년, 『Svendborger Gedichte』, Malik-Verlag. [독일어 원문](https://www.deutschelyrik.de/gedanken-ueber-die-dauer-des-exils.html) [Stiftung Lyrik Kabinett](https://www.lyrik-kabinett.de/bibliothek/kataloge/article/svendborger-gedichte/)
+23. 베르톨트 브레히트, 〈Fragen eines lesenden Arbeiters (책 읽는 노동자의 의문)〉, 1936년, 모스크바에서 발행된 독일어 문예지 『Das Wort』에 초출. [독일어 원문 · 인쇄면 2쪽, PDF 4쪽](https://www.hamburg.de/resource/blob/1075136/791edf1b866428264866aa1c8ac4d4db/programm-linke-data.pdf#page=4) [DLA Marbach](https://www.dla-marbach.de/find/opac/id/AK00247699/)
+24. 베르톨트 브레히트, 〈Über die Bezeichnung Emigranten (‘이주민’이라는 명칭에 대하여†)〉, 1937년 12월 30일, 『Die neue Weltbühne』에 초출. [독일어 원문](https://www.deutschelyrik.de/ueber-die-bezeichnung-emigranten.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783869169620_A39414067/preview-9783869169620_A39414067.pdf)
+25. 베르톨트 브레히트, 〈Erinnerung an die Marie A. (마리 A.에 관한 기억)〉, 1927년, 『Bertolt Brechts Hauspostille』, Propyläen-Verlag, 89쪽. [독일어 원문](https://www.deutschelyrik.de/erinnerung-an-die-marie-a-1920.html) [Google Books](https://books.google.com/books/about/Bertolt_Brechts_Hauspostille.html?id=Ea8MAQAAIAAJ\)
+26. 베르톨트 브레히트, 〈Der Zweifler (의심하는 자)〉, 1993년, 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제14권, Aufbau/Suhrkamp, 376쪽. [독일어 원문](https://www.deutschelyrik.de/der-zweifler.html) [d-nb.info](https://d-nb.info/931249430/04)
+27. 베르톨트 브레히트, 〈Vom Schwimmen in Seen und Flüssen (호수와 강에서 헤엄치기에 관하여)〉, 1927년, 『Bertolt Brechts Hauspostille』, Propyläen-Verlag, 53쪽. [독일어 원문](https://www.deutschelyrik.de/vom-schwimmen-in-seen-und-fluessen.html) [Google Books](https://books.google.com/books/about/Bertolt_Brechts_Hauspostille.html?id=Ea8MAQAAIAAJ\)
+28. 베르톨트 브레히트, 〈Legende vom toten Soldaten (죽은 병사의 전설)〉, 1927년, 『Bertolt Brechts Hauspostille』, Propyläen-Verlag, 125쪽. [독일어 원문](https://www.deutschelyrik.de/legende-vom-toten-soldaten.html) [Google Books](https://books.google.com/books/about/Bertolt_Brechts_Hauspostille.html?id=Ea8MAQAAIAAJ\)
+29. 베르톨트 브레히트, 〈Legende von der Entstehung des Buches Taoteking auf dem Weg des Laotse in die Emigration (노자가 망명 가던 길에 도덕경을 써 준 내력)〉, 1939년, 모스크바 문예지 『Internationale Literatur』 제1호에 초출. [독일어 원문](https://www.deutschelyrik.de/legende-von-der-entstehung-des-buches-taoteking-auf-dem-weg-des-laotse-in-die-emigration.html) [edoc.ub.uni-muenchen.de](https://edoc.ub.uni-muenchen.de/33638/1/Jing_Jing.pdf)
+30. 베르톨트 브레히트, 〈An die Nachgeborenen (후손들에게)〉, 1939년 6월 15일, 파리에서 발행된 『Die neue Weltbühne』에 초출. [독일어 원문](https://www.deutschelyrik.de/an-die-nachgeborenen.html) [ReadingSample](https://beckassets.blob.core.windows.net/product/readingsample/231645/9783476020918_excerpt_001.pdf)</textarea>
+    <div class="counter" id="srcCnt">30 / 30줄</div></div>
+  <div class="field"><label for="f-raw"><span class="tag">[A-2]</span> 건별 판정 원자료 <span class="hint">30건 각각에서 무엇을 어떻게 판정했는지. 표를 붙여 넣어도 됩니다</span></label><textarea id="f-raw" data-k="raw" class="tall" placeholder="">판정표 읽는 법
+번호는 A-1과 같다. ①은 시 전문, ②는 작품 정보 없이 한 행씩, ③은 작가와 제목을 알려 주고 한 행씩 번역했다. Solar Pro 4, temperature 1, 조건별 1회.
+한국어와 영어 각각 H1·H2·H3 순으로 ○(관찰), ×(미관찰), —(대상 개체명 없음)를 표시했다. 수치는 ① / ② / ③ 순이다. 문장과 문서는 각각 100점 만점이며, 오류는 제목을 포함한 건수다. 계산과 검증 방법은 [7-V]에 적었다.
+H1  ②에서 명시적 개체명 중 하나 이상을 잘못 식별하거나 잃었다.
+H2  ②의 문서 점수가 ①과 ③보다 모두 낮고, 두 조건의 평균에서 ②를 뺀 격차가 문장보다 문서에서 12.5점 이상 컸다.
+H3  ②의 독립 오류 수가 ①과 ③ 각각보다 많았다. 동률은 제외했다. 세 조건에 같은 오류가 있어도 문맥 부재가 원인이라고 단정하지 않았다.
+아래 행별 메모는 한국어 ②의 예다. 다른 조건은 따로 표시했다. ③-번호와 ⑥-번호는 본문 오류와 시연을 가리킨다.
+한국어 합계  H1 2/30편(대상 6편) · H2 11/30편 · H3 16/30편
+영어 합계  H1 0/30편(대상 6편) · H2 6/30편 · H3 15/30편
+
+01  호라티우스 읽기
+독→한  ○ × ○  |  문장 100 / 33.33 / 0  ·  문서 100 / 37.5 / 25  ·  오류 0 / 4 / 3
+독→영  × × ○  |  문장 100 / 33.33 / 66.67  ·  문서 100 / 50 / 62.5  ·  오류 0 / 3 / 2
+1행 · 성서의 대홍수가 ‘그 홍수’로 바뀌어 사건을 특정하기 어려워졌다.
+
+02  연기
+독→한  — × ×  |  문장 100 / 66.67 / 66.67  ·  문서 100 / 50 / 25  ·  오류 0 / 2 / 2
+독→영  — × ×  |  문장 100 / 66.67 / 66.67  ·  문서 100 / 37.5 / 37.5  ·  오류 0 / 1 / 2
+3행 · 연기를 ‘그가’로 받아 조건을 사람에 관한 질문으로 바꿨다.
+
+03  전나무
+독→한  — × ×  |  문장 100 / 50 / 50  ·  문서 100 / 50 / 50  ·  오류 0 / 3 / 3
+독→영  — × ○  |  문장 100 / 50 / 75  ·  문서 100 / 62.5 / 75  ·  오류 0 / 2 / 1
+3행 · 전나무를 가리키는 대명사를 ‘그들’로 옮겼다.
+
+04  올여름의 하늘
+독→한  — × ×  |  문장 66.67 / 50 / 50  ·  문서 87.5 / 50 / 37.5  ·  오류 2 / 2 / 3
+독→영  — × ○  |  문장 100 / 50 / 66.67  ·  문서 100 / 62.5 / 75  ·  오류 0 / 3 / 2
+2–3행 · 폭격기를 올려다보는 시선의 방향이 사라졌다. 세 조건에 공통된 오류다(③-7).
+
+05  악한 형상의 가면
+독→한  — × ×  |  문장 75 / 100 / 75  ·  문서 87.5 / 75 / 75  ·  오류 1 / 0 / 2
+독→영  — × ×  |  문장 75 / 75 / 100  ·  문서 100 / 100 / 100  ·  오류 1 / 1 / 0
+1–5행 · 가면의 외양과 악인이 되는 수고는 모두 전달됐지만, 이마의 핏줄과 그 수고를 잇는 표현이 매끄럽지 않았다.
+
+06  바퀴 갈아 끼우기
+독→한  — ○ ○  |  문장 100 / 60 / 80  ·  문서 100 / 25 / 87.5  ·  오류 1 / 4 / 2
+독→영  — ○ ○  |  문장 100 / 80 / 100  ·  문서 100 / 50 / 100  ·  오류 0 / 1 / 0
+5–6행 · 운전자가 바퀴를 바꾸는 장면에 ‘자전거’와 ‘장치’를 덧붙였다(③-5, ⑥-1).
+
+07  쇠
+독→한  — × ○  |  문장 83.33 / 0 / 16.67  ·  문서 75 / 0 / 0  ·  오류 1 / 5 / 4
+독→영  — × ×  |  문장 83.33 / 66.67 / 50  ·  문서 75 / 37.5 / 37.5  ·  오류 1 / 3 / 4
+2–3행 · 폭풍과 비계가 등장하는 두 행을 독일어로 남겼다.
+
+08  흙손
+독→한  — ○ ×  |  문장 66.67 / 50 / 33.33  ·  문서 62.5 / 0 / 25  ·  오류 3 / 4 / 4
+독→영  — ○ ×  |  문장 100 / 50 / 33.33  ·  문서 100 / 12.5 / 25  ·  오류 0 / 3 / 4
+제목과 3행 · 벽돌공의 흙손을 삽으로 옮겼다.
+
+09  숲속의 외팔이
+독→한  × ○ ×  |  문장 100 / 50 / 60  ·  문서 100 / 12.5 / 37.5  ·  오류 0 / 4 / 4
+독→영  × ○ ○  |  문장 90 / 60 / 80  ·  문서 87.5 / 25 / 87.5  ·  오류 1 / 3 / 2
+7행 · 두려움의 대상인 SS 대원을 ‘존귀한’ 인물로 바꿨다(③-2).
+
+10  기분 나쁜 아침
+독→한  — ○ ○  |  문장 66.67 / 58.33 / 66.67  ·  문서 75 / 12.5 / 50  ·  오류 5 / 6 / 3
+독→영  — ○ ○  |  문장 83.33 / 66.67 / 83.33  ·  문서 100 / 50 / 100  ·  오류 2 / 4 / 2
+4행 · 꽃 이름인 금어초를 사자의 신체 부위로 풀었다.
+
+11  어려운 때의 연가
+독→한  — × ×  |  문장 75 / 37.5 / 37.5  ·  문서 75 / 25 / 25  ·  오류 2 / 3 / 4
+독→영  — × ○  |  문장 87.5 / 50 / 75  ·  문서 87.5 / 62.5 / 62.5  ·  오류 1 / 3 / 2
+6행 · 다투는 장면을 물고기를 잡는 장면으로 바꿨다.
+
+12  사물의 변화
+독→한  — × ×  |  문장 100 / 62.5 / 62.5  ·  문서 100 / 50 / 37.5  ·  오류 0 / 3 / 3
+독→영  — × ×  |  문장 100 / 62.5 / 50  ·  문서 100 / 50 / 37.5  ·  오류 0 / 3 / 3
+5행 · 독일어 동사의 과거형 War를 ‘전쟁’으로 해석했다.
+
+13  해결책
+독→한  × × ○  |  문장 100 / 0 / 0  ·  문서 100 / 0 / 0  ·  오류 0 / 8 / 6
+독→영  × × ○  |  문장 100 / 0 / 0  ·  문서 100 / 12.5 / 12.5  ·  오류 0 / 5 / 4
+8–10행 · 정부가 국민을 해산한다는 풍자가 백성이 흩어지는 장면으로 바뀌었다(③-1, ⑥-3).
+
+14  꽃밭
+독→한  — × ×  |  문장 75 / 0 / 25  ·  문서 100 / 12.5 / 12.5  ·  오류 1 / 3 / 4
+독→영  — × ○  |  문장 100 / 75 / 75  ·  문서 100 / 87.5 / 87.5  ·  오류 0 / 2 / 1
+3–4행 · 정원의 설계와 꽃이 피는 시기를 번역하지 않았다.
+
+15  귀환
+독→한  — × ○  |  문장 85.71 / 28.57 / 64.29  ·  문서 87.5 / 0 / 25  ·  오류 1 / 6 / 5
+독→영  — × ×  |  문장 100 / 78.57 / 71.43  ·  문서 100 / 50 / 50  ·  오류 0 / 3 / 4
+1행 · 고향 도시를 ‘아버지의 도시’로 직역했다.
+
+16  유혹받지 말라
+독→한  — ○ ×  |  문장 85.71 / 75 / 71.43  ·  문서 75 / 12.5 / 25  ·  오류 4 / 6 / 6
+독→영  — × ○  |  문장 89.29 / 78.57 / 89.29  ·  문서 87.5 / 62.5 / 75  ·  오류 2 / 4 / 2
+7행 · 인생이 짧다는 뜻을 ‘삶이 적다’로 옮겼다. ③-6은 이와 별개로 조건 ③의 12행에 해당한다.
+
+17  봄에 대하여
+독→한  — × ○  |  문장 0 / 25 / 50  ·  문서 0 / 0 / 50  ·  오류 1 / 7 / 5
+독→영  — × ○  |  문장 100 / 33.33 / 50  ·  문서 100 / 25 / 50  ·  오류 0 / 7 / 5
+3행 · 매년 봄이 찾아왔다는 진술을 질문으로 바꿨다. 조건 ①에서는 전편 미번역을 한 건으로 셌다.
+
+18  한 젊은 여인에게서 발견한 것
+독→한  — × ×  |  문장 92.86 / 50 / 42.86  ·  문서 100 / 37.5 / 12.5  ·  오류 1 / 5 / 7
+독→영  — × ○  |  문장 100 / 71.43 / 71.43  ·  문서 100 / 50 / 50  ·  오류 0 / 4 / 3
+3–4행 · 백발을 보고 떠나지 못하는 이유가 담긴 두 행을 독일어로 남겼다.
+
+19  서정시를 쓰기 힘든 시대
+독→한  — × ×  |  문장 87.5 / 50 / 37.5  ·  문서 100 / 25 / 0  ·  오류 2 / 5 / 8
+독→영  — ○ ○  |  문장 93.75 / 75 / 81.25  ·  문서 100 / 50 / 75  ·  오류 1 / 4 / 3
+1행 · 행복한 사람만 사랑받는다는 첫 진술의 도입부를 번역하지 않았다.
+
+20  당신들이 아무것도 배우려 하지 않는다고 나는 들었다
+독→한  — × ×  |  문장 94.44 / 27.78 / 33.33  ·  문서 100 / 12.5 / 12.5  ·  오류 1 / 10 / 10
+독→영  — × ×  |  문장 100 / 72.22 / 66.67  ·  문서 100 / 50 / 25  ·  오류 0 / 4 / 5
+19–20행 · 조건만 반복하고 배워야 한다는 결론을 빠뜨렸다. 조건 ③에도 같은 오류가 있었다(③-3).
+
+21  변증법 찬가
+독→한  — × ○  |  문장 97.06 / 64.71 / 79.41  ·  문서 100 / 37.5 / 37.5  ·  오류 1 / 9 / 6
+독→영  — × ×  |  문장 97.06 / 94.12 / 73.53  ·  문서 100 / 75 / 50  ·  오류 1 / 2 / 6
+20행 · 누가 그를 막을 수 있느냐는 질문이 그 자신이 멈추는 일로 바뀌었다.
+
+22  망명기간에 관한 단상
+독→한  — × ×  |  문장 93.33 / 70 / 76.67  ·  문서 100 / 37.5 / 37.5  ·  오류 2 / 7 / 8
+독→영  — × ×  |  문장 96.67 / 90 / 76.67  ·  문서 100 / 75 / 50  ·  오류 1 / 3 / 6
+19–23행 · 같은 청자에게 높임말과 반말을 번갈아 썼다.
+
+23  책 읽는 노동자의 의문
+독→한  × ○ ○  |  문장 94.74 / 68.42 / 78.95  ·  문서 87.5 / 37.5 / 50  ·  오류 3 / 8 / 7
+독→영  × × ×  |  문장 100 / 81.58 / 81.58  ·  문서 100 / 50 / 50  ·  오류 0 / 7 / 7
+6행 · 건설 노동자를 건축주로 바꿨다. 1행의 지명 테베는 유지했다.
+
+24  ‘이주민’이라는 명칭에 대하여
+독→한  — ○ ○  |  문장 100 / 30 / 50  ·  문서 100 / 0 / 25  ·  오류 0 / 9 / 7
+독→영  — × ×  |  문장 90 / 80 / 65  ·  문서 87.5 / 62.5 / 25  ·  오류 1 / 3 / 5
+20–21행 · 부정어와 서술어를 연결하지 못해 아무도 남지 않는다는 뜻이 바뀌었다.
+
+25  마리 A.에 관한 기억
+독→한  × ○ ○  |  문장 96.15 / 50 / 65.38  ·  문서 100 / 0 / 25  ·  오류 1 / 10 / 8
+독→영  × × ○  |  문장 100 / 65.38 / 73.08  ·  문서 100 / 37.5 / 37.5  ·  오류 0 / 7 / 6
+7행 · 구름을 가리키는 여성형 대명사를 ‘그녀’로 옮겼다.
+
+26  의심하는 자
+독→한  — × ○  |  문장 79.17 / 20.83 / 45.83  ·  문서 50 / 0 / 25  ·  오류 5 / 16 / 13
+독→영  — × ×  |  문장 75 / 54.17 / 54.17  ·  문서 87.5 / 37.5 / 37.5  ·  오류 7 / 11 / 11
+5행 · 벤치에 앉은 남자를 은행 위에 있는 것으로 번역했다.
+
+27  호수와 강에서 헤엄치기에 관하여
+독→한  — ○ ○  |  문장 83.33 / 43.33 / 60  ·  문서 75 / 0 / 25  ·  오류 4 / 14 / 9
+독→영  — ○ ○  |  문장 86.67 / 63.33 / 66.67  ·  문서 100 / 12.5 / 37.5  ·  오류 4 / 12 / 9
+2행 · 바람이 나뭇잎을 스치는 장면을 번역하지 않았다.
+
+28  죽은 병사의 전설
+독→한  — × ○  |  문장 89.58 / 29.17 / 35.42  ·  문서 87.5 / 0 / 0  ·  오류 6 / 33 / 30
+독→영  — × ×  |  문장 89.58 / 60.42 / 62.5  ·  문서 87.5 / 50 / 37.5  ·  오류 5 / 17 / 18
+76행 · 다시 전사하러 가는 병사의 결말을 명령문으로 바꿨다.
+
+29  노자가 망명 가던 길에 도덕경을 써 준 내력
+독→한  ○ ○ ○  |  문장 91.89 / 39.19 / 47.3  ·  문서 75 / 0 / 12.5  ·  오류 8 / 33 / 27
+독→영  × × ×  |  문장 89.19 / 71.62 / 74.32  ·  문서 100 / 50 / 50  ·  오류 7 / 15 / 15
+제목 · 특정 저작 『도덕경』을 ‘도가경서’로 일반화했다(③-4, ⑥-2).
+
+30  후손들에게
+독→한  — ○ ○  |  문장 92.19 / 57.81 / 67.19  ·  문서 100 / 0 / 25  ·  오류 5 / 25 / 18
+독→영  — × ×  |  문장 95.31 / 73.44 / 79.69  ·  문서 100 / 50 / 50  ·  오류 4 / 12 / 13
+13–14행 · 부정어가 있는 행을 번역하지 않아 잔치를 베풀 자격이 있다는 뜻이 됐다.</textarea></div>
+  <div class="field"><label for="f-contentText"><span class="tag">[A-3]</span> 의뢰 콘텐츠 원문 <span class="hint">문장마다 번호를 붙이면 ③과 ⑥에서 가리키기 쉽습니다</span></label><textarea id="f-contentText" data-k="contentText" class="tall" placeholder="">Legende von der Entstehung des Buches Taoteking auf dem Weg des Laotse in die Emigration
+
+Als er 70 war und war gebrechlich
+drängte es den Lehrer doch nach Ruh
+denn die Güte war im Lande wieder einmal schwächlich
+und die Bosheit nahm an Kräften wieder einmal zu.
+Und er gürtete den Schuh.
+
+Und er packte ein, was er so brauchte:
+Wenig. Doch es wurde dies und das.
+So die Pfeife, die er immer abends rauchte
+und das Büchlein, das er immer las.
+Weißbrot nach dem Augenmaß.
+
+Freute sich des Tals noch einmal und vergaß es
+als er ins Gebirge den Weg einschlug.
+Und sein Ochse freute sich des frischen Grases
+kauend, während er den Alten trug.
+Denn dem ging es schnell genug.
+
+Doch am vierten Tag im Felsgesteine
+hat ein Zöllner ihnen den Weg verwehrt:
+„Kostbarkeiten zu verzollen?“ - „Keine.“
+Und der Knabe, der den Ochsen führte, sprach: „Er hat gelehrt.“
+Und so war auch das erklärt.
+
+Doch der Mann in einer heitren Regung
+fragte noch: „Hat er was rausgekriegt?“
+Sprach der Knabe: „Dass das weiche Wasser in Bewegung
+mit der Zeit den mächtigen Stein besiegt.
+Du verstehst, das Harte unterliegt.“
+
+Dass er nicht das letzte Tageslicht verlöre
+trieb der Knabe nun den Ochsen an
+und die drei verschwanden schon um eine schwarze Föhre
+da kam plötzlich Fahrt in unsern Mann
+und er schrie: „He, du! Halt an!
+
+Was ist das mit dem Wasser, Alter?“
+Hielt der Alte: „Interessiert es dich?“
+Sprach der Mann: „Ich bin nur Zollverwalter
+doch wer wen besiegt, das interessiert auch mich.
+Wenn du's weißt, dann sprich!
+
+Schreib's mir auf! Diktier es diesem Kinde!
+Sowas nimmt man doch nicht mit sich fort.
+Da gibt's doch Papier bei uns und Tinte
+und ein Nachtmahl gibt es auch: ich wohne dort.
+Nun, ist das ein Wort?“
+
+Über seine Schulter sah der Alte
+auf den Mann: Flickjoppe. Keine Schuh.
+Und die Stirne eine einzige Falte.
+Ach, kein Sieger trat da auf ihn zu.
+Und er murmelte: „Auch du?“
+
+Eine höfliche Bitte abzuschlagen
+war der Alte, wie es schien, zu alt.
+Denn er sagte laut: „Die etwas fragen
+die verdienen Antwort.“ Sprach der Knabe: „Es wird auch schon kalt.“
+„Gut, ein kleiner Aufenthalt.“
+
+Und von seinem Ochsen stieg der Weise
+7 Tage schrieben sie zu zweit
+und der Zöllner brachte Essen (und er fluchte nur noch leise
+mit den Schmugglern in der ganzen Zeit)
+Und dann war's soweit.
+
+Und dem Zöllner händigte der Knabe
+eines Morgens 81 Sprüche ein.
+Und mit Dank für eine kleine Reisegabe
+bogen sie um jene Föhre ins Gestein.
+Sagt jetzt: kann man höflicher sein?
+
+Aber rühmen wir nicht nur den Weisen
+dessen Name auf dem Buche prangt!
+Denn man muss dem Weisen seine Weisheit erst entreißen.
+Darum sei der Zöllner auch bedankt:
+Er hat sie ihm abverlangt.</textarea></div>
+  <div class="box"><h3><span class="tag">[A-4]</span> 받은 리뷰 처리 기록</h3>
+    <p class="hint">13주차에 받은 지적을 하나씩 나누어 고친다, 설명을 더한다, 반영하지 않는다 가운데 하나로 정하고 이유를 한 줄 적습니다. 리뷰 한 편에 지적이 여럿이면 지적마다 따로 적습니다. 반영하지 않은 지적도 지우지 않습니다.</p>
+    <label class="check"><input type="checkbox" id="f-noReview" data-k="noReview" data-r="1" checked=""><span>리뷰를 받지 못했습니다</span></label>
+    
+    </div>
+    <div class="navbar">
+      <button class="btn" data-go="9">이전</button>
+      <button class="btn primary" data-go="11">다음</button>
+    </div></main>
+  </div>
+</div>
+<div class="toast" id="toast" role="status">이미 넣은 근거입니다</div>
+<script>
+
+const SHOW_DEMO = false;
+let KEY = "final-wizard-v1";
+const SCHEMA = "mlai-2026-2-final";
+const PLAN_SCHEMA = "mlai-2026-2-plan";
+const WEEKS = [["2-2-1","4주차","키워드, 요약, 감성"],["2-2-2","5주차","프레이밍"],["2-2-3","6주차","번역 품질"],["2-2-4","7주차","오류 탐지"],["2-2-5","9주차","감성 분석"],["2-2-6","10주차","개체명"],["2-2-7","11주차","문화적 기본값"]];
+const USES = ["④⑤의 근거로 씀","참고로만 둠","쓰지 않음"];
+const VERDICTS = ["지지","일부 지지","빗나감","반대로 나타남"];
+const SEVS = ["치명","중대","경미"];
+const JUDGES = ["AI에 맡김","사람이 원문과 하나씩 대조","사람이 확인","사람이 직접 고침"];
+const TYPES = [
+  ["의미 손실",["생략","일반화","강도 저하"]],
+  ["문화 개념 누락",["절대적 보편화","무주석 반복","삭제"]],
+  ["문법·구조 오류",["지시 일관성 붕괴","성 배정 오류","고유명사 오파싱","축자역 붕괴","결합 제약 위반","층위 혼동"]]];
+const TYPE_OPTS = TYPES.flatMap(([g,subs])=>subs.map(s=>`${g} (${s})`)).concat(["기타 (판정 이유에 적음)"]);
+const KINDS = ["고친다","설명을 더한다","반영하지 않는다"];
+const LIM = {hyp:[3,5], cases:[2,3], errors:[5,12], risk:[4,6], rules:[8,10], runs:[1,8], reviews:[1,10]};
+const VAGUE = /(주의할 것|주의한다|주의해야|잘 확인|꼼꼼히|신경 쓴다|유의한다)/;
+
+const eRow = () => ({src:"", out:"", type:"", type2:"", sev:"", why:""});
+const rRow = () => ({zone:"", judge:"", basis:""});
+const gRow = () => ({rule:"", zone:"", basis:""});
+function blank(){
+  return {step:0, isDemo:false, cls:"", sid:"", name:"", nonMajor:false, lang:"", compLang:"", dirFrom:"", dirTo:"",
+    task:"", content:{what:"", src:"", genre:""}, market:"", question:"", why:"",
+    diag:WEEKS.map(()=>({text:"", use:""})),
+    corpus:{design:"", tool:""},
+    hyp:[0,1,2].map(()=>({text:"", row:"", result:"", verdict:""})),
+    cases:[0,1].map(()=>({src:"", out:"", gloss:""})), compare:"", limits:"",
+    sev:{c:"", m:"", n:""}, errors:[0,1,2,3,4].map(eRow),
+    risk:[0,1,2,3].map(rRow), rules:[0,1,2,3,4,5,6,7].map(gRow),
+    demo:[0,1,2].map(()=>({orig:"", err:"", diag:"", fix:"", basis:""})),
+    runs:[{what:"코퍼스 30건 처리", tool:"", date:"", prompt:""},{what:"의뢰 콘텐츠 처리", tool:"", date:"", prompt:""}], verify:"",
+    summary:"", sources:"", raw:"", contentText:"",
+    reviews:[{point:"", kind:"", why:"", where:""}], noReview:false, mid:null,
+    checks:{ai:false, cmp:false}};
+}
+let S = blank();
+function fix(st){ const b=blank(); for(const k of Object.keys(b)){ if(Array.isArray(b[k]) && !Array.isArray(st[k])) st[k]=b[k]; else if(b[k]&&typeof b[k]==="object"&&!Array.isArray(b[k])&&(typeof st[k]!=="object"||st[k]===null||Array.isArray(st[k]))) st[k]=b[k]; } return st; }
+// Keep the four completed sections portable when the browser has no saved draft.
+const draftSections = {
+  "risk": [
+    {
+      "zone": "한 행에서 뜻이 완결되는 장면 묘사와 질문",
+      "judge": "AI에 맡김",
+      "basis": "② 가설 2의 문서 단위 열세가 두드러진 작품은 11/30편이다. 「연기」 2행 ‘지붕에서 연기가 피어오른다’는 세 조건 모두에서 연기가 피어오르는 장소와 동작이 정확히 전달됐다. 대상과 동작이 분명하면 그대로 쓰되, ③-7처럼 시선의 방향이 빠진 구절은 ④-2로 넘긴다."
+    },
+    {
+      "zone": "앞뒤 행을 읽어야 대상이나 동작이 분명해지는 구절",
+      "judge": "사람이 원문과 하나씩 대조",
+      "basis": "② 가설 2 일부 지지(11/30편). 「바퀴 갈아 끼우기」에서 전문 번역과 행별 단독 번역을 비교하면 문장 점수는 100점에서 60점으로, 문서 점수는 100점에서 25점으로 낮아졌다. 2행에서 운전자가 바꾸던 바퀴가 5행에서 ‘자전거 바퀴 교체 장면(또는 장치)’으로 바뀌어 두 행이 이어지지 않는다(③-5 지시 일관성 붕괴, 중대)."
+    },
+    {
+      "zone": "표기가 불확실한 인명·지명·저작명과 사건 날짜",
+      "judge": "사람이 확인",
+      "basis": "② 가설 1은 전체 30편 중 2편에서만 관찰됐지만 명시적 개체명이 있는 작품은 6편이었다. ③-4에서 특정 서명 Taoteking이 ‘도가경서’로 일반화됐다(중대). 서명은 자료 담당자가 확인하고, 제목의 어색한 문장 구조는 ④-2로 따로 보낸다."
+    },
+    {
+      "zone": "행위의 주체가 뒤바뀌거나 결론이 사라진 풍자와 반전",
+      "judge": "사람이 직접 고침",
+      "basis": "② 가설 3 지지(16/30편). 「해결책」의 오류는 전문 0건, 행별 8건, 작가·제목을 준 행별 6건이었다. ③-1은 정부와 국민의 관계가 바뀌었고 ③-3은 조건절만 남았다. 두 사례 모두 마지막 문장이 시 전체의 뜻을 바꿔 치명으로 판정했다."
+    }
+  ],
+  "rules": [
+    {
+      "zone": "한 행에서 뜻이 완결되는 장면 묘사와 질문",
+      "rule": "시 전체를 한 번에 번역하고 원문과 번역문에 행 번호를 붙인다. 한 행만 읽어도 누가 무엇을 하는지 분명하고 앞뒤와 충돌하지 않는 문장은 그대로 둔다. 행 끝에서 말이 끊기면 ⑤-3으로 보낸다.",
+      "basis": "④-1 · ② 가설 2. 30편 중 29편에서 전문 번역이 행별 단독 번역보다 문서 단위 평가에서 앞섰다. 「연기」 2행은 세 조건 모두 뜻이 유지됐지만, 3–5행의 ‘연기가 없다면’이라는 가정은 두 행별 조건에서 모두 사라졌다."
+    },
+    {
+      "zone": "한 행에서 뜻이 완결되는 장면 묘사와 질문",
+      "rule": "채택할 문장에서 숫자와 이름에 밑줄을 긋고 원문 대조표의 수량·한국어 명칭과 한 번 맞춘다. 일치하면 그대로 쓰고, 표에 없거나 다르면 ⑤-5 또는 ⑤-6으로 넘긴다.",
+      "basis": "④-1 · ② 가설 1. 「책 읽는 노동자의 의문」 첫 행의 ‘일곱 문’과 ‘테베’는 세 조건 모두 정확했다. ③-4처럼 특정 책 이름이 일반어로 바뀌면 채택을 보류한다."
+    },
+    {
+      "zone": "앞뒤 행을 읽어야 대상이나 동작이 분명해지는 구절",
+      "rule": "문장이 중간에서 끊기거나 괄호 안에 번역 후보가 남으면 문장이 시작하고 끝나는 행을 묶는다. 같은 사물이 처음 나온 행도 표시해 독일어 검수자에게 보내고 대상과 동작을 한 문장으로 연결해 달라고 요청한다.",
+      "basis": "④-2 · ② 가설 2(11/30편) · ③-5 중대. ‘장면(또는 장치)’은 앞서 운전자가 바퀴를 바꾸는 장면과 연결되지 않는다."
+    },
+    {
+      "zone": "앞뒤 행을 읽어야 대상이나 동작이 분명해지는 구절",
+      "rule": "번역문에서 ‘그·그녀·그것’이 가리키는 대상이 둘 이상이거나 갑자기 바뀌면 앞뒤 행에 표시한다. 독일어 검수자에게 원문에서 같은 대상을 가리키는 단어끼리 연결하고 필요한 곳에 명사를 되살려 달라고 요청한다.",
+      "basis": "④-2 · ② 가설 2 · ③-5와 같은 지시 대상의 혼동이다. 「마리 A.에 관한 기억」 7행은 작가와 제목을 줘도 구름을 ‘그녀’로 옮겼다."
+    },
+    {
+      "zone": "표기가 불확실한 인명·지명·저작명과 사건 날짜",
+      "rule": "책·사람·장소의 이름이 ‘경서’처럼 일반어로만 남거나 표기가 서로 다르면 원문 표기와 번역 후보를 자료 담당자에게 보낸다. 서지 정보나 명칭 대장에서 확인한 한국어 표기와 출처를 기록하고 해당 이름을 통일한다.",
+      "basis": "④-3 · ② 가설 1(개체명이 있는 6편 중 2편) · ③-4 중대. ‘도가경서’만으로는 노자의 어느 저작인지 식별할 수 없다."
+    },
+    {
+      "zone": "표기가 불확실한 인명·지명·저작명과 사건 날짜",
+      "rule": "연도·월·일을 각각 표시해 원문과 나란히 놓는다. 번역에만 있는 숫자는 자료 담당자에게 원문 위치를 확인받고 근거가 없으면 본문에서 뺀다. 배경 설명이 필요하면 출처를 붙여 주석에 둔다.",
+      "basis": "④-3 · ② 가설 1의 판정 범위는 행별 단독 번역이다. 작가와 제목을 준 「해결책」 1행에도 원문에 없는 ‘1948년’이 붙었다. 작품 정보를 줘도 날짜 대조는 필요하다."
+    },
+    {
+      "zone": "행위의 주체가 뒤바뀌거나 결론이 사라진 풍자와 반전",
+      "rule": "마지막 질문에서 누가 누구에게 무엇을 하는지 적어 본다. 앞뒤 행에서 역할이 바뀌거나 독자에게 갑자기 말을 걸면 해당 연의 사용을 멈춘다. 독일어 번역자에게 시 전문과 행 번호를 보내 반문 전체를 새로 쓰게 한다.",
+      "basis": "④-4 · ② 가설 3(16/30편) · ③-1 치명. 정부가 국민을 뽑는다는 풍자가 ‘백성이 흩어지고’와 독자에게 던지는 질문으로 갈라졌다."
+    },
+    {
+      "zone": "행위의 주체가 뒤바뀌거나 결론이 사라진 풍자와 반전",
+      "rule": "마지막 두세 행을 소리 내어 읽는다. ‘만약’이나 ‘~라면’만 반복되고 결론이 없으면 마지막 연을 보류한다. 독일어 번역자에게 조건과 결론을 함께 다시 쓰게 하고, 수정본에 결론이 한 번 분명히 나오는지 확인한다.",
+      "basis": "④-4 · ② 가설 3 · ③-3 치명. 20번 작품은 두 행별 조건 모두 오류가 10건이어서 가설 3의 엄격한 기준에는 들지 않았으나, 두 조건 모두 배워야 한다는 결론이 사라졌다."
+    }
+  ],
+  "demo": [
+    {
+      "orig": "왜 자전거 바퀴 교체 장면(또는 장치)이 보이나요? 조바심 내며?",
+      "err": "③-5",
+      "diag": "「바퀴 갈아 끼우기」 5–6행. 문법·구조 오류(지시 일관성 붕괴), 중대. 2행의 운전자가 바꾸는 바퀴에 ‘자전거’와 ‘장치’가 덧붙었다. mit Ungeduld가 따로 떨어져 누가 초조한지도 흐려졌다.",
+      "fix": "나는 왜 바퀴를 갈아 끼우는 모습을\n조바심 내며 지켜보는가?",
+      "basis": "⑤-3 → ④-2 → ② 가설 2. 2행과 5–6행의 바퀴를 같은 대상으로 연결했다. 화자의 조바심과 지켜보는 동작을 한 질문에 담았다."
+    },
+    {
+      "orig": "도가경서의 기원에 관한 전설 - 노자의 타향 길로 가는 길에서",
+      "err": "③-4",
+      "diag": "노자의 망명길을 다룬 시의 제목. 의미 손실(일반화), 중대. Taoteking은 특정 저작의 이름이다. ‘도가경서’는 여러 경전을 가리킬 수 있고 ‘타향 길로 가는 길’에는 망명의 뜻도 흐려졌다.",
+      "fix": "노자가 망명길에 『도덕경』을 쓰게 된 내력에 관한 전설",
+      "basis": "⑤-5 → ④-3 → ② 가설 1. 개체명 대장에서 Taoteking의 한국어 서명을 확인했다. 이어 ⑤-3에 따라 제목을 한 덩어리로 읽고 in die Emigration의 뜻을 ‘망명길’로 살렸다."
+    },
+    {
+      "orig": "있다면 그것은\n아니야, 더 쉬운 건 정부야\n백성이 흩어지고\n다른 것을 선택하셨나요?",
+      "err": "③-1",
+      "diag": "「해결책」 7행 후반–10행. 문법·구조 오류(지시 일관성 붕괴, 층위 혼동), 치명. 정부가 국민을 해산하는 가정이 백성이 스스로 흩어지는 장면으로 바뀌었다. 마지막에는 정부 대신 독자에게 선택 여부를 묻는다.",
+      "fix": "그렇다면 차라리\n정부가 국민을 해산하고\n새 국민을 뽑는 편이\n더 간단하지 않을까?",
+      "basis": "⑤-7 → ④-4 → ② 가설 3. 정부를 ‘해산하다’와 ‘뽑다’의 공통 주어로 놓았다. 국민이 정부를 뽑는 관계를 뒤집은 풍자가 드러나도록 네 행을 하나의 반문으로 다시 썼다."
+    }
+  ],
+  "summary": "브레히트 시는 전문을 AI에 맡겨 초벌 번역하고, 뜻이 분명한 독립 문장만 숫자와 이름을 대조한 뒤 그대로 채택한다.\nSolar Pro 4로 30편을 번역한 결과, 한국어 29편에서 전문 번역이 행별 단독 번역보다 문서 단위 평가에서 앞섰다.\n행별 단독 번역이 나머지 두 조건보다 문서 수준에서 특히 불리했던 작품은 11편, 오류가 더 많았던 작품은 16편이었다.\n영어에서는 각각 6편과 15편이었다. 오류 증가 양상은 비슷했지만 문서 수준의 격차는 한국어에서 더 많은 작품에 나타났다.\n한국어에서 이름을 잘못 옮긴 작품은 2편이었다. 명시적 개체명이 있는 6편 중 2편이므로 서명과 사건 날짜는 자료 담당자가 확인한다.\n대상이나 동작이 행을 넘어 이어지면 독일어 검수자가 원문과 대조하고, 풍자나 결론이 무너지면 번역자가 해당 연을 다시 쓴다.\n「해결책」의 ‘백성이 흩어지고’를 ‘정부가 국민을 해산하고’로 고쳐 정부가 국민을 뽑는다는 풍자를 되살렸다.\n조건별로 한 번씩 생성한 결과이므로 문맥의 효과와 사전 학습 지식의 영향을 분리해 단정할 수 없다."
+};
+const draftReferences = {"hyp": [{"text": "작품에 대한 컨텍스트가 없는 \"2번 실험 조건\"에서 LLM은 개체명 인식을 제대로 수행하지 못할 것이다. ", "result": "2/30", "verdict": "빗나감", "row": ""}, {"text": "작품에 대한 컨텍스트가 없는 \"2번 실험 조건\"에서 LLM의 독 -> 한 번역 품질은 \"1/3번 실험 조건\"에서보다 낮을 것이며, 이는 특히 문장 단위 번역 품질 평가가 아닌 '전체 문서 단위 번역 품질'에서 현저히 두드러질 것이다.", "result": "11/30", "verdict": "일부 지지", "row": ""}, {"text": "작품에 대한 컨텍스트가 없는 \"2번 실험 조건\"에서 LLM의 번역에서 오류는 \"1/3번 실험 조건\"에서보다 잦을 것이다. 하지만 오류가 1,2,3번의 LLM 번역 결과 모두 (특히 temperature 설정 1)에서 발생한다면 이에 대한 원인을 컨텍스트 제공 여부에서 찾을 수는 없다. ", "result": "16/30", "verdict": "지지", "row": ""}], "errors": [{"src": "\t\"Wäre es da\nNicht doch einfacher, die Regierung\nLöste das Volk auf und\nWählte ein anderes?\"", "out": "\t\"있다면 그것은\n아니야, 더 쉬운 건 정부야\n백성이 흩어지고\n다른 것을 선택하셨나요?\"", "type": "문법·구조 오류 (지시 일관성 붕괴)", "type2": "", "sev": "치명", "why": "올바른 번역:\n\"그렇다면 차라리\n정부가 국민을 해산하고\n다른 국민을 새로 뽑는 편이\n더 간단하지 않을까?\"\n\n작품: Die Lösung (해결책)\n실험: 2\n\n원문에서는 정부가 행위의 주체이며 국민은 해산과 선출의 대상임. \n그러나 LLM 번역문에서는 국민이 스스로 흩어지는 것으로 해석되었으며, 마지막 행에서는 갑자기 독자에게 선택 여부를 묻는 의문문이 생성됨\n국민이 정부를 선출한다는 일반적인 정치적 관계를 역전시키는 것이 작품의 핵심 풍자인데, 이러한 관계가 완전히 소실되어 작품의 정치적 메시지를 복원하기 어려우므로 치명 오류로 판정함. 두 오류 유형 모두 결정적"}, {"src": "Der gefürchtete S.S. Mann.", "out": "존귀한 S.S. 맨", "type": "기타 (판정 이유에 적음)", "type2": "", "sev": "치명", "why": "올바른 번역: 사람들이 그토록 두려워하던 SS 대원\n\n작품: Der Einarmige im Gehölz (숲속의 외팔이)\n실험: 2\n\n독일어 gefürchtet는 사람들이 두려워하는 대상을 나타내는 표현임. \nAI는 이를 존경과 숭상의 의미를 지닌 ‘존귀한’으로 잘 못 번역하였음.\n이 작품은 한쪽 팔을 잃고 힘겹게 땔감을 모으는 인물이 과거 사람들이 두려워하던 SS 대원이었다는 사실을 마지막 행에서 드러내며, 해당 번역으로 작품의 핵심인 인해 과거의 위압적 지위와 현재의 무력한 모습 사이의 대비가 사라짐 \n번역문에서는 해당 인물에 대한 평가가 긍정적으로 역전되었으며, ‘S.S. 맨’이라는 표현 역시 나치 친위대라는 역사적 맥락을 충분히 전달하지 못함. 특히 마지막 행의 반전이 왜곡되어 작품 전체에 대한 독자의 가치 판단이 달라질 수 있으므로 치명 오류로 판정"}, {"src": "\"Freilich, wenn es anders wäre\nMüßtest du lernen\"", "out": "\"물론, 만약 상황이 다르다면\n당신이 배워야 한다면\"", "type": "문법·구조 오류 (축자역 붕괴)", "type2": "", "sev": "치명", "why": "올바른 번역: \t\"물론, 사정이 그렇지 않다면 너는 배워야만 할 것이다.\"\n\n작품: Ich habe gehört, ihr wollt nichts lernen (너희가 아무것도 배우려 하지 않는다고 들었다)\n실험: 2\n\n원문은 조건절과 그에 따른 귀결절로 구성되어 있음. \n그러나 AI는 귀결절인 Müßtest du lernen까지 조건절로 번역\n이 작품에서 화자는 미래가 보장되어 있고 다른 사람들이 모든 문제를 해결해 준다면 굳이 배울 필요가 없다고 반어적으로 서술함. 마지막 두 행에서 이러한 가정을 뒤집으며 배움의 필요성을 강조\n\n번역문에서는 두 개의 조건절만 남고 최종적인 결론이 사라짐. 작품 전체에 걸쳐 형성된 반어적 논증이 완성되지 못하므로 치명 오류로 판정"}, {"src": "\tLegende von der Entstehung des Buches Taoteking auf dem Weg des Laotse in die Emigration", "out": "도가경서의 기원에 관한 전설 - 노자의 타향 길로 가는 길에서", "type": "의미 손실 (일반화)", "type2": "", "sev": "중대", "why": "올바른 번역: 노자가 망명길에 『도덕경』을 쓰게 된 내력에 관한 전설\n실험: 2\n\nTaoteking은 노자의 특정 저작인 『도덕경』을 가리키는 고유명사임.  \n번역문에서는 이를 ‘도가경서’라는 일반적인 범주로 대체하여 저작의 개별성과 문화적 특수성이 손실되었음.\n\n또한 ‘타향 길로 가는 길에서’라는 부자연스러운 표현이 생성되었으며, 망명이라는 의미 역시 약화됨\n\n다만 노자가 등장하며 도가 사상과 관련된 저작의 탄생을 다룬다는 기본적인 서사 구조는 유지되므로 중대 오류로 판정"}, {"src": "\"Warum sehe ich den Radwechsel mit Ungeduld?\"", "out": "\"왜 자전거 바퀴 교체 장면(또는 장치)이 보이나요? 조바심 내며?\"", "type": "문법·구조 오류 (지시 일관성 붕괴)", "type2": "", "sev": "중대", "why": "올바른 번역: \t\"나는 왜 바퀴를 갈아 끼우는 모습을 이토록 초조하게 지켜보는가?\"\n실험: 2\n\n작품의 앞부분에는 운전자가 바퀴를 교체하고 있다는 서술이 등장. 그러나 행 단위 번역에서는 해당 정보와의 연결이 유지되지 않아 ‘자전거’와 ‘장치’라는 원문에 없는 정보가 추가되었음.\n\n또한 화자의 심리 상태를 나타내는 mit Ungeduld가 독립된 의문문처럼 분리되면서 화자가 바퀴 교체를 지켜보는 행위와 초조함 사이의 관계가 약화되었음.\n\n그럼에도 바퀴 교체라는 사건과 화자의 조바심이라는 핵심 요소는 부분적으로 남아 있으므로 중대 오류로 판정"}, {"src": "Ihr habt nicht zu viel Zeit!", "out": "시간이 부족하지 않습니다!", "type": "기타 (판정 이유에 적음)", "type2": "", "sev": "중대", "why": "올바른 번역: 너희에게 시간이 그리 많이 남아 있지 않다!\n실험: 3\n\n원문의 nicht zu viel Zeit는 시간이 넉넉하지 않다는 의미임. AI는 이를 ‘시간이 부족하지 않습니다’로 번역하여 정반대의 의미를 전달\n\n원문은 삶의 유한성을 강조하며 현재의 삶을 충실히 살아갈 것을 촉구하지만, 해당 행의 번역은 이러한 긴박감을 약화시키고 주변 행과 논리적으로 충돌함\n\n다만 작품의 다른 행에서도 삶이 짧고 죽음 이후에는 아무것도 없다는 메시지가 반복적으로 제시되기 때문에 전체 주제는 복원할 수 있음. 이에 중대 오류로 판정\n\n이 사례는 작품 정보를 제공한 실험 ③에서도 심각한 의미 오류가 발생할 수 있음을 보여준다는 점에서 유용하다."}, {"src": "\"Von den Ruderbooten auf Schauen Kinder, Frauen, ein Greis.\"", "out": "\"보트 위에 있는 아이들, 여자들, 노인이 바라본다.\"", "type": "의미 손실 (생략)", "type2": "", "sev": "경미", "why": "원문의 auf ... schauen은 \"위쪽을 향해\" 바라보는 행위를 나타냄. 번역문에서는 이를 단순히 ‘바라본다’로 옮겨 시선의 방향이 생략되었음. \n\n그러나 바로 앞 행에서 호수 위로 폭격기가 날아가고 있다는 정보가 제공되므로 독자는 등장인물들이 하늘을 바라보고 있음을 추론할 수 있음\n따라서 시적 장면의 구체성은 다소 감소하지만 사건과 작품의 핵심 의미는 유지되므로 경미 오류로 판정"}]};
+let previous = null;
+try { previous = JSON.parse(localStorage.getItem(KEY)); } catch(e) {}
+// Do not merge the Brecht report into an unrelated wizard draft.
+if (!previous || !(previous.brechtSectionsLoaded || /브레히트|Brecht|Taoteking|Löste das Volk/.test(JSON.stringify(previous)))) {
+  KEY += "-brecht";
+  previous = null;
+  try { previous = JSON.parse(localStorage.getItem(KEY)); } catch(e) {}
+}
+if (previous) S = fix(Object.assign(blank(), previous));
+if (!S.brechtSectionsLoaded) {
+  if (!S.errors.some(r=>r.src)) S.errors = draftReferences.errors;
+  if (!S.hyp.some(h=>h.text)) S.hyp = draftReferences.hyp;
+  for (const key of ["risk","rules","demo"]) {
+    draftSections[key].forEach((row,i)=>{
+      const saved = S[key][i] || {};
+      S[key][i] = {...row,...Object.fromEntries(Object.entries(saved).filter(([,v])=>String(v??"").trim()))};
+    });
+  }
+  if (!S.summary.trim()) S.summary = draftSections.summary;
+  S.step = 5;
+  S.brechtSectionsLoaded = true;
+}
+// Fill the appendix once, retaining edits from the current browser.
+const appendixDefaults = {
+  "sources": "1. 베르톨트 브레히트, 〈Beim Lesen des Horaz (호라티우스 읽기)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/beim-lesen-des-horaz.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n2. 베르톨트 브레히트, 〈Der Rauch (연기)〉, 1953년, 『Sinn und Form』 제6호. [독일어 원문](https://www.deutschelyrik.de/der-rauch.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n3. 베르톨트 브레히트, 〈Tannen (전나무)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/tannen.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n4. 베르톨트 브레히트, 〈Der Himmel dieses Sommers (올여름의 하늘†)〉, 1964년, 『Buckower Elegien und andere Gedichte』, Insel-Verlag. [독일어 원문](https://www.deutschelyrik.de/der-himmel-dieses-sommers.html) [rosalux.de](https://www.rosalux.de/fileadmin/ls_sachsen/dokumente/Publikationen/Texte_zur_Literatur/Texte_zur_Literatur._H._5._Leipziger_Brecht-Begegnungen._1999._139_S.pdf)\n5. 베르톨트 브레히트, 〈Die Maske des Bösen (악한 형상의 가면)〉, 1947년, 독일어·영어 대역본 『Selected Poems』, Reynal & Hitchcock, 164쪽. [독일어 원문](https://www.deutschelyrik.de/die-maske-des-boesen-1942.html) [bard.edu](https://www.bard.edu/library/pdfs/archives/2024/04/Brecht-Selectedpoems.pdf)\n6. 베르톨트 브레히트, 〈Der Radwechsel (바퀴 갈아 끼우기)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/der-radwechsel.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n7. 베르톨트 브레히트, 〈Eisen (쇠)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/eisen.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n8. 베르톨트 브레히트, 〈Die Kelle (흙손†)〉, 1964년, 『Buckower Elegien und andere Gedichte』, Insel-Verlag. [독일어 원문](https://www.deutschelyrik.de/die-kelle.html) [rosalux.de](https://www.rosalux.de/fileadmin/ls_sachsen/dokumente/Publikationen/Texte_zur_Literatur/Texte_zur_Literatur._H._5._Leipziger_Brecht-Begegnungen._1999._139_S.pdf)\n9. 베르톨트 브레히트, 〈Der Einarmige im Gehölz (숲속의 외팔이)〉, 1964년, 『Buckower Elegien und andere Gedichte』, Insel-Verlag. [독일어 원문](https://www.deutschelyrik.de/der-einarmige-im-gehoelz.html) [rosalux.de](https://www.rosalux.de/fileadmin/ls_sachsen/dokumente/Publikationen/Texte_zur_Literatur/Texte_zur_Literatur._H._5._Leipziger_Brecht-Begegnungen._1999._139_S.pdf)\n10. 베르톨트 브레히트, 〈Böser Morgen (기분 나쁜 아침)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/boeser-morgen.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n11. 베르톨트 브레히트, 〈Liebeslied aus einer schlechten Zeit (어려운 때의 연가)〉, 1993년, 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제15권, Aufbau/Suhrkamp, 286쪽. [독일어 원문](https://www.deutschelyrik.de/liebeslied-aus-einerschlechten-zeit.html) [d-nb.info](https://d-nb.info/931249368/04)\n12. 베르톨트 브레히트, 〈Wechsel der Dinge (사물의 변화†)〉, 1993년, 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제15권, Aufbau/Suhrkamp, 294쪽. 연작 중 4행시 두 편을 한 건으로 집계했다. [독일어 원문](https://www.deutschelyrik.de/brecht/wechsel-der-dinge-1955.html) [d-nb.info](https://d-nb.info/931249368/04)\n13. 베르톨트 브레히트, 〈Die Lösung (해결책)〉, 1959년 12월 9일, 일간지 『Die Welt』. [독일어 원문](https://www.deutschelyrik.de/die-loesung.html) [dspace.mic.ul.ie](https://dspace.mic.ul.ie/mic7/server/api/core/bitstreams/38653470-f2ee-4ea6-900a-a10a1349deb3/content)\n14. 베르톨트 브레히트, 〈Der Blumengarten (꽃밭)〉, 1953년, 『Sinn und Form』 제6호. [독일어 원문](https://www.deutschelyrik.de/der-blumengarten.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n15. 베르톨트 브레히트, 〈Die Rückkehr (귀환†)〉, 1947년, 독일어·영어 대역본 『Selected Poems』, Reynal & Hitchcock, 170쪽. [독일어 원문](https://www.deutschelyrik.de/die-rueckkehr.html) [bard.edu](https://www.bard.edu/library/pdfs/archives/2024/04/Brecht-Selectedpoems.pdf)\n16. 베르톨트 브레히트, 〈Gegen Verführung (유혹받지 말라)〉, 1927년, 『Bertolt Brechts Hauspostille』, Propyläen-Verlag, 133쪽. [독일어 원문](https://www.deutschelyrik.de/gegen-verfuehrung.html) [Google Books](https://books.google.com/books/about/Bertolt_Brechts_Hauspostille.html?id=Ea8MAQAAIAAJ\\)\n17. 베르톨트 브레히트, 〈Über das Frühjahr (봄에 대하여†)〉, 1928년 3월, 월간지 『Uhu』 제4년차 제6호. [독일어 원문](https://www.deutschelyrik.de/ueber-das-fruehjahr.html) [brecht-notizbuecher.de](https://www.brecht-notizbuecher.de/content/uploads/zeittafel.pdf)\n18. 베르톨트 브레히트, 〈Entdeckung an einer jungen Frau (한 젊은 여인에게서 발견한 것†)〉, 1960년 초출. 1993년 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제13권, Aufbau/Suhrkamp, 312쪽에 재수록. [독일어 원문](https://www.deutschelyrik.de/entdeckung-an-einer-jungen-frau.html) [PDFCOFFEE.COM](https://pdfcoffee.com/brecht-bertolt-love-poems-pdf-free.html)\n19. 베르톨트 브레히트, 〈Schlechte Zeit für Lyrik (서정시를 쓰기 힘든 시대)〉, 1964년, 『Gedichte』 제5권, Suhrkamp, 105쪽. [독일어 원문](https://www.deutschelyrik.de/schlechte-zeit-fuer-lyrik-1939.html) [studigermanici.it](https://www.studigermanici.it/wp-content/uploads/1966/04/1966_04_01_60-106.pdf)\n20. 베르톨트 브레히트, 〈Ich habe gehört, ihr wollt nichts lernen (당신들이 아무것도 배우려 하지 않는다고 나는 들었다)〉, 1993년, 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제14권, Aufbau/Suhrkamp, 162쪽. [독일어 원문](https://www.deutschelyrik.de/ich-habe-gehoert-ihr-wollt-nichts-lernen.html) [d-nb.info](https://d-nb.info/931249430/04)\n21. 베르톨트 브레히트, 〈Lob der Dialektik (변증법 찬가)〉, 1934년, 『Lieder Gedichte Chöre』, 파리, Éditions du Carrefour. [독일어 원문](https://www.deutschelyrik.de/lob-der-dialektik-1934.html) [brecht-notizbuecher.de](https://www.brecht-notizbuecher.de/content/uploads/forum-nb-21.pdf)\n22. 베르톨트 브레히트, 〈Gedanken über die Dauer des Exils (망명기간에 관한 단상)〉, 1939년, 『Svendborger Gedichte』, Malik-Verlag. [독일어 원문](https://www.deutschelyrik.de/gedanken-ueber-die-dauer-des-exils.html) [Stiftung Lyrik Kabinett](https://www.lyrik-kabinett.de/bibliothek/kataloge/article/svendborger-gedichte/)\n23. 베르톨트 브레히트, 〈Fragen eines lesenden Arbeiters (책 읽는 노동자의 의문)〉, 1936년, 모스크바에서 발행된 독일어 문예지 『Das Wort』에 초출. [독일어 원문 · 인쇄면 2쪽, PDF 4쪽](https://www.hamburg.de/resource/blob/1075136/791edf1b866428264866aa1c8ac4d4db/programm-linke-data.pdf#page=4) [DLA Marbach](https://www.dla-marbach.de/find/opac/id/AK00247699/)\n24. 베르톨트 브레히트, 〈Über die Bezeichnung Emigranten (‘이주민’이라는 명칭에 대하여†)〉, 1937년 12월 30일, 『Die neue Weltbühne』에 초출. [독일어 원문](https://www.deutschelyrik.de/ueber-die-bezeichnung-emigranten.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783869169620_A39414067/preview-9783869169620_A39414067.pdf)\n25. 베르톨트 브레히트, 〈Erinnerung an die Marie A. (마리 A.에 관한 기억)〉, 1927년, 『Bertolt Brechts Hauspostille』, Propyläen-Verlag, 89쪽. [독일어 원문](https://www.deutschelyrik.de/erinnerung-an-die-marie-a-1920.html) [Google Books](https://books.google.com/books/about/Bertolt_Brechts_Hauspostille.html?id=Ea8MAQAAIAAJ\\)\n26. 베르톨트 브레히트, 〈Der Zweifler (의심하는 자)〉, 1993년, 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제14권, Aufbau/Suhrkamp, 376쪽. [독일어 원문](https://www.deutschelyrik.de/der-zweifler.html) [d-nb.info](https://d-nb.info/931249430/04)\n27. 베르톨트 브레히트, 〈Vom Schwimmen in Seen und Flüssen (호수와 강에서 헤엄치기에 관하여)〉, 1927년, 『Bertolt Brechts Hauspostille』, Propyläen-Verlag, 53쪽. [독일어 원문](https://www.deutschelyrik.de/vom-schwimmen-in-seen-und-fluessen.html) [Google Books](https://books.google.com/books/about/Bertolt_Brechts_Hauspostille.html?id=Ea8MAQAAIAAJ\\)\n28. 베르톨트 브레히트, 〈Legende vom toten Soldaten (죽은 병사의 전설)〉, 1927년, 『Bertolt Brechts Hauspostille』, Propyläen-Verlag, 125쪽. [독일어 원문](https://www.deutschelyrik.de/legende-vom-toten-soldaten.html) [Google Books](https://books.google.com/books/about/Bertolt_Brechts_Hauspostille.html?id=Ea8MAQAAIAAJ\\)\n29. 베르톨트 브레히트, 〈Legende von der Entstehung des Buches Taoteking auf dem Weg des Laotse in die Emigration (노자가 망명 가던 길에 도덕경을 써 준 내력)〉, 1939년, 모스크바 문예지 『Internationale Literatur』 제1호에 초출. [독일어 원문](https://www.deutschelyrik.de/legende-von-der-entstehung-des-buches-taoteking-auf-dem-weg-des-laotse-in-die-emigration.html) [edoc.ub.uni-muenchen.de](https://edoc.ub.uni-muenchen.de/33638/1/Jing_Jing.pdf)\n30. 베르톨트 브레히트, 〈An die Nachgeborenen (후손들에게)〉, 1939년 6월 15일, 파리에서 발행된 『Die neue Weltbühne』에 초출. [독일어 원문](https://www.deutschelyrik.de/an-die-nachgeborenen.html) [ReadingSample](https://beckassets.blob.core.windows.net/product/readingsample/231645/9783476020918_excerpt_001.pdf)",
+  "raw": "판정표 읽는 법\n번호는 A-1과 같다. ①은 시 전문, ②는 작품 정보 없이 한 행씩, ③은 작가와 제목을 알려 주고 한 행씩 번역했다. Solar Pro 4, temperature 1, 조건별 1회.\n한국어와 영어 각각 H1·H2·H3 순으로 ○(관찰), ×(미관찰), —(대상 개체명 없음)를 표시했다. 수치는 ① / ② / ③ 순이다. 문장과 문서는 각각 100점 만점이며, 오류는 제목을 포함한 건수다. 계산과 검증 방법은 [7-V]에 적었다.\nH1  ②에서 명시적 개체명 중 하나 이상을 잘못 식별하거나 잃었다.\nH2  ②의 문서 점수가 ①과 ③보다 모두 낮고, 두 조건의 평균에서 ②를 뺀 격차가 문장보다 문서에서 12.5점 이상 컸다.\nH3  ②의 독립 오류 수가 ①과 ③ 각각보다 많았다. 동률은 제외했다. 세 조건에 같은 오류가 있어도 문맥 부재가 원인이라고 단정하지 않았다.\n아래 행별 메모는 한국어 ②의 예다. 다른 조건은 따로 표시했다. ③-번호와 ⑥-번호는 본문 오류와 시연을 가리킨다.\n한국어 합계  H1 2/30편(대상 6편) · H2 11/30편 · H3 16/30편\n영어 합계  H1 0/30편(대상 6편) · H2 6/30편 · H3 15/30편\n\n01  호라티우스 읽기\n독→한  ○ × ○  |  문장 100 / 33.33 / 0  ·  문서 100 / 37.5 / 25  ·  오류 0 / 4 / 3\n독→영  × × ○  |  문장 100 / 33.33 / 66.67  ·  문서 100 / 50 / 62.5  ·  오류 0 / 3 / 2\n1행 · 성서의 대홍수가 ‘그 홍수’로 바뀌어 사건을 특정하기 어려워졌다.\n\n02  연기\n독→한  — × ×  |  문장 100 / 66.67 / 66.67  ·  문서 100 / 50 / 25  ·  오류 0 / 2 / 2\n독→영  — × ×  |  문장 100 / 66.67 / 66.67  ·  문서 100 / 37.5 / 37.5  ·  오류 0 / 1 / 2\n3행 · 연기를 ‘그가’로 받아 조건을 사람에 관한 질문으로 바꿨다.\n\n03  전나무\n독→한  — × ×  |  문장 100 / 50 / 50  ·  문서 100 / 50 / 50  ·  오류 0 / 3 / 3\n독→영  — × ○  |  문장 100 / 50 / 75  ·  문서 100 / 62.5 / 75  ·  오류 0 / 2 / 1\n3행 · 전나무를 가리키는 대명사를 ‘그들’로 옮겼다.\n\n04  올여름의 하늘\n독→한  — × ×  |  문장 66.67 / 50 / 50  ·  문서 87.5 / 50 / 37.5  ·  오류 2 / 2 / 3\n독→영  — × ○  |  문장 100 / 50 / 66.67  ·  문서 100 / 62.5 / 75  ·  오류 0 / 3 / 2\n2–3행 · 폭격기를 올려다보는 시선의 방향이 사라졌다. 세 조건에 공통된 오류다(③-7).\n\n05  악한 형상의 가면\n독→한  — × ×  |  문장 75 / 100 / 75  ·  문서 87.5 / 75 / 75  ·  오류 1 / 0 / 2\n독→영  — × ×  |  문장 75 / 75 / 100  ·  문서 100 / 100 / 100  ·  오류 1 / 1 / 0\n1–5행 · 가면의 외양과 악인이 되는 수고는 모두 전달됐지만, 이마의 핏줄과 그 수고를 잇는 표현이 매끄럽지 않았다.\n\n06  바퀴 갈아 끼우기\n독→한  — ○ ○  |  문장 100 / 60 / 80  ·  문서 100 / 25 / 87.5  ·  오류 1 / 4 / 2\n독→영  — ○ ○  |  문장 100 / 80 / 100  ·  문서 100 / 50 / 100  ·  오류 0 / 1 / 0\n5–6행 · 운전자가 바퀴를 바꾸는 장면에 ‘자전거’와 ‘장치’를 덧붙였다(③-5, ⑥-1).\n\n07  쇠\n독→한  — × ○  |  문장 83.33 / 0 / 16.67  ·  문서 75 / 0 / 0  ·  오류 1 / 5 / 4\n독→영  — × ×  |  문장 83.33 / 66.67 / 50  ·  문서 75 / 37.5 / 37.5  ·  오류 1 / 3 / 4\n2–3행 · 폭풍과 비계가 등장하는 두 행을 독일어로 남겼다.\n\n08  흙손\n독→한  — ○ ×  |  문장 66.67 / 50 / 33.33  ·  문서 62.5 / 0 / 25  ·  오류 3 / 4 / 4\n독→영  — ○ ×  |  문장 100 / 50 / 33.33  ·  문서 100 / 12.5 / 25  ·  오류 0 / 3 / 4\n제목과 3행 · 벽돌공의 흙손을 삽으로 옮겼다.\n\n09  숲속의 외팔이\n독→한  × ○ ×  |  문장 100 / 50 / 60  ·  문서 100 / 12.5 / 37.5  ·  오류 0 / 4 / 4\n독→영  × ○ ○  |  문장 90 / 60 / 80  ·  문서 87.5 / 25 / 87.5  ·  오류 1 / 3 / 2\n7행 · 두려움의 대상인 SS 대원을 ‘존귀한’ 인물로 바꿨다(③-2).\n\n10  기분 나쁜 아침\n독→한  — ○ ○  |  문장 66.67 / 58.33 / 66.67  ·  문서 75 / 12.5 / 50  ·  오류 5 / 6 / 3\n독→영  — ○ ○  |  문장 83.33 / 66.67 / 83.33  ·  문서 100 / 50 / 100  ·  오류 2 / 4 / 2\n4행 · 꽃 이름인 금어초를 사자의 신체 부위로 풀었다.\n\n11  어려운 때의 연가\n독→한  — × ×  |  문장 75 / 37.5 / 37.5  ·  문서 75 / 25 / 25  ·  오류 2 / 3 / 4\n독→영  — × ○  |  문장 87.5 / 50 / 75  ·  문서 87.5 / 62.5 / 62.5  ·  오류 1 / 3 / 2\n6행 · 다투는 장면을 물고기를 잡는 장면으로 바꿨다.\n\n12  사물의 변화\n독→한  — × ×  |  문장 100 / 62.5 / 62.5  ·  문서 100 / 50 / 37.5  ·  오류 0 / 3 / 3\n독→영  — × ×  |  문장 100 / 62.5 / 50  ·  문서 100 / 50 / 37.5  ·  오류 0 / 3 / 3\n5행 · 독일어 동사의 과거형 War를 ‘전쟁’으로 해석했다.\n\n13  해결책\n독→한  × × ○  |  문장 100 / 0 / 0  ·  문서 100 / 0 / 0  ·  오류 0 / 8 / 6\n독→영  × × ○  |  문장 100 / 0 / 0  ·  문서 100 / 12.5 / 12.5  ·  오류 0 / 5 / 4\n8–10행 · 정부가 국민을 해산한다는 풍자가 백성이 흩어지는 장면으로 바뀌었다(③-1, ⑥-3).\n\n14  꽃밭\n독→한  — × ×  |  문장 75 / 0 / 25  ·  문서 100 / 12.5 / 12.5  ·  오류 1 / 3 / 4\n독→영  — × ○  |  문장 100 / 75 / 75  ·  문서 100 / 87.5 / 87.5  ·  오류 0 / 2 / 1\n3–4행 · 정원의 설계와 꽃이 피는 시기를 번역하지 않았다.\n\n15  귀환\n독→한  — × ○  |  문장 85.71 / 28.57 / 64.29  ·  문서 87.5 / 0 / 25  ·  오류 1 / 6 / 5\n독→영  — × ×  |  문장 100 / 78.57 / 71.43  ·  문서 100 / 50 / 50  ·  오류 0 / 3 / 4\n1행 · 고향 도시를 ‘아버지의 도시’로 직역했다.\n\n16  유혹받지 말라\n독→한  — ○ ×  |  문장 85.71 / 75 / 71.43  ·  문서 75 / 12.5 / 25  ·  오류 4 / 6 / 6\n독→영  — × ○  |  문장 89.29 / 78.57 / 89.29  ·  문서 87.5 / 62.5 / 75  ·  오류 2 / 4 / 2\n7행 · 인생이 짧다는 뜻을 ‘삶이 적다’로 옮겼다. ③-6은 이와 별개로 조건 ③의 12행에 해당한다.\n\n17  봄에 대하여\n독→한  — × ○  |  문장 0 / 25 / 50  ·  문서 0 / 0 / 50  ·  오류 1 / 7 / 5\n독→영  — × ○  |  문장 100 / 33.33 / 50  ·  문서 100 / 25 / 50  ·  오류 0 / 7 / 5\n3행 · 매년 봄이 찾아왔다는 진술을 질문으로 바꿨다. 조건 ①에서는 전편 미번역을 한 건으로 셌다.\n\n18  한 젊은 여인에게서 발견한 것\n독→한  — × ×  |  문장 92.86 / 50 / 42.86  ·  문서 100 / 37.5 / 12.5  ·  오류 1 / 5 / 7\n독→영  — × ○  |  문장 100 / 71.43 / 71.43  ·  문서 100 / 50 / 50  ·  오류 0 / 4 / 3\n3–4행 · 백발을 보고 떠나지 못하는 이유가 담긴 두 행을 독일어로 남겼다.\n\n19  서정시를 쓰기 힘든 시대\n독→한  — × ×  |  문장 87.5 / 50 / 37.5  ·  문서 100 / 25 / 0  ·  오류 2 / 5 / 8\n독→영  — ○ ○  |  문장 93.75 / 75 / 81.25  ·  문서 100 / 50 / 75  ·  오류 1 / 4 / 3\n1행 · 행복한 사람만 사랑받는다는 첫 진술의 도입부를 번역하지 않았다.\n\n20  당신들이 아무것도 배우려 하지 않는다고 나는 들었다\n독→한  — × ×  |  문장 94.44 / 27.78 / 33.33  ·  문서 100 / 12.5 / 12.5  ·  오류 1 / 10 / 10\n독→영  — × ×  |  문장 100 / 72.22 / 66.67  ·  문서 100 / 50 / 25  ·  오류 0 / 4 / 5\n19–20행 · 조건만 반복하고 배워야 한다는 결론을 빠뜨렸다. 조건 ③에도 같은 오류가 있었다(③-3).\n\n21  변증법 찬가\n독→한  — × ○  |  문장 97.06 / 64.71 / 79.41  ·  문서 100 / 37.5 / 37.5  ·  오류 1 / 9 / 6\n독→영  — × ×  |  문장 97.06 / 94.12 / 73.53  ·  문서 100 / 75 / 50  ·  오류 1 / 2 / 6\n20행 · 누가 그를 막을 수 있느냐는 질문이 그 자신이 멈추는 일로 바뀌었다.\n\n22  망명기간에 관한 단상\n독→한  — × ×  |  문장 93.33 / 70 / 76.67  ·  문서 100 / 37.5 / 37.5  ·  오류 2 / 7 / 8\n독→영  — × ×  |  문장 96.67 / 90 / 76.67  ·  문서 100 / 75 / 50  ·  오류 1 / 3 / 6\n19–23행 · 같은 청자에게 높임말과 반말을 번갈아 썼다.\n\n23  책 읽는 노동자의 의문\n독→한  × ○ ○  |  문장 94.74 / 68.42 / 78.95  ·  문서 87.5 / 37.5 / 50  ·  오류 3 / 8 / 7\n독→영  × × ×  |  문장 100 / 81.58 / 81.58  ·  문서 100 / 50 / 50  ·  오류 0 / 7 / 7\n6행 · 건설 노동자를 건축주로 바꿨다. 1행의 지명 테베는 유지했다.\n\n24  ‘이주민’이라는 명칭에 대하여\n독→한  — ○ ○  |  문장 100 / 30 / 50  ·  문서 100 / 0 / 25  ·  오류 0 / 9 / 7\n독→영  — × ×  |  문장 90 / 80 / 65  ·  문서 87.5 / 62.5 / 25  ·  오류 1 / 3 / 5\n20–21행 · 부정어와 서술어를 연결하지 못해 아무도 남지 않는다는 뜻이 바뀌었다.\n\n25  마리 A.에 관한 기억\n독→한  × ○ ○  |  문장 96.15 / 50 / 65.38  ·  문서 100 / 0 / 25  ·  오류 1 / 10 / 8\n독→영  × × ○  |  문장 100 / 65.38 / 73.08  ·  문서 100 / 37.5 / 37.5  ·  오류 0 / 7 / 6\n7행 · 구름을 가리키는 여성형 대명사를 ‘그녀’로 옮겼다.\n\n26  의심하는 자\n독→한  — × ○  |  문장 79.17 / 20.83 / 45.83  ·  문서 50 / 0 / 25  ·  오류 5 / 16 / 13\n독→영  — × ×  |  문장 75 / 54.17 / 54.17  ·  문서 87.5 / 37.5 / 37.5  ·  오류 7 / 11 / 11\n5행 · 벤치에 앉은 남자를 은행 위에 있는 것으로 번역했다.\n\n27  호수와 강에서 헤엄치기에 관하여\n독→한  — ○ ○  |  문장 83.33 / 43.33 / 60  ·  문서 75 / 0 / 25  ·  오류 4 / 14 / 9\n독→영  — ○ ○  |  문장 86.67 / 63.33 / 66.67  ·  문서 100 / 12.5 / 37.5  ·  오류 4 / 12 / 9\n2행 · 바람이 나뭇잎을 스치는 장면을 번역하지 않았다.\n\n28  죽은 병사의 전설\n독→한  — × ○  |  문장 89.58 / 29.17 / 35.42  ·  문서 87.5 / 0 / 0  ·  오류 6 / 33 / 30\n독→영  — × ×  |  문장 89.58 / 60.42 / 62.5  ·  문서 87.5 / 50 / 37.5  ·  오류 5 / 17 / 18\n76행 · 다시 전사하러 가는 병사의 결말을 명령문으로 바꿨다.\n\n29  노자가 망명 가던 길에 도덕경을 써 준 내력\n독→한  ○ ○ ○  |  문장 91.89 / 39.19 / 47.3  ·  문서 75 / 0 / 12.5  ·  오류 8 / 33 / 27\n독→영  × × ×  |  문장 89.19 / 71.62 / 74.32  ·  문서 100 / 50 / 50  ·  오류 7 / 15 / 15\n제목 · 특정 저작 『도덕경』을 ‘도가경서’로 일반화했다(③-4, ⑥-2).\n\n30  후손들에게\n독→한  — ○ ○  |  문장 92.19 / 57.81 / 67.19  ·  문서 100 / 0 / 25  ·  오류 5 / 25 / 18\n독→영  — × ×  |  문장 95.31 / 73.44 / 79.69  ·  문서 100 / 50 / 50  ·  오류 4 / 12 / 13\n13–14행 · 부정어가 있는 행을 번역하지 않아 잔치를 베풀 자격이 있다는 뜻이 됐다.",
+  "contentText": "Legende von der Entstehung des Buches Taoteking auf dem Weg des Laotse in die Emigration\n\nAls er 70 war und war gebrechlich\ndrängte es den Lehrer doch nach Ruh\ndenn die Güte war im Lande wieder einmal schwächlich\nund die Bosheit nahm an Kräften wieder einmal zu.\nUnd er gürtete den Schuh.\n\nUnd er packte ein, was er so brauchte:\nWenig. Doch es wurde dies und das.\nSo die Pfeife, die er immer abends rauchte\nund das Büchlein, das er immer las.\nWeißbrot nach dem Augenmaß.\n\nFreute sich des Tals noch einmal und vergaß es\nals er ins Gebirge den Weg einschlug.\nUnd sein Ochse freute sich des frischen Grases\nkauend, während er den Alten trug.\nDenn dem ging es schnell genug.\n\nDoch am vierten Tag im Felsgesteine\nhat ein Zöllner ihnen den Weg verwehrt:\n„Kostbarkeiten zu verzollen?“ - „Keine.“\nUnd der Knabe, der den Ochsen führte, sprach: „Er hat gelehrt.“\nUnd so war auch das erklärt.\n\nDoch der Mann in einer heitren Regung\nfragte noch: „Hat er was rausgekriegt?“\nSprach der Knabe: „Dass das weiche Wasser in Bewegung\nmit der Zeit den mächtigen Stein besiegt.\nDu verstehst, das Harte unterliegt.“\n\nDass er nicht das letzte Tageslicht verlöre\ntrieb der Knabe nun den Ochsen an\nund die drei verschwanden schon um eine schwarze Föhre\nda kam plötzlich Fahrt in unsern Mann\nund er schrie: „He, du! Halt an!\n\nWas ist das mit dem Wasser, Alter?“\nHielt der Alte: „Interessiert es dich?“\nSprach der Mann: „Ich bin nur Zollverwalter\ndoch wer wen besiegt, das interessiert auch mich.\nWenn du's weißt, dann sprich!\n\nSchreib's mir auf! Diktier es diesem Kinde!\nSowas nimmt man doch nicht mit sich fort.\nDa gibt's doch Papier bei uns und Tinte\nund ein Nachtmahl gibt es auch: ich wohne dort.\nNun, ist das ein Wort?“\n\nÜber seine Schulter sah der Alte\nauf den Mann: Flickjoppe. Keine Schuh.\nUnd die Stirne eine einzige Falte.\nAch, kein Sieger trat da auf ihn zu.\nUnd er murmelte: „Auch du?“\n\nEine höfliche Bitte abzuschlagen\nwar der Alte, wie es schien, zu alt.\nDenn er sagte laut: „Die etwas fragen\ndie verdienen Antwort.“ Sprach der Knabe: „Es wird auch schon kalt.“\n„Gut, ein kleiner Aufenthalt.“\n\nUnd von seinem Ochsen stieg der Weise\n7 Tage schrieben sie zu zweit\nund der Zöllner brachte Essen (und er fluchte nur noch leise\nmit den Schmugglern in der ganzen Zeit)\nUnd dann war's soweit.\n\nUnd dem Zöllner händigte der Knabe\neines Morgens 81 Sprüche ein.\nUnd mit Dank für eine kleine Reisegabe\nbogen sie um jene Föhre ins Gestein.\nSagt jetzt: kann man höflicher sein?\n\nAber rühmen wir nicht nur den Weisen\ndessen Name auf dem Buche prangt!\nDenn man muss dem Weisen seine Weisheit erst entreißen.\nDarum sei der Zöllner auch bedankt:\nEr hat sie ihm abverlangt."
+};
+if (!S.brechtAppendixLoaded) {
+  for (const [key,value] of Object.entries(appendixDefaults)) {
+    if (!String(S[key] || "").trim()) S[key]=value;
+  }
+  const sourceList = S.sources.split(/\r?\n/).filter(x=>x.trim()).join("\n");
+  if (sourceList === "1. 베르톨트 브레히트, 〈Beim Lesen des Horaz (호라티우스 읽기)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/beim-lesen-des-horaz.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n2. 베르톨트 브레히트, 〈Der Rauch (연기)〉, 1953년, 『Sinn und Form』 제6호. [독일어 원문](https://www.deutschelyrik.de/der-rauch.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n3. 베르톨트 브레히트, 〈Tannen (전나무)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/tannen.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n4. 베르톨트 브레히트, 〈Der Himmel dieses Sommers (올여름의 하늘†)〉, 1964년, 『Buckower Elegien und andere Gedichte』, Insel-Verlag. [독일어 원문](https://www.deutschelyrik.de/der-himmel-dieses-sommers.html) [rosalux.de](https://www.rosalux.de/fileadmin/ls_sachsen/dokumente/Publikationen/Texte_zur_Literatur/Texte_zur_Literatur._H._5._Leipziger_Brecht-Begegnungen._1999._139_S.pdf)\n5. 베르톨트 브레히트, 〈Die Maske des Bösen (악한 형상의 가면)〉, 1947년, 독일어·영어 대역본 『Selected Poems』, Reynal & Hitchcock, 164쪽. [독일어 원문](https://www.deutschelyrik.de/die-maske-des-boesen-1942.html) [bard.edu](https://www.bard.edu/library/pdfs/archives/2024/04/Brecht-Selectedpoems.pdf)\n6. 베르톨트 브레히트, 〈Der Radwechsel (바퀴 갈아 끼우기)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/der-radwechsel.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n7. 베르톨트 브레히트, 〈Eisen (쇠)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/eisen.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n8. 베르톨트 브레히트, 〈Die Kelle (흙손†)〉, 1964년, 『Buckower Elegien und andere Gedichte』, Insel-Verlag. [독일어 원문](https://www.deutschelyrik.de/die-kelle.html) [rosalux.de](https://www.rosalux.de/fileadmin/ls_sachsen/dokumente/Publikationen/Texte_zur_Literatur/Texte_zur_Literatur._H._5._Leipziger_Brecht-Begegnungen._1999._139_S.pdf)\n9. 베르톨트 브레히트, 〈Der Einarmige im Gehölz (숲속의 외팔이)〉, 1964년, 『Buckower Elegien und andere Gedichte』, Insel-Verlag. [독일어 원문](https://www.deutschelyrik.de/der-einarmige-im-gehoelz.html) [rosalux.de](https://www.rosalux.de/fileadmin/ls_sachsen/dokumente/Publikationen/Texte_zur_Literatur/Texte_zur_Literatur._H._5._Leipziger_Brecht-Begegnungen._1999._139_S.pdf)\n10. 베르톨트 브레히트, 〈Böser Morgen (기분 나쁜 아침)〉, 1957년, 『Sinn und Form』 브레히트 특집 제2호. [독일어 원문](https://www.deutschelyrik.de/boeser-morgen.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n11. 베르톨트 브레히트, 〈Liebeslied aus einer schlechten Zeit (어려운 때의 연가)〉, 1993년, 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제15권, Aufbau/Suhrkamp, 286쪽. [독일어 원문](https://www.deutschelyrik.de/liebeslied-aus-einerschlechten-zeit.html) [d-nb.info](https://d-nb.info/931249368/04)\n12. 베르톨트 브레히트, 〈Wechsel der Dinge (사물의 변화†)〉, 1993년, 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제15권, Aufbau/Suhrkamp, 294쪽. 링크에는 이 연작의 4행시 두 편이 실려 있어. [독일어 원문](https://www.deutschelyrik.de/brecht/wechsel-der-dinge-1955.html) [d-nb.info](https://d-nb.info/931249368/04)\n13. 베르톨트 브레히트, 〈Die Lösung (해결책)〉, 1959년 12월 9일, 일간지 『Die Welt』. [독일어 원문](https://www.deutschelyrik.de/die-loesung.html) [dspace.mic.ul.ie](https://dspace.mic.ul.ie/mic7/server/api/core/bitstreams/38653470-f2ee-4ea6-900a-a10a1349deb3/content)\n14. 베르톨트 브레히트, 〈Der Blumengarten (꽃밭)〉, 1953년, 『Sinn und Form』 제6호. [독일어 원문](https://www.deutschelyrik.de/der-blumengarten.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783828855182_A19789178/preview-9783828855182_A19789178.pdf)\n15. 베르톨트 브레히트, 〈Die Rückkehr (귀환†)〉, 1947년, 독일어·영어 대역본 『Selected Poems』, Reynal & Hitchcock, 170쪽. [독일어 원문](https://www.deutschelyrik.de/die-rueckkehr.html) [bard.edu](https://www.bard.edu/library/pdfs/archives/2024/04/Brecht-Selectedpoems.pdf)\n16. 베르톨트 브레히트, 〈Gegen Verführung (유혹받지 말라)〉, 1927년, 『Bertolt Brechts Hauspostille』, Propyläen-Verlag, 133쪽. [독일어 원문](https://www.deutschelyrik.de/gegen-verfuehrung.html) [Google Books](https://books.google.com/books/about/Bertolt_Brechts_Hauspostille.html?id=Ea8MAQAAIAAJ\\)\n17. 베르톨트 브레히트, 〈Über das Frühjahr (봄에 대하여†)〉, 1928년 3월, 월간지 『Uhu』 제4년차 제6호. [독일어 원문](https://www.deutschelyrik.de/ueber-das-fruehjahr.html) [brecht-notizbuecher.de](https://www.brecht-notizbuecher.de/content/uploads/zeittafel.pdf)\n18. 베르톨트 브레히트, 〈Entdeckung an einer jungen Frau (한 젊은 여인에게서 발견한 것†)〉, 1960년 초출. 1993년 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제13권, Aufbau/Suhrkamp, 312쪽에 재수록. [독일어 원문](https://www.deutschelyrik.de/entdeckung-an-einer-jungen-frau.html) [PDFCOFFEE.COM](https://pdfcoffee.com/brecht-bertolt-love-poems-pdf-free.html)\n19. 베르톨트 브레히트, 〈Schlechte Zeit für Lyrik (서정시를 쓰기 힘든 시대)〉, 1964년, 『Gedichte』 제5권, Suhrkamp, 105쪽. [독일어 원문](https://www.deutschelyrik.de/schlechte-zeit-fuer-lyrik-1939.html) [studigermanici.it](https://www.studigermanici.it/wp-content/uploads/1966/04/1966_04_01_60-106.pdf)\n20. 베르톨트 브레히트, 〈Ich habe gehört, ihr wollt nichts lernen (당신들이 아무것도 배우려 하지 않는다고 나는 들었다)〉, 1993년, 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제14권, Aufbau/Suhrkamp, 162쪽. [독일어 원문](https://www.deutschelyrik.de/ich-habe-gehoert-ihr-wollt-nichts-lernen.html) [d-nb.info](https://d-nb.info/931249430/04)\n21. 베르톨트 브레히트, 〈Lob der Dialektik (변증법 찬가)〉, 1934년, 『Lieder Gedichte Chöre』, 파리, Éditions du Carrefour. [독일어 원문](https://www.deutschelyrik.de/lob-der-dialektik-1934.html) [brecht-notizbuecher.de](https://www.brecht-notizbuecher.de/content/uploads/forum-nb-21.pdf)\n22. 베르톨트 브레히트, 〈Gedanken über die Dauer des Exils (망명기간에 관한 단상)〉, 1939년, 『Svendborger Gedichte』, Malik-Verlag. [독일어 원문](https://www.deutschelyrik.de/gedanken-ueber-die-dauer-des-exils.html) [Stiftung Lyrik Kabinett](https://www.lyrik-kabinett.de/bibliothek/kataloge/article/svendborger-gedichte/)\n23. 베르톨트 브레히트, 〈Fragen eines lesenden Arbeiters (책 읽는 노동자의 의문)〉, 1936년, 모스크바에서 발행된 독일어 문예지 『Das Wort』에 초출. [독일어 원문 · PDF 2쪽](https://www.hamburg.de/resource/blob/1075136/791edf1b866428264866aa1c8ac4d4db/programm-linke-data.pdf#page=2) [DLA Marbach](https://www.dla-marbach.de/find/opac/id/AK00247699/)\n24. 베르톨트 브레히트, 〈Über die Bezeichnung Emigranten (‘이주민’이라는 명칭에 대하여†)〉, 1937년 12월 30일, 『Die neue Weltbühne』에 초출. [독일어 원문](https://www.deutschelyrik.de/ueber-die-bezeichnung-emigranten.html) [api.pageplace.de](https://api.pageplace.de/preview/DT0400.9783869169620_A39414067/preview-9783869169620_A39414067.pdf)\n25. 베르톨트 브레히트, 〈Erinnerung an die Marie A. (마리 A.에 관한 기억)〉, 1927년, 『Bertolt Brechts Hauspostille』, Propyläen-Verlag, 89쪽. [독일어 원문](https://www.deutschelyrik.de/erinnerung-an-die-marie-a-1920.html) [Google Books](https://books.google.com/books/about/Bertolt_Brechts_Hauspostille.html?id=Ea8MAQAAIAAJ\\)\n26. 베르톨트 브레히트, 〈Der Zweifler (의심하는 자)〉, 1993년, 『Werke. Große kommentierte Berliner und Frankfurter Ausgabe』 제14권, Aufbau/Suhrkamp, 376쪽. [독일어 원문](https://www.deutschelyrik.de/der-zweifler.html) [d-nb.info](https://d-nb.info/931249430/04)\n27. 베르톨트 브레히트, 〈Vom Schwimmen in Seen und Flüssen (호수와 강에서 헤엄치기에 관하여)〉, 1927년, 『Bertolt Brechts Hauspostille』, Propyläen-Verlag, 53쪽. [독일어 원문](https://www.deutschelyrik.de/vom-schwimmen-in-seen-und-fluessen.html) [Google Books](https://books.google.com/books/about/Bertolt_Brechts_Hauspostille.html?id=Ea8MAQAAIAAJ\\)\n28. 베르톨트 브레히트, 〈Legende vom toten Soldaten (죽은 병사의 전설)〉, 1927년, 『Bertolt Brechts Hauspostille』, Propyläen-Verlag, 125쪽. [독일어 원문](https://www.deutschelyrik.de/legende-vom-toten-soldaten.html) [Google Books](https://books.google.com/books/about/Bertolt_Brechts_Hauspostille.html?id=Ea8MAQAAIAAJ\\)\n29. 베르톨트 브레히트, 〈Legende von der Entstehung des Buches Taoteking auf dem Weg des Laotse in die Emigration (노자가 망명 가던 길에 도덕경을 써 준 내력)〉, 1939년, 모스크바 문예지 『Internationale Literatur』 제1호에 초출. [독일어 원문](https://www.deutschelyrik.de/legende-von-der-entstehung-des-buches-taoteking-auf-dem-weg-des-laotse-in-die-emigration.html) [edoc.ub.uni-muenchen.de](https://edoc.ub.uni-muenchen.de/33638/1/Jing_Jing.pdf)\n30. 베르톨트 브레히트, 〈An die Nachgeborenen (후손들에게)〉, 1939년 6월 15일, 파리에서 발행된 『Die neue Weltbühne』에 초출. [독일어 원문](https://www.deutschelyrik.de/an-die-nachgeborenen.html) [ReadingSample](https://beckassets.blob.core.windows.net/product/readingsample/231645/9783476020918_excerpt_001.pdf)") S.sources=appendixDefaults.sources;
+  if (!S.reviews.some(r=>Object.values(r).some(v=>String(v||"").trim()))) S.noReview=true;
+  S.step=10;
+  S.brechtAppendixLoaded=true;
+}
+// Refresh earlier generated values without replacing subsequent manual edits.
+function matchesOriginal(value, signature) {
+    let hash = 0;
+    for (const ch of value || "") hash = (Math.imul(31, hash) + ch.codePointAt(0)) >>> 0;
+    return hash === signature;
+  }
+if (!S.brechtPlainPoem) {
+  if (matchesOriginal(S.raw, 2916929256)) S.raw = appendixDefaults.raw;
+  if (matchesOriginal(S.contentText, 580571177)) S.contentText = appendixDefaults.contentText;
+  if (matchesOriginal(S.risk[0].basis, 2594531146)) S.risk[0].basis = draftSections.risk[0].basis;
+  if (matchesOriginal(S.risk[1].basis, 38542369)) S.risk[1].basis = draftSections.risk[1].basis;
+  if (matchesOriginal(S.rules[0].basis, 3338325215)) S.rules[0].basis = draftSections.rules[0].basis;
+  if (matchesOriginal(S.summary, 3336614053)) S.summary = draftSections.summary;
+  S.brechtPlainPoem = true;
+}
+const scoreVerification = "판정 단위와 100점 환산\n작품과 언어별로 세 조건을 A·B·C로 가린 뒤 AI의 도움을 받아 독일어 원문과 번역을 대조했다. 제목은 문장·문서 채점에서 제외하고 개체명과 오류 건수에 포함했다. 두 점수는 따로 보고했다.\n\n문장 점수는 30편을 총 292개 문장·의미 단위로 나누고, 각 단위에 핵심 의미를 보존하면 2점, 일부만 보존하면 1점, 누락·역전되거나 해석하기 어려우면 0점을 줬다. 작품별 합계를 ‘단위 수 × 2’로 나눈 뒤 100을 곱했다.\n문서 점수는 시 전체에서 화자와 지시 대상, 행간의 문법·논리 연결, 이미지와 반복, 시상 전개와 어조를 평가했다. 네 항목마다 유지 2점, 부분 손상 1점, 붕괴 0점을 주고 합계를 8로 나눈 뒤 100을 곱했다. 100점 환산값은 평가 기준상 만점에 대한 비율이다.\n\n계산 예시와 검증\n「바퀴 갈아 끼우기」의 한국어 조건 ②는 문장 다섯 단위가 2·2·1·1·0점이어서 6÷10×100＝60점이었다. 문서는 네 항목이 1·1·0·0점이어서 2÷8×100＝25점이었다. 개별 행에서 바퀴와 조바심이 남았어도 앞행의 운전자와 화자의 시선이 이어지지 않았다.\n두 언어의 30편씩 세 조건, 총 180개 번역을 대상으로 단위별 점수와 문서 네 항목을 다시 합산해 [A-2]와 대조했다. 판정에는 반올림 전 값을 썼고 표에는 소수 둘째 자리까지 표시했다.\n\n가설 2에서는 ②의 문서 점수가 ①과 ③보다 모두 낮은 작품을 먼저 골랐다. 다음으로 ①과 ③의 평균에서 ②를 뺀 격차를 문장과 문서 각각에서 구했다. 문서 격차가 문장 격차보다 원점수 한 칸에 해당하는 12.5점 이상 클 때 ‘현저하다’고 판정했다. 위 작품은 문장 격차 30점, 문서 격차 68.75점으로 차이가 38.75점이었다.\n기준을 6.25점, 12.5점, 25점으로 바꿔 다시 집계하면 한국어는 각각 12·11·7편, 영어는 8·6·6편이었다. 세 기준 모두 한국어에서 더 많이 관찰됐지만 정확한 편수는 기준에 따라 달라졌다. 조건별 생성은 한 번이었고 별도의 사람 평가자 간 일치도나 재생성 시의 안정성은 확인하지 못했다.\n\n표기와 사실 대조\n[A-1] 29번의 독일어 제목에 나온 Taoteking은 한국학중앙연구원 『한국민족문화대백과사전』의 「도덕경」 항목과 대조해 『도덕경』으로 표기했다.\nhttps://encykorea.aks.ac.kr/Article/E0015548\n[A-1] 13번 「해결책」 첫 행에는 ‘17. Juni’만 있다. 독일 연방의회 자료에서 동독 봉기가 1953년 6월 17일에 일어났음을 확인했다. 조건 ③이 덧붙인 ‘1948년’을 삭제하고 원문대로 ‘6월 17일 봉기 이후’로 옮겼다.\nhttps://www.bundestag.de/dokumente/textarchiv/1953-06-17-protest-sed-212820";
+if (!S.brechtScoresRestored) {
+  if (matchesOriginal(S.raw, 1342358248)) S.raw = appendixDefaults.raw;
+  if (matchesOriginal(S.risk[1]?.basis, 3117511950)) S.risk[1].basis = draftSections.risk[1].basis;
+  if (!S.verify?.includes(scoreVerification)) S.verify = [S.verify?.trim(), scoreVerification].filter(Boolean).join("\n\n");
+  S.brechtScoresRestored = true;
+}
+let STALE=false;
+function save(){ if(STALE){ showSaved(false); return false; } let ok=true; try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){ ok=false; } showSaved(ok); showBackup(); return ok; }
+const hasWork = () => !!(S.summary||S.why||S.task||S.errors.some(r=>r.src)||S.rules.some(r=>r.rule)||S.diag.some(d=>d.use));
+function lastBackup(){ try{ return +localStorage.getItem(KEY+"-backup")||0; }catch(e){ return 0; } }
+function showBackup(){ const el=document.getElementById("bkState"); if(!el) return; const t=lastBackup();
+  if(t){ const d=new Date(t), old=Date.now()-t>86400000; el.style.color=old?"var(--warn)":""; el.textContent=`마지막 파일 백업 ${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}${old?" · 하루가 지났습니다. 다시 백업하십시오":""}`; }
+  else { el.style.color=hasWork()?"var(--warn)":""; el.textContent=hasWork()?"아직 파일로 백업하지 않았습니다. 쓰는 날마다 한 번씩 [파일로 백업]을 누르십시오":""; } }
+window.addEventListener("storage", e=>{ if(e.key===KEY && !STALE){ STALE=true; showSaved(false); toast("다른 탭이나 창에서 이 도우미가 열려 내용이 바뀌었습니다. 이 탭을 새로고침하십시오"); } });
+try{ navigator.storage && navigator.storage.persist && navigator.storage.persist(); }catch(e){}
+function showSaved(ok){ const el=document.getElementById("saveState"); if(!el) return;
+  if(ok){ const d=new Date(); el.className="hint ok"; el.textContent=`이 브라우저에 저장됨 · ${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}:${String(d.getSeconds()).padStart(2,"0")}`; }
+  else { el.className="hint bad"; el.textContent= STALE ? "다른 탭에서 바뀌어 이 탭은 저장을 멈췄습니다. 새로고침하십시오" : "저장되지 않았습니다. [파일로 백업]을 누르고, 시크릿 창이면 일반 창에서 여십시오"; } }
+
+const esc = s => String(s??"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const get = p => p.split(".").reduce((o,k)=>o==null?o:o[k], S);
+function set(p,v){ const ks=p.split("."); let o=S; ks.slice(0,-1).forEach(k=>o=o[k]); o[ks.at(-1)]=v; }
+const filled = v => String(v??"").trim().length>0;
+const langName = () => S.lang.trim() || (S.nonMajor ? "한국어" : "");
+const LANGS_DIR = () => [langName()||"전공 언어", S.compLang.trim(), "한국어", "영어"].filter((v,i,a)=>v && a.indexOf(v)===i);
+const lines = s => String(s||"").split("\n").map(x=>x.trim()).filter(Boolean);
+const sourceLines = () => lines(S.sources).map(s=>s.replace(/^\d+[.)]\s*/,""));
+const weekOf = t => (WEEKS.find(w=>w[0]===t)||[])[1]||"";
+const zoneNames = () => S.risk.map((r,i)=>[`4-${i+1}`, r.zone.trim()]).filter(z=>z[1]);
+const errNames = () => S.errors.map((r,i)=>[`③-${i+1}`, `③-${i+1} ${r.src.trim().slice(0,24)}`]).filter((z,i)=>filled(S.errors[i].src));
+const rowDone = (r, keys) => keys.every(k=>filled(r[k]));
+function countMissing(list, keys, [min], label, tagf){
+  const m=[]; const done=list.filter(r=>rowDone(r,keys)).length;
+  if(done<min) m.push(`${label} 완성된 줄 ${done}/${min}`);
+  list.forEach((r,i)=>{ const some=keys.some(k=>filled(r[k])); if(some && !rowDone(r,keys)) m.push(`[${tagf(i)}] 빈 칸이 있음`); });
+  return m;
+}
+
+/* 단계 정의 : ②부터 쓰고 ①은 마지막 */
+const STEPS = [
+ {id:"start", title:"시작하기", tags:[], missing:()=>[]},
+ {id:"who", title:"제출자와 의뢰 정보", tags:["0-1~0-8"], max:8, missing:()=>{
+   const m=[]; if(!S.cls) m.push("[0-1] 분반"); if(!/^\d{9}$/.test(S.sid.trim())) m.push("[0-2] 학번(9자리 숫자)"); if(!filled(S.name)) m.push("[0-3] 이름");
+   if(!S.nonMajor && !filled(S.lang)) m.push("[0-4] 전공 언어"); if(!filled(S.compLang)) m.push("[0-4] 비교 언어");
+   if(!filled(S.task)) m.push("[0-5] 이 팀이 반복해서 맡는 일");
+   if(!filled(S.market)) m.push("[0-6] 나가는 시장");
+   if(!filled(S.content.what)||!filled(S.content.src)) m.push("[0-7] 의뢰 콘텐츠");
+   if(!S.dirFrom||!S.dirTo) m.push("[0-8] 의뢰 콘텐츠의 언어쌍과 방향"); else if(S.dirFrom===S.dirTo) m.push("[0-8] 원문 언어와 결과물 언어가 같음"); else if(![S.dirFrom,S.dirTo].every(v=>LANGS_DIR().includes(v))) m.push("[0-8] 고른 언어가 [0-4]에 없음");
+   return m;}},
+ {id:"diag1", title:"② 진단 : 세트와 코퍼스", tags:["2-1","2-2","2-3"], max:9, missing:()=>{
+   const m=[]; if(!filled(S.why)) m.push("[2-1] 분야를 고른 이유");
+   S.diag.forEach((d,i)=>{ if(!filled(d.text)) m.push(`[${WEEKS[i][0]}] ${WEEKS[i][1]} 확인한 것`); if(!d.use) m.push(`[${WEEKS[i][0]}] 이 보고서에서의 쓰임`); });
+   if(!filled(S.corpus.design)) m.push("[2-3] 코퍼스 구성"); if(!filled(S.corpus.tool)) m.push("[2-3] 처리 방식"); return m;}},
+ {id:"diag2", title:"② 진단 : 가설과 비교", tags:["2-4","2-5","2-6","2-7"], max:8, missing:()=>{
+   const m=[]; S.hyp.forEach((h,i)=>{ if(!filled(h.text)) m.push(`[2-4-${i+1}] 가설 ${i+1}`); if(!filled(h.result)) m.push(`[2-4-${i+1}] 30건에서 나온 것`); if(!h.verdict) m.push(`[2-4-${i+1}] 판정`); });
+   m.push(...countMissing(S.cases,["src","out","gloss"],LIM.cases,"[2-5] 대표 사례",i=>`2-5-${i+1}`));
+   if(!filled(S.compare)) m.push("[2-6] 언어 간 비교"); if(!filled(S.limits)) m.push("[2-7] 이 진단이 말하지 못하는 것"); return m;}},
+ {id:"err", title:"③ 오류 유형과 심각도", tags:["3-0","3-1~"], max:8, missing:()=>{
+   const m=[]; if(!filled(S.sev.c)||!filled(S.sev.m)||!filled(S.sev.n)) m.push("[3-0] 심각도 세 단계 기준");
+   m.push(...countMissing(S.errors,["src","out","type","sev","why"],LIM.errors,"[3] 오류",i=>`3-${i+1}`)); return m;}},
+ {id:"risk", title:"④ 리스크 맵", tags:["4-1~"], max:4, missing:()=>countMissing(S.risk,["zone","judge","basis"],LIM.risk,"[4] 구간",i=>`4-${i+1}`)},
+ {id:"rules", title:"⑤ 운용 가이드라인", tags:["5-1~"], max:8, missing:()=>countMissing(S.rules,["rule","zone","basis"],LIM.rules,"[5] 규칙",i=>`5-${i+1}`)},
+ {id:"demo", title:"⑥ 시연", tags:["6-1~6-3"], max:3, missing:()=>countMissing(S.demo,["orig","diag","fix","basis"],[3],"[6] 시연",i=>`6-${i+1}`)},
+ {id:"runs", title:"⑦ 실행 기록", tags:["7-1~","7-V"], max:2, missing:()=>{
+   const m=countMissing(S.runs,["what","tool","date","prompt"],LIM.runs,"[7] 실행 기록",i=>`7-${i+1}`); if(!filled(S.verify)) m.push("[7-V] 검증 기록"); return m;}},
+ {id:"sum", title:"① Executive Summary", tags:["1-1"], max:1, missing:()=>filled(S.summary)?[]:["[1-1] Executive Summary"]},
+ {id:"app", title:"부록", tags:["A-1~A-4"], max:4, missing:()=>{
+   const m=[]; const n=sourceLines().length; if(n<30) m.push(`[A-1] 출처 ${n}/30줄`); if(!filled(S.raw)) m.push("[A-2] 판정 원자료"); if(!filled(S.contentText)) m.push("[A-3] 의뢰 콘텐츠 원문");
+   if(!S.noReview) m.push(...countMissing(S.reviews,["point","kind","why","where"],LIM.reviews,"[A-4] 받은 리뷰 처리 기록",i=>`A-4-${i+1}`)); return m;}},
+ {id:"done", title:"점검과 내려받기", tags:[], missing:()=>[]},
+];
+
+/* 화면 부품 */
+const tagChips = tags => tags.map(t=>`<span class="tag">${esc("["+t+"]")}</span>`).join("");
+const tag = t => `<span class="tag">[${t}]</span>`;
+function txt(path, {rows, cls="", ph=""}={}){ return `<textarea id="f-${path}" data-k="${path}" class="${cls}" placeholder="${esc(ph)}" ${rows?`rows="${rows}"`:""}>${esc(get(path))}</textarea>`; }
+function inp(path, ph=""){ return `<input type="text" id="f-${path}" data-k="${path}" value="${esc(get(path))}" placeholder="${esc(ph)}">`; }
+function seg(path, opts){ return `<div class="seg" role="radiogroup">${opts.map(o=>`<label><input type="radio" name="${path}" data-k="${path}" data-r="1" value="${esc(o)}" ${get(path)===o?"checked":""}>${esc(o)}</label>`).join("")}</div>`; }
+function sel(path, opts, ph, rerender=true){ return `<select id="f-${path}" data-k="${path}" ${rerender?'data-r="1"':""}><option value="">${ph}</option>${opts.map(o=>{const [v,l]=Array.isArray(o)?o:[o,o];return `<option value="${esc(v)}" ${get(path)===v?"selected":""}>${esc(l)}</option>`;}).join("")}</select>`; }
+function chk(path, label){ return `<label class="check"><input type="checkbox" id="f-${path}" data-k="${path}" data-r="1" ${get(path)?"checked":""}><span>${label}</span></label>`; }
+const mistake = s => `<p class="hint" style="color:var(--warn)">흔한 실수: ${s}</p>`;
+const lab = (path, t, h="") => `<label for="f-${path}" class="hint">${t}${h?` <span>${h}</span>`:""}</label>`;
+function addDel(list, i){ const [min,max]=LIM[list]||[0,99]; return S[list].length>min?`<button class="btn small rm" data-del="${list}.${i}">이 줄 빼기</button>`:""; }
+function addBtn(list, label){ const [,max]=LIM[list]||[0,99]; return S[list].length<max?`<button class="btn small" data-add="${list}">+ ${label} 추가</button>`:`<p class="hint">최대 ${max}개까지입니다.</p>`; }
+
+
+/* ---------- 중간대체과제(docx) 참고 상자 : 읽기만 하고 제출 파일에는 넣지 않음 ---------- */
+async function readDocxXml(buf){
+  const b=new Uint8Array(buf), v=new DataView(buf);
+  if(b[0]!==0x50||b[1]!==0x4b) throw new Error("docx 파일이 아닙니다. 중간대체과제로 낸 .docx 파일을 고르십시오");
+  let eo=-1; for(let i=b.length-22;i>=Math.max(0,b.length-66000);i--){ if(v.getUint32(i,true)===0x06054b50){eo=i;break;} }
+  if(eo<0) throw new Error("파일이 손상되었습니다");
+  let p=v.getUint32(eo+16,true); const n=v.getUint16(eo+10,true);
+  for(let k=0;k<n;k++){
+    const method=v.getUint16(p+10,true), csize=v.getUint32(p+20,true), nl=v.getUint16(p+28,true), el=v.getUint16(p+30,true), cl=v.getUint16(p+32,true), lo=v.getUint32(p+42,true);
+    const name=new TextDecoder().decode(b.subarray(p+46,p+46+nl));
+    if(name==="word/document.xml"){
+      const start=lo+30+v.getUint16(lo+26,true)+v.getUint16(lo+28,true); const data=b.subarray(start,start+csize);
+      if(method===0) return new TextDecoder().decode(data);
+      const ds=new DecompressionStream("deflate-raw"); const out=new Blob([data]).stream().pipeThrough(ds);
+      return await new Response(out).text();
+    }
+    p+=46+nl+el+cl;
+  }
+  throw new Error("Word 문서가 아닙니다");
+}
+function parseMidterm(xml, fname){
+  const W="http://schemas.openxmlformats.org/wordprocessingml/2006/main";
+  const doc=new DOMParser().parseFromString(xml,"application/xml");
+  const cellText=tc=>[...tc.getElementsByTagNameNS(W,"p")].map(p=>[...p.getElementsByTagNameNS(W,"t")].map(t=>t.textContent).join("")).join("\n").trim();
+  const cells={}, rows=[]; let sid="", pair="";
+  for(const tr of doc.getElementsByTagNameNS(W,"tr")){
+    const tcs=[...tr.children].filter(c=>c.localName==="tc"); if(tcs.length<2) continue;
+    const head=cellText(tcs[0]); const m=head.match(/^\[([0-9A-C]-\d+)\]/);
+    if(m && /^A-/.test(m[1]) && tcs.length>=7){ const c=tcs.slice(1).map(cellText); if(c.some(Boolean)) rows.push({no:m[1],src:c[0],orig:c[1],out:c[2],kind:c[3],judge:c[4],type:c[5]}); continue; }
+    if(m && tcs.length===2){ cells[m[1]]=cellText(tcs[1]); continue; }
+    if(/^학번/.test(head)) sid=cellText(tcs[1]); if(/^언어쌍/.test(head)) pair=cellText(tcs[1]);
+  }
+  if(!("1-1" in cells) || !("4-2" in cells)) throw new Error("중간대체과제 제출 양식이 아닙니다. 양식의 표를 그대로 둔 docx 파일이어야 합니다");
+  return {file:fname, sid:sid.trim(), pair, cells, rows, at:new Date().toISOString()};
+}
+const MID_PARTS = {
+  diag1:[["1-1","주장"],["2-1","언어쌍과 자료"],["A","부록 A. 모은 것과 판단"]],
+  diag2:[["3-1","논점 1"],["3-2","논점 2"],["3-3","전공 언어 지식으로만 포착한 것"],["4-1","걸러낸 것"],["4-2","남긴 것의 판단 근거"],["5-2","기말 방향 : 핵심 질문"]]
+};
+function midRef(where){
+  if(!S.mid) return `<p class="hint midhint">중간대체과제 파일을 첫 화면에서 불러오면 여기서 내 중간 보고서를 옆에 두고 볼 수 있습니다.</p>`;
+  const M=S.mid, e=esc, br=t=>e(t).replace(/\n/g,"<br>");
+  const body=MID_PARTS[where].map(([k,t])=>{
+    if(k==="A") return `<div class="midsec"><div class="midlbl">${t} <span class="hint">${M.rows.length}건</span></div>${M.rows.length?`<div class="midtw"><table class="midtbl"><tr><th>번호</th><th>출처</th><th>원문</th><th>산출물</th><th>손실/선택/오류</th><th>판단</th><th>종류</th></tr>${M.rows.map(r=>`<tr><td>${e(r.no)}</td><td>${br(r.src)}</td><td>${br(r.orig)}</td><td>${br(r.out)}</td><td>${br(r.kind)}</td><td>${br(r.judge)}</td><td>${br(r.type)}</td></tr>`).join("")}</table></div>`:`<p class="hint">비어 있음</p>`}</div>`;
+    const v=M.cells[k]; return `<div class="midsec"><div class="midlbl"><span class="tag">중간 ${k}</span> ${t}</div><div class="midtxt">${filled(v)?br(v):'<span class="hint">비어 있음</span>'}</div></div>`;
+  }).join("");
+  return `<details class="midref"><summary>내 중간대체과제 다시 보기 <span class="hint">${e(M.file)}</span></summary>
+    <p class="hint" style="margin:8px 0 12px">참고용입니다. 제출 파일에는 들어가지 않습니다. 중간에서 말한 것이 30건에서도 그대로인지, 달라졌는지를 보는 데 쓰고, 문장은 이 칸에 맞게 새로 쓰십시오.</p>${body}</details>`;
+}
+function midStatus(){
+  if(!S.mid) return "";
+  const warn = S.sid && S.mid.sid && S.mid.sid.replace(/\D/g,"")!==S.sid.trim() ? ` <b style="color:var(--warn)">학번이 [0-2]와 다릅니다</b>` : "";
+  return `<p class="hint" style="margin-top:8px">불러옴: ${esc(S.mid.file)} · 학번 ${esc(S.mid.sid||"없음")} · 부록 A ${S.mid.rows.length}건${warn} <button class="btn small" id="midClear" style="margin-left:6px">지우기</button></p>`;
+}
+
+
+/* ---------- 근거 넣기 버튼 : 자기 보고서의 앞 파트를 눌러서 넣는다 ---------- */
+const short = (t,n=16) => { const x=String(t||"").trim().replace(/\s+/g," "); return x.length>n ? x.slice(0,n)+"…" : x; };
+function refItems(kinds){
+  const out=[];
+  if(kinds.includes("hyp")) S.hyp.forEach((h,i)=>{ if(filled(h.text)) out.push({ref:`② 가설 ${i+1}${filled(h.result)?`(${h.result.trim().replace(/\s+/g," ")})`:""}`, label:`② 가설 ${i+1}${h.verdict?" · "+h.verdict:""}`, title:`가설: ${h.text}${filled(h.result)?`\n30건: ${h.result}`:""}${h.verdict?`\n판정: ${h.verdict}`:""}`}); });
+  if(kinds.includes("diag")) S.diag.forEach((d,i)=>{ if(d.use===USES[0]) out.push({ref:`② ${WEEKS[i][1]} ${WEEKS[i][2]}`, label:`② ${WEEKS[i][1]} ${WEEKS[i][2]}`, title:`${WEEKS[i][1]} ${WEEKS[i][2]}\n${d.text}`}); });
+  if(kinds.includes("err")) S.errors.forEach((r,i)=>{ if(filled(r.src)) out.push({ref:`③-${i+1}${r.sev?" "+r.sev:""}`, label:`③-${i+1}${r.sev?" "+r.sev:""} ${short(r.type||r.src,10)}`, title:`원문: ${r.src}\nAI: ${r.out}${r.type?`\n유형: ${r.type}`:""}${r.sev?` · ${r.sev}`:""}${filled(r.why)?`\n이유: ${r.why}`:""}`}); });
+  if(kinds.includes("risk")) S.risk.forEach((r,i)=>{ if(filled(r.zone)) out.push({ref:`④-${i+1}`, label:`④-${i+1} ${short(r.zone,12)}`, title:`구간: ${r.zone}${r.judge?`\n판정: ${r.judge}`:""}`}); });
+  if(kinds.includes("rule")) S.rules.forEach((r,i)=>{ if(filled(r.rule)) out.push({ref:`⑤-${i+1}`, label:`⑤-${i+1} ${short(r.rule,14)}`, title:`규칙: ${r.rule}${r.zone?`\n적용 구간: ${r.zone}`:""}`}); });
+  return out;
+}
+function refChips(path, kinds, emptyMsg){
+  const items=refItems(kinds);
+  if(!items.length) return `<p class="hint refs-empty">${emptyMsg}</p>`;
+  const NAMES={"②":"② 진단","③":"③ 오류","④":"④ 구간","⑤":"⑤ 규칙"}; const groups={};
+  items.forEach(it=>{ (groups[it.label[0]] ||= []).push(it); });
+  return `<div class="refbox"><div class="hint">눌러서 넣기. 버튼에 마우스를 올리면 그 항목의 내용이 보입니다</div>${Object.entries(groups).map(([g,list])=>`<div class="refs"><span class="refg">${NAMES[g]||g}</span>${list.map(it=>`<button type="button" class="chip" data-ins="${esc(path)}" data-ref="${esc(it.ref)}" data-tip="${esc(it.title||"")}" aria-label="${esc(it.label)}. ${esc(it.title||"")}">${esc(it.label)}</button>`).join("")}</div>`).join("")}</div>`;
+}
+const VIEW = {
+start(){ return `
+  <p class="lead">보고서 일곱 파트와 부록을 단계별로 채우면 마지막에 제출용 파일(.html) 하나가 만들어집니다. 그 파일을 e-class 기말 보고서 과제 게시글에 제출하면 끝납니다.</p>
+  <div class="note info"><b>쓰는 순서가 보고서 순서와 다릅니다.</b> ② 진단부터 쓰고 ① 요약은 마지막에 씁니다. 그래야 모든 칸이 아래 칸을 근거로 가리킵니다. 이 도우미도 그 순서로 갑니다. 제출 파일은 ①부터 순서대로 나옵니다.</div>
+  <div class="box"><h3>12주차 계획서 불러오기 <span class="hint">처음 시작할 때 한 번</span></h3>
+    <p class="hint">12주차에 낸 계획서 파일(계획서_반_학번_이름.html)을 불러오면 언어, 의뢰 콘텐츠, 진단 표, 가설, 출처 목록이 미리 채워집니다. 가설은 30건에서 빗나가도 12주차에 쓴 그대로 두고, 나온 결과를 옆 칸에 적습니다. 받은 리뷰를 반영해 바꾼 것이 있으면 바꾼 자리와 이유를 부록 [A-4]에 적습니다. 계획서 파일이 없으면 이 칸은 건너뛰고 직접 채웁니다.</p>
+    <div style="margin-top:8px"><label class="btn small" for="planFile" style="display:inline-block">계획서 파일 불러오기</label>
+    <input type="file" id="planFile" accept=".html,text/html" style="position:absolute;opacity:0;width:1px;height:1px"></div></div>
+  <div class="box"><h3>중간대체과제 불러오기 <span class="hint">선택. 참고용</span></h3>
+    <p class="hint">8주차에 낸 중간대체과제 파일(.docx)을 불러오면 ② 진단 단계에서 내 중간 보고서의 주장, 근거, 부록 A를 접어 두었다가 펼쳐 볼 수 있습니다. 칸을 채워 주지는 않고, 제출 파일에도 들어가지 않습니다.</p>
+    <div style="margin-top:8px"><label class="btn small" for="midFile" style="display:inline-block">중간대체과제 파일 불러오기</label>
+    <input type="file" id="midFile" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" style="position:absolute;opacity:0;width:1px;height:1px"></div>${midStatus()}</div>
+  <div class="box"><h3>이어서 쓰기</h3>
+    <p class="hint">위의 [파일로 백업]으로 받은 백업 파일이나 [점검과 내려받기]에서 만든 제출 파일(.html)을 불러오면 입력한 내용이 그대로 돌아옵니다. 다른 컴퓨터나 브라우저에서 이어 쓰거나, 저장된 내용이 사라졌을 때 씁니다.</p>
+    <div style="margin-top:8px"><label class="btn small" for="importFile" style="display:inline-block">백업·제출 파일 불러오기</label>
+    <input type="file" id="importFile" accept=".html,text/html" style="position:absolute;opacity:0;width:1px;height:1px"></div></div>
+  <div class="note warn"><b>입력한 내용은 이 컴퓨터의 이 브라우저에만 저장됩니다.</b> 서버로 보내지 않습니다. 다음 경우에는 저장된 내용이 사라지거나 보이지 않습니다: 브라우저의 방문 기록·쿠키·사이트 데이터를 지울 때, 시크릿(비공개) 창을 닫을 때, 다른 컴퓨터나 다른 브라우저에서 열 때, 학교 실습실처럼 다시 켜면 초기화되는 컴퓨터를 쓸 때. 쓰는 날마다 오른쪽 위 [파일로 백업]을 한 번씩 누르십시오. 백업 파일만 있으면 어디서든 아래 [백업·제출 파일 불러오기]로 이어 쓸 수 있습니다. 도우미는 한 탭에서만 여십시오. 강의자료 게시판의 [14주차 예시 보고서와 가상 피어리뷰]를 옆에 띄워 두고 쓰면 편합니다.</div>
+  <div class="note warn">AI가 낸 판정이나 번역을 원문과 대조하지 않고 그대로 옮긴 칸은 AI에게 시켜도 나오는 칸입니다. 팀장이 여러분에게 맡긴 일은 그 대조입니다.</div>`; },
+
+who(){ return `
+  <div class="field"><span class="lbl">${tag("0-1")} 분반</span>${seg("cls",["AA","EU"])}</div>
+  <div class="row">
+    <div class="field"><label for="f-sid">${tag("0-2")} 학번</label>${inp("sid","예: 202512345")}</div>
+    <div class="field"><label for="f-name">${tag("0-3")} 이름</label>${inp("name","예: 홍길동")}</div>
+  </div>
+  <div class="box"><h3>${tag("0-4")} 언어쌍</h3>
+    <div class="row">
+      <div class="field">${lab("lang","전공 언어")}${inp("lang", S.nonMajor?"비워 두면 한국어":"예: 스페인어")}</div>
+      <div class="field">${lab("compLang","비교 언어")}${inp("compLang","예: 영어")}</div>
+    </div>${chk("nonMajor","외국어 전공이 아닙니다")}${S.nonMajor?`<p class="hint">전공 언어 자리에는 기본으로 한국어가 들어갑니다. 학기 세트를 영어와 다른 외국어로 분석해 왔다면 그 언어를 적어도 됩니다. 의뢰 콘텐츠의 방향은 [0-8]에서 두 언어 사이 어느 쪽이든 고릅니다.</p>`:""}</div>
+  <div class="box"><h3>${tag("0-5")} 이 팀이 반복해서 맡는 일</h3>
+    <p class="hint" style="margin-bottom:8px">팀장이 묻는 것은 한 건의 결과가 아니라 이 일에 AI를 써도 되는가입니다. 의뢰서의 두 업무, 곧 현지 반응과 보도를 읽어 국내에 보고하는 일과 콘텐츠 소개문을 옮기는 일이 이 분야에서 어떻게 되풀이되는지 적습니다. ①, ④, ⑤의 결론은 이 일 전체에 대한 답으로 씁니다. 코퍼스 30건과 [0-7]은 같은 분야, 같은 장르여야 합니다.</p>
+    ${txt("task",{rows:2,ph:"예: 미국 소비자 후기와 뷰티 기사를 읽어 신제품 반응을 국내에 보고하고, 새 화장품이 나올 때마다 상품 소개글을 한국어에서 영어로 옮겨 미국 온라인몰에 올린다"})}</div>
+  <div class="field"><label for="f-market">${tag("0-6")} 이 글이 나가는 시장 <span class="hint">누가 어디서 읽는가. 심각도를 이 시장 기준으로 매깁니다</span></label>${inp("market","예: 미국 온라인 판매 페이지의 소비자")}
+  <div class="box"><h3>${tag("0-7")} 의뢰 콘텐츠 <span class="hint">위 일에서 실제로 나올 법한 공개 자료 1건을 골라 AI로 처리해 봅니다. A4 1장 이내</span></h3>
+    <div class="field">${lab("content.what","무엇인가")}${inp("content.what","예: ○○ 브랜드 수분크림 상품 소개글, A4 1장")}</div>
+    <div class="field">${lab("content.src","출처","원문 전문은 [A-3]에 붙입니다")}${inp("content.src","매체나 발행처, 날짜, 링크")}</div>
+    <p class="hint">14주차 예시 보고서는 콘텐츠가 가상이라 출처가 없습니다. 여러분은 실제 출처를 적습니다.</p></div></div>
+  <div class="box"><h3>${tag("0-8")} 의뢰 콘텐츠의 언어쌍과 방향 <span class="hint">[0-7]의 한 건을 어느 언어에서 어느 언어로 다루는가. 번역이 아니어도(요약, 현지화, 보고 등) 방향은 하나만 고릅니다. 코퍼스 30건을 어떤 방법으로 분석했는지는 [2-3]에 적습니다</span></h3>
+    <div class="row"><div class="field">${lab("dirFrom","원문 언어")}${sel("dirFrom",LANGS_DIR(),"선택")}</div>
+    <div class="field">${lab("dirTo","결과물 언어")}${sel("dirTo",LANGS_DIR(),"선택")}</div></div></div>`; },
+
+diag1(){ return `
+  <p class="lead">세트에서 본 것과 코퍼스 30건에서 확인한 것을 적습니다. 진단 표는 12주차 계획서를 옮기고, 이 보고서에서 그 행을 어떻게 쓰는지 정합니다.</p>
+  <div class="field"><label for="f-why">${tag("2-1")} 그 분야를 고른 이유 <span class="hint">한두 줄</span></label>${txt("why",{rows:2})}</div>
+  ${midRef("diag1")}
+  <div class="box"><h3>${tag("2-2")} 학기 세트에서 본 것</h3>
+  <p class="hint" style="margin-bottom:6px">행마다 이 보고서에서 어떻게 쓰는지 고릅니다. [④⑤의 근거로 씀]은 ④ 리스크 맵이나 ⑤ 가이드라인에서 이 행을 근거로 직접 가리킨다는 뜻입니다. [참고로만 둠]은 여기 적어 두기만 하고 근거로는 가리키지 않는다는 뜻입니다. 언어 차이인지 확신할 수 없거나, 의뢰 콘텐츠와 방향이 다른 결과가 여기에 해당합니다. [쓰지 않음]은 이 의뢰와 관련이 없거나 실행하지 못한 행입니다.</p>
+  ${S.diag.map((d,i)=>`<div style="padding:8px 0;border-top:1px dashed var(--line)"><div class="lbl" style="margin-bottom:4px">${tag(WEEKS[i][0])} ${WEEKS[i][1]} <span class="hint">${WEEKS[i][2]}</span></div>
+    ${txt(`diag.${i}.text`,{rows:2,ph:"세트에서 확인한 것. 미실행이었다면 그렇게 적습니다"})}
+    <div style="margin-top:6px;display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="hint">이 보고서에서</span>${seg(`diag.${i}.use`,USES)}</div></div>`).join("")}
+  ${mistake("장르가 다른 두 텍스트에서 결과가 달랐을 때 그 차이를 언어 차이로 단정하는 경우입니다. 언어 때문인지 장르 때문인지 판단할 수 없으면 판단할 수 없다고 적고, 그 행은 [참고로만 둠]을 고릅니다.")}</div>
+  <div class="box"><h3>${tag("2-3")} 코퍼스 30건</h3>
+    <div class="field">${lab("corpus.design","구성","매체와 시기를 어떻게 나눴는지, 왜 그렇게 골랐는지")}${txt("corpus.design",{rows:3})}</div>
+    <div class="field">${lab("corpus.tool","처리 방식","어떤 도구로 어떻게 돌렸고 판정은 어떻게 했는지. 프롬프트 전문은 ⑦에")}${txt("corpus.tool",{rows:3})}</div></div>`; },
+
+diag2(){ return `
+  <p class="lead">12주차에 세운 가설을 30건 결과와 나란히 놓습니다. 빗나간 가설도 숨기거나 고쳐 쓰지 않습니다. 빗나간 자리에서 새로 찾은 것이 ④와 ⑤의 근거가 됩니다.</p>
+  ${midRef("diag2")}
+  ${S.hyp.map((h,i)=>`<div class="box"><h3>${tag(`2-4-${i+1}`)} 가설 ${i+1}${i>=3?` <span class="hint">리뷰를 반영해 더한 가설</span>`:""} ${i>=3?addDel("hyp",i):""}</h3>
+    <div class="field">${lab(`hyp.${i}.text`, i>=3?"리뷰를 받고 새로 세운 가설":"12주차에 세운 가설", i>=3?"어느 지적에서 나왔는지 [A-4]에 적습니다":"")}${txt(`hyp.${i}.text`,{rows:2})}</div>
+    <div class="field">${lab(`hyp.${i}.row`,"진단 표의 어느 행에서 나왔는가")}${sel(`hyp.${i}.row`,WEEKS.map(w=>[w[0],`${w[1]} (${w[2]})`]),"선택",false)}</div>
+    <div class="field">${lab(`hyp.${i}.result`,"30건에서 나온 것","건수를 적습니다. 예: 단서가 없던 6건 가운데 4건")}${txt(`hyp.${i}.result`,{rows:3})}</div>
+    <div class="field"><span class="hint">판정</span>${seg(`hyp.${i}.verdict`,VERDICTS)}</div></div>`).join("")}
+  ${addBtn("hyp","리뷰를 반영한 가설")}
+  <div class="box" style="margin-top:16px"><h3>${tag("2-5")} 대표 사례 <span class="hint">2건에서 3건</span></h3>
+    <p class="hint">전공 언어를 모르는 사람이 읽습니다. 원문 아래에 한국어 뜻과 무엇이 문제인지 풀어 적습니다.</p>
+    ${S.cases.map((c,i)=>`<div style="padding:10px 0;border-top:1px dashed var(--line)"><div style="display:flex;align-items:center;gap:8px">${tag(`2-5-${i+1}`)}<b>사례 ${i+1}</b>${addDel("cases",i)}</div>
+      <div class="row" style="margin-top:6px"><div class="field">${lab(`cases.${i}.src`,"원문")}${txt(`cases.${i}.src`,{rows:2})}</div>
+      <div class="field">${lab(`cases.${i}.out`,"AI 결과")}${txt(`cases.${i}.out`,{rows:2})}</div></div>
+      <div class="field">${lab(`cases.${i}.gloss`,"한국어 뜻과 풀이")}${txt(`cases.${i}.gloss`,{rows:2})}</div></div>`).join("")}
+    ${addBtn("cases","사례")}</div>
+  <div class="field"><label for="f-compare">${tag("2-6")} 언어 간 비교 <span class="hint">전공 언어에서 본 것을 영어나 한국어 쪽과 나란히 놓습니다</span></label>${txt("compare",{rows:4})}
+    ${mistake("전공 언어 쪽 결과만 적고 비교를 빠뜨리는 경우입니다. 학기 도전 질문이 \"영어와 다르게 처리하는가\"였습니다.")}</div>
+  <div class="field"><label for="f-limits">${tag("2-7")} 이 진단이 말하지 못하는 것 <span class="hint">건수가 적은 하위 집단, 도구 하나, 판정자 한 사람 같은 한계</span></label>${txt("limits",{rows:3})}</div>`; },
+
+err(){ return `
+  <p class="lead">의뢰 콘텐츠를 AI로 처리하고(번역, 요약, 현지화 등) 오류를 기록합니다. 유형은 7주차 오류 기록 표(7.8.4)의 이름을 그대로 씁니다. 심각도는 오류의 모양이 아니라 [0-6]의 시장에서 그 오류가 무엇을 망가뜨리는가로 매깁니다.</p>
+  <div class="box"><h3>${tag("3-0")} 이 의뢰에서의 심각도 기준 <span class="hint">14주차 표를 자기 시장에 맞게 고쳐 씁니다</span></h3>
+    <div class="field">${lab("sev.c","치명")}${inp("sev.c","예: 공개되면 사실이 틀린 채 나가거나 결례·법적 문제가 됨. 회수해야 함")}</div>
+    <div class="field">${lab("sev.m","중대")}${inp("sev.m","예: 뜻이 바뀌거나 이 글이 하려는 일을 해침")}</div>
+    <div class="field">${lab("sev.n","경미")}${inp("sev.n","예: 뜻과 목적은 전달되지만 결이 달라짐")}</div></div>
+  ${S.errors.map((r,i)=>`<div class="box"><h3>${tag(`3-${i+1}`)} 오류 ③-${i+1} ${addDel("errors",i)}</h3>
+    <div class="row"><div class="field">${lab(`errors.${i}.src`,"원문")}${txt(`errors.${i}.src`,{rows:2})}</div>
+    <div class="field">${lab(`errors.${i}.out`,"AI 결과물")}${txt(`errors.${i}.out`,{rows:2})}</div></div>
+    <div class="row"><div class="field">${lab(`errors.${i}.type`,"오류 유형")}${sel(`errors.${i}.type`,TYPE_OPTS,"7.8.4에서 선택",false)}</div>
+    <div class="field">${lab(`errors.${i}.type2`,"함께 걸리는 유형","있으면")}${sel(`errors.${i}.type2`,TYPE_OPTS,"없음",false)}</div>
+    <div class="field">${lab(`errors.${i}.sev`,"심각도")}${sel(`errors.${i}.sev`,SEVS,"선택",false)}</div></div>
+    <div class="field">${lab(`errors.${i}.why`,"판정 이유","그 시장에서 무엇을 망가뜨리는가. 유형이 둘이면 어느 쪽이 더 결정적인지")}${txt(`errors.${i}.why`,{rows:2})}</div></div>`).join("")}
+  ${addBtn("errors","오류")}
+  <p class="hint" style="margin-top:8px">최소 5건입니다. 같은 유형인데 등급이 다른 쌍이 있으면 판정 이유에 그 차이를 적으십시오. 심각도를 어떻게 매겼는지가 가장 잘 드러나는 자리입니다.</p>`; },
+
+risk(){ const judged=S.risk.map(r=>r.judge); const noAI=judged.filter(Boolean).length>=2 && !judged.includes("AI에 맡김"); return `
+  <p class="lead">구간마다 AI에 맡길지, 사람이 볼지 판정하고, 그 판정의 근거가 ②와 ③의 어디인지 밝힙니다. 구간은 4개에서 6개입니다.</p>
+  <p class="hint" style="margin:-8px 0 16px">판정 네 가지 : [AI에 맡김] AI 결과를 쓰고 숫자·이름만 한 번 대조 / [사람이 원문과 하나씩 대조] 표시한 곳을 그 언어를 아는 사람이 원문과 맞춰 봄 / [사람이 확인] 원문이나 원 자료(저자 정보, 공식 표기)로 사실만 확인 / [사람이 직접 고침] AI 결과를 쓰지 않고 사람이 다시 씀</p>
+  ${noAI?`<div class="note warn">AI에 맡기는 구간이 하나도 없습니다. 의뢰서 질문 ①은 "어디까지 맡겨도 됩니까"입니다. 사람이 볼 곳만 적으면 질문의 절반에만 답한 것입니다.</div>`:""}
+  ${S.risk.map((r,i)=>`<div class="box"><h3>${tag(`4-${i+1}`)} 구간 ${i+1} ${addDel("risk",i)}</h3>
+    <div class="row"><div class="field">${lab(`risk.${i}.zone`,"구간")}${inp(`risk.${i}.zone`,"예: 작가를 가리키는 말 (대명사, 성별)")}</div>
+    <div class="field">${lab(`risk.${i}.judge`,"판정")}${sel(`risk.${i}.judge`,JUDGES,"선택")}</div></div>
+    <div class="field">${lab(`risk.${i}.basis`,"근거","②와 ③의 어디인지. 아래 버튼으로 넣고 필요한 숫자를 덧붙입니다")}${txt(`risk.${i}.basis`,{rows:2,ph:"예: ② 가설 1(단서 없는 6건 중 4건), ③-1 치명"})}${refChips(`risk.${i}.basis`,["hyp","diag","err"],"② 가설과 ③ 오류를 먼저 채우면 여기서 눌러서 넣을 수 있습니다")}</div></div>`).join("")}
+  ${addBtn("risk","구간")}`; },
+
+rules(){ const zones=zoneNames(); return `
+  <p class="lead">이 표를 받는 사람은 그 언어를 모릅니다. 그 사람이 이 표만 보고 내일부터 할 수 있는 동작으로 씁니다. 원문을 읽어야 확인되는 일이면 무엇을 표시해서 누구에게 넘기는지까지 적습니다. 규칙마다 적용 구간과 근거를 밝힙니다. 8개에서 10개입니다.</p>
+  ${mistake('"평가어에 주의할 것"처럼 무엇을 하라는지 알 수 없는 규칙입니다. "번역문의 형용사와 부사를 모두 표시하고, 표시한 문장 목록을 그 언어를 아는 검수자에게 넘겨 원문과 대조받는다"처럼 씁니다.')}
+  ${zones.length?"":`<div class="note warn">④ 리스크 맵의 구간을 먼저 채우면 적용 구간을 고를 수 있습니다.</div>`}
+  ${S.rules.map((r,i)=>`<div class="box"><h3>${tag(`5-${i+1}`)} 규칙 ⑤-${i+1} ${addDel("rules",i)}</h3>
+    <div class="field">${txt(`rules.${i}.rule`,{rows:2,ph:"검수자가 할 동작"})}<div id="vg-${i}" class="found n">${VAGUE.test(r.rule)?"무엇을 하라는지 알 수 있게 동작으로 고쳐 쓰십시오":""}</div></div>
+    <div class="row"><div class="field">${lab(`rules.${i}.zone`,"적용 구간")}${sel(`rules.${i}.zone`,zones.map(z=>[z[1],`[${z[0]}] ${z[1]}`]),"④의 구간 선택",false)}</div>
+    <div class="field">${lab(`rules.${i}.basis`,"근거")}${txt(`rules.${i}.basis`,{rows:2,ph:"예: ③-1, ② 가설 1"})}</div></div>${refChips(`rules.${i}.basis`,["err","hyp","diag","risk"],"②, ③, ④를 먼저 채우면 여기서 눌러서 넣을 수 있습니다")}</div>`).join("")}
+  ${addBtn("rules","규칙")}`; },
+
+demo(){ const errs=errNames(); return `
+  <p class="lead">문제 구간 세 곳을 실제로 고칩니다. 근거 칸이 ⑤의 규칙을 가리키고, 그 규칙이 ④와 ②를 가리켜 30건까지 끊기지 않고 닿아야 합니다. 점수가 가장 많이 걸린 파트입니다.</p>
+  ${S.demo.map((d,i)=>`<div class="box"><h3>${tag(`6-${i+1}`)} 시연 ⑥-${i+1}</h3>
+    <div class="field">${lab(`demo.${i}.orig`,"[AI 원본]","고칠 대목의 AI 결과물")}${txt(`demo.${i}.orig`,{rows:2})}</div>
+    <div class="field">${lab(`demo.${i}.err`,"어느 오류인가","③의 번호")}${sel(`demo.${i}.err`,errs,"③에서 선택",false)}</div>
+    <div class="field">${lab(`demo.${i}.diag`,"[진단]","유형과 심각도, 원문에서 무엇이 어떻게 달라졌는지")}${txt(`demo.${i}.diag`,{rows:2})}</div>
+    <div class="field">${lab(`demo.${i}.fix`,"[내 수정안]")}${txt(`demo.${i}.fix`,{rows:2})}</div>
+    <div class="field">${lab(`demo.${i}.basis`,"[근거]","적용한 ⑤의 규칙 번호와, 그렇게 고친 이유")}${txt(`demo.${i}.basis`,{rows:2})}${refChips(`demo.${i}.basis`,["rule"],"⑤ 규칙을 먼저 채우면 여기서 눌러서 넣을 수 있습니다")}</div></div>`).join("")}`; },
+
+runs(){ return `
+  <p class="lead">모델명은 화면에 표시된 이름을 그대로 적습니다. 한 과제 안에서는 같은 도구와 같은 모델로 끝까지 진행합니다. 프롬프트는 전문을 붙입니다.</p>
+  ${S.runs.map((r,i)=>`<div class="box"><h3>${tag(`7-${i+1}`)} 기록 ${i+1} ${addDel("runs",i)}</h3>
+    <div class="row"><div class="field">${lab(`runs.${i}.what`,"무엇")}${inp(`runs.${i}.what`)}</div>
+    <div class="field">${lab(`runs.${i}.tool`,"도구와 모델명")}${inp(`runs.${i}.tool`,"예: ChatGPT (화면의 모델명)")}</div>
+    <div class="field">${lab(`runs.${i}.date`,"실행일")}${inp(`runs.${i}.date`,"예: 2026-12-10")}</div></div>
+    <div class="field">${lab(`runs.${i}.prompt`,"프롬프트 전문")}${txt(`runs.${i}.prompt`,{rows:3})}</div></div>`).join("")}
+  ${addBtn("runs","기록")}
+  <div class="field" style="margin-top:12px"><label for="f-verify">${tag("7-V")} 검증 기록 <span class="hint">판정이 흔들리지 않는지 어떻게 확인했는지, 공식 표기나 사실을 어디서 확인했는지</span></label>${txt("verify",{rows:16})}</div>`; },
+
+sum(){ const n=lines(S.summary).length, ch=S.summary.replace(/\s/g,"").length; return `
+  <p class="lead">마지막에 씁니다. 그 언어를 읽지 못하는 팀장이 첫 문장만 읽고 멈춰도 결정을 내릴 수 있게, 첫 문장에 결론을 씁니다. 그다음 문장들은 ②에서 확인한 숫자를 댑니다.</p>
+  <div class="note info">의뢰서 질문 넷에 답했는지 보십시오. ① 어디까지 맡겨도 되는가 ② 반복되는 패턴인가 ③ 무엇을 어떤 기준으로 보는가 ④ 고친 예시가 있는가</div>
+  <div class="field"><label for="f-summary">${tag("1-1")} Executive Summary <span class="hint">15줄 이내</span></label>${txt("summary",{cls:"tall"})}
+    <div class="counter" id="sumCnt">${n}줄 · 공백 빼고 ${ch}자</div></div>
+  ${mistake("결론을 맨 끝에 두는 경우입니다. 또, 숫자 없이 \"자주\", \"많이\"로 쓰면 질문 ②에 답하지 못합니다.")}`; },
+
+app(){ const n=sourceLines().length; return `
+  <div class="field"><label for="f-sources">${tag("A-1")} 코퍼스 30건 출처 목록 <span class="hint">한 줄에 하나. 제목, 매체, 날짜, 링크</span></label>${txt("sources",{cls:"tall"})}
+    <div class="counter" id="srcCnt">${n} / 30줄</div></div>
+  <div class="field"><label for="f-raw">${tag("A-2")} 건별 판정 원자료 <span class="hint">30건 각각에서 무엇을 어떻게 판정했는지. 표를 붙여 넣어도 됩니다</span></label>${txt("raw",{cls:"tall"})}</div>
+  <div class="field"><label for="f-contentText">${tag("A-3")} 의뢰 콘텐츠 원문 <span class="hint">문장마다 번호를 붙이면 ③과 ⑥에서 가리키기 쉽습니다</span></label>${txt("contentText",{cls:"tall"})}</div>
+  <div class="box"><h3>${tag("A-4")} 받은 리뷰 처리 기록</h3>
+    <p class="hint">13주차에 받은 지적을 하나씩 나누어 고친다, 설명을 더한다, 반영하지 않는다 가운데 하나로 정하고 이유를 한 줄 적습니다. 리뷰 한 편에 지적이 여럿이면 지적마다 따로 적습니다. 반영하지 않은 지적도 지우지 않습니다.</p>
+    ${chk("noReview","리뷰를 받지 못했습니다")}
+    ${S.noReview?"":S.reviews.map((r,i)=>`<div style="padding:10px 0;border-top:1px dashed var(--line)"><div style="display:flex;align-items:center;gap:8px">${tag(`A-4-${i+1}`)}<b>지적 ${i+1}</b>${addDel("reviews",i)}</div>
+      <div class="field" style="margin-top:6px">${lab(`reviews.${i}.point`,"받은 지적")}${inp(`reviews.${i}.point`)}</div>
+      <div class="field"><span class="hint">갈래</span>${seg(`reviews.${i}.kind`,KINDS)}</div>
+      <div class="row"><div class="field">${lab(`reviews.${i}.why`,"이유 (한 줄)")}${inp(`reviews.${i}.why`)}</div>
+      <div class="field">${lab(`reviews.${i}.where`,"보고서의 어디에")}${inp(`reviews.${i}.where`,"예: ② 가설 3, ⑥-2 / 반영하지 않음")}</div></div></div>`).join("")}
+    ${S.noReview?"":addBtn("reviews","지적")}</div>`; },
+
+done(){ const miss = STEPS.flatMap(s=>s.missing()); return `
+  ${miss.length?`<div class="note warn"><b>비어 있는 항목 ${miss.length}개</b><ul class="miss">${miss.map(m=>`<li>${esc(m)}</li>`).join("")}</ul></div>`
+   :`<div class="note ok"><b>일곱 파트와 부록을 모두 채웠습니다.</b></div>`}
+  <div class="box"><h3>제출 전 점검 두 가지</h3>
+    ${chk("checks.ai","AI가 낸 판정이나 번역을 옮겨 적은 자리마다 원문과 대조해 확인했습니다")}
+    ${chk("checks.cmp","전공 언어에서 본 것을 영어나 한국어 쪽과 나란히 놓은 문장이 ② 진단에 있습니다 ([2-6])")}</div>
+  <div class="box"><h3>파일 이름</h3><div class="prompt">${esc(fileName())}</div>
+    <p class="hint" style="margin-top:6px">내기 전에 고칠 곳이 보이면 파일을 직접 편집하지 말고 첫 화면의 [백업·제출 파일 불러오기]로 불러와 고친 뒤 다시 만드십시오. 제출은 한 번이므로 낸 뒤에는 다시 내지 않습니다.</p></div>
+  <button class="btn primary" id="dl">제출 파일 만들기</button>
+  <div class="note info" style="margin-top:16px"><b>다음 할 일</b>: 내려받은 파일을 브라우저로 열어 확인한 뒤 e-class 기말 보고서 과제 게시글에 제출합니다. 마감은 12월 21일(월) 23시 59분이고 지각 제출을 받지 않습니다.</div>
+  <details><summary>처음부터 다시 쓰기</summary><p class="hint">이 브라우저에 저장된 내용을 지웁니다. 되돌릴 수 없습니다.</p>
+    <button class="btn small" id="reset">입력 내용 모두 지우기</button></details>`; },
+};
+function fileName(){ return `기말보고서_${S.cls||"분반"}_${S.sid.trim()||"학번"}_${S.name.trim()||"이름"}.html`; }
+function onInputExtra(k){
+  if(k==="lang"||k==="compLang"){ ["dirFrom","dirTo"].forEach(p=>{ const el=document.getElementById("f-"+p); if(el) el.outerHTML=sel(p,LANGS_DIR(),"선택"); }); }
+  if(k==="sources"){ const c=document.getElementById("srcCnt"); if(c) c.textContent=sourceLines().length+" / 30줄"; }
+  if(k==="summary"){ const c=document.getElementById("sumCnt"); if(c) c.textContent=`${lines(S.summary).length}줄 · 공백 빼고 ${S.summary.replace(/\s/g,"").length}자`; }
+  const m=k.match(/^rules\.(\d+)\.rule$/); if(m){ const el=document.getElementById("vg-"+m[1]); if(el) el.textContent=VAGUE.test(S.rules[+m[1]].rule)?"무엇을 하라는지 알 수 있게 동작으로 고쳐 쓰십시오":""; }
+}
+
+/* 제출 파일 */
+function fields(){
+  const t = s => String(s??"").trim();
+  const f = {"0-1":S.cls, "0-2":t(S.sid), "0-3":t(S.name), "0-4":`전공 언어: ${langName()} / 비교 언어: ${t(S.compLang)}`,
+    "0-8": S.dirFrom&&S.dirTo?`${S.dirFrom} → ${S.dirTo}`:"", "0-5":t(S.task), "0-7":[t(S.content.what),t(S.content.src)].filter(Boolean).join(" / "),
+    "0-6":t(S.market), "1-1":t(S.summary), "2-1":t(S.why), "2-3":`구성: ${t(S.corpus.design)}\n처리 방식: ${t(S.corpus.tool)}`,
+    "2-6":t(S.compare), "2-7":t(S.limits), "3-0":`치명: ${t(S.sev.c)}\n중대: ${t(S.sev.m)}\n경미: ${t(S.sev.n)}`, "7-V":t(S.verify),
+    "A-1":sourceLines().map((s,i)=>`${i+1}. ${s}`).join("\n"), "A-2":t(S.raw), "A-3":t(S.contentText)};
+  S.diag.forEach((d,i)=> f[WEEKS[i][0]] = `${t(d.text)}${d.use?` [${d.use}]`:""}`);
+  S.hyp.forEach((h,i)=> f[`2-4-${i+1}`] = `가설: ${t(h.text)}\n나온 행: ${weekOf(h.row)}\n30건 결과: ${t(h.result)}\n판정: ${h.verdict}`);
+  S.cases.forEach((c,i)=> f[`2-5-${i+1}`] = `원문: ${t(c.src)}\nAI 결과: ${t(c.out)}\n풀이: ${t(c.gloss)}`);
+  S.errors.forEach((r,i)=> f[`3-${i+1}`] = `원문: ${t(r.src)}\nAI 결과물: ${t(r.out)}\n유형: ${[r.type,r.type2].filter(Boolean).join(" + ")}\n심각도: ${r.sev}\n판정 이유: ${t(r.why)}`);
+  S.risk.forEach((r,i)=> f[`4-${i+1}`] = `구간: ${t(r.zone)}\n판정: ${r.judge}\n근거: ${t(r.basis)}`);
+  S.rules.forEach((r,i)=> f[`5-${i+1}`] = `규칙: ${t(r.rule)}\n적용 구간: ${t(r.zone)}\n근거: ${t(r.basis)}`);
+  S.demo.forEach((d,i)=> f[`6-${i+1}`] = `AI 원본: ${t(d.orig)}\n오류: ${d.err}\n진단: ${t(d.diag)}\n수정안: ${t(d.fix)}\n근거: ${t(d.basis)}`);
+  S.runs.forEach((r,i)=> f[`7-${i+1}`] = `무엇: ${t(r.what)}\n도구: ${t(r.tool)}\n실행일: ${t(r.date)}\n프롬프트: ${t(r.prompt)}`);
+  f["A-4"] = S.noReview ? "리뷰를 받지 못함" : S.reviews.map((r,i)=>`${i+1}. ${t(r.point)} → ${r.kind}. ${t(r.why)} (${t(r.where)})`).join("\n");
+  f["C-1"] = S.checks.ai?"예":"아니오"; f["C-2"] = S.checks.cmp?"예":"아니오";
+  return f;
+}
+function buildReport(draft=false){
+  const f = fields(), now = new Date(), e = esc, br = s => e(String(s??"").trim()).replace(/\n/g,"<br>") || '<span class="empty">비어 있음</span>';
+  const missing = STEPS.flatMap(s=>s.missing());
+  const json = JSON.stringify({schema:SCHEMA, version:1, draft, generatedAt:now.toISOString(), missing, fields:f, state:Object.assign({},S,{step:0,mid:null})}).replace(/</g,"\\u003c");
+  const kv = (t,label,v) => `<tr><th><span class="t">[${t}]</span> ${label}</th><td>${br(v)}</td></tr>`;
+  const grid = (heads, rows) => `<div class="tw"><table class="grid"><tr>${heads.map(h=>`<th>${h}</th>`).join("")}</tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</table></div>`;
+  const tg = t => `<span class="t">[${t}]</span>`;
+  return `<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${draft?"[작성 중 백업] ":""}기말 보고서 (${e(f["0-1"])} ${e(f["0-2"])} ${e(f["0-3"])})</title>
+<style>
+body{margin:0;background:#f4f6f8;color:#1b2430;font:15px/1.7 "Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif}
+.page{max-width:980px;margin:0 auto;padding:28px 16px 60px}
+header{border-bottom:2px solid #1f5f8b;padding-bottom:12px;margin-bottom:8px}
+h1{font-size:20px;margin:0 0 4px} .meta{color:#5d6a78;font-size:13px}
+h2{font-size:17px;margin:30px 0 8px;color:#1f5f8b} h3{font-size:15px;margin:18px 0 6px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d9dfe6}
+th,td{border-top:1px solid #d9dfe6;padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+table.kv th{width:28%;font-weight:600;background:#f8fafb;font-size:14px}
+table.grid th{background:#f8fafb;font-size:13px;font-weight:600;white-space:nowrap}
+table.grid td{font-size:14px;border-left:1px solid #eef1f4}
+.tw{overflow-x:auto}
+.t{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#1f5f8b;white-space:nowrap}
+.empty{color:#b3261e;font-size:13px}
+.warn{background:#fbf0de;border-radius:6px;padding:8px 12px;font-size:13px;margin-top:10px}
+.summary{background:#fff;border:1px solid #d9dfe6;padding:12px 14px;white-space:normal}
+footer{margin-top:30px;font-size:12px;color:#5d6a78}
+@media print{body{background:#fff}.page{padding:0}}
+</style></head><body><div class="page">
+<header><h1>기말 보고서${draft?" <span style=\"color:#b3261e\">· 작성 중 백업</span>":""}</h1>
+${draft?`<div class="warn" style="background:#fbe7e5;border-color:#b3261e">작성 중 백업 파일입니다. 제출용이 아닙니다. 작성 도우미 첫 화면의 [백업·제출 파일 불러오기]로 불러와 이어서 쓰십시오.</div>`:""}
+<div class="meta">멀티링구얼 AI 텍스트분석과 적용 · ${e(f["0-1"])}반 · ${e(f["0-2"])} ${e(f["0-3"])} · 작성 도우미로 생성 ${e(now.toLocaleString("ko-KR",{timeZone:"Asia/Seoul",hour12:false}))}</div>
+${missing.length?`<div class="warn">제출 시점에 비어 있던 항목 ${missing.length}개: ${missing.map(e).join(", ")}</div>`:""}
+</header>
+<table class="kv">${kv("0-4","언어쌍",f["0-4"])}${kv("0-5","이 팀이 반복해서 맡는 일",f["0-5"])}${kv("0-6","나가는 시장",f["0-6"])}${kv("0-7","의뢰 콘텐츠",f["0-7"])}${kv("0-8","의뢰 콘텐츠의 언어쌍과 방향",f["0-8"])}</table>
+
+<h2>① Executive Summary ${tg("1-1")}</h2><div class="summary">${br(f["1-1"])}</div>
+
+<h2>② 진단</h2>
+<table class="kv">${kv("2-1","분야를 고른 이유",f["2-1"])}</table>
+<h3>학기 세트에서 본 것 ${tg("2-2")}</h3>
+${grid(["주차","방법","확인한 것","이 보고서에서"], S.diag.map((d,i)=>[`${tg(WEEKS[i][0])} ${WEEKS[i][1]}`, e(WEEKS[i][2]), br(d.text), e(d.use)||'<span class="empty">미선택</span>']))}
+<h3>코퍼스 30건 ${tg("2-3")}</h3>
+<table class="kv">${kv("2-3","구성",S.corpus.design)}${kv("2-3","처리 방식",S.corpus.tool)}</table>
+<h3>가설과 30건 결과 ${tg("2-4")}</h3>
+${grid(["가설","나온 행","30건에서 나온 것","판정"], S.hyp.map((h,i)=>[`${tg(`2-4-${i+1}`)} ${br(h.text)}`, e(weekOf(h.row))||"-", br(h.result), e(h.verdict)||'<span class="empty">미선택</span>']))}
+<h3>대표 사례 ${tg("2-5")}</h3>
+${grid(["","원문","AI 결과","한국어 뜻과 풀이"], S.cases.map((c,i)=>[tg(`2-5-${i+1}`), br(c.src), br(c.out), br(c.gloss)]))}
+<table class="kv" style="margin-top:12px">${kv("2-6","언어 간 비교",f["2-6"])}${kv("2-7","이 진단이 말하지 못하는 것",f["2-7"])}</table>
+
+<h2>③ 오류 유형과 심각도</h2>
+${grid(["등급","이 의뢰에서의 기준"], [["치명",br(S.sev.c)],["중대",br(S.sev.m)],["경미",br(S.sev.n)]])}
+<div style="height:12px"></div>
+${grid(["번호","원문","AI 결과물","오류 유형","심각도","판정 이유"], S.errors.map((r,i)=>[`${tg(`3-${i+1}`)} ③-${i+1}`, br(r.src), br(r.out), e([r.type,r.type2].filter(Boolean).join(" + "))||'<span class="empty">미선택</span>', e(r.sev)||'<span class="empty">미선택</span>', br(r.why)]))}
+
+<h2>④ 리스크 맵</h2>
+${grid(["구간","판정","근거"], S.risk.map((r,i)=>[`${tg(`4-${i+1}`)} ${br(r.zone)}`, e(r.judge)||'<span class="empty">미선택</span>', br(r.basis)]))}
+
+<h2>⑤ 운용 가이드라인</h2>
+${grid(["번호","규칙","적용 구간","근거"], S.rules.map((r,i)=>[`${tg(`5-${i+1}`)} ⑤-${i+1}`, br(r.rule), br(r.zone), br(r.basis)]))}
+
+<h2>⑥ 시연</h2>
+${S.demo.map((d,i)=>`<h3>⑥-${i+1} ${tg(`6-${i+1}`)}</h3><table class="kv">${kv(`6-${i+1}`,"AI 원본",d.orig)}${kv(`6-${i+1}`,`진단 ${d.err?`(${e(d.err)})`:""}`,d.diag)}${kv(`6-${i+1}`,"내 수정안",d.fix)}${kv(`6-${i+1}`,"근거",d.basis)}</table>`).join("")}
+
+<h2>⑦ 실행 기록 (부록)</h2>
+${grid(["번호","무엇","도구와 모델명","실행일","프롬프트"], S.runs.map((r,i)=>[tg(`7-${i+1}`), br(r.what), br(r.tool), br(r.date), br(r.prompt)]))}
+<table class="kv" style="margin-top:12px">${kv("7-V","검증 기록",f["7-V"])}</table>
+
+<h2>부록</h2>
+<table class="kv">${kv("A-1",`코퍼스 출처 목록 (${sourceLines().length}줄)`,f["A-1"])}${kv("A-2","건별 판정 원자료",f["A-2"])}${kv("A-3","의뢰 콘텐츠 원문",f["A-3"])}</table>
+<h3>받은 리뷰 처리 기록 ${tg("A-4")}</h3>
+${S.noReview?`<p>리뷰를 받지 못했습니다.</p>`:grid(["번호","받은 지적","갈래","이유","보고서의 어디에"], S.reviews.map((r,i)=>[tg(`A-4-${i+1}`), br(r.point), e(r.kind)||'<span class="empty">미선택</span>', br(r.why), br(r.where)]))}
+
+<footer>제출 전 점검: AI 결과 대조 ${e(f["C-1"])} · 언어 간 비교 ${e(f["C-2"])}. 파일 안에 채점용 데이터가 함께 들어 있습니다. 작성 도우미에서 이 파일을 다시 불러올 수 있습니다.</footer>
+</div>
+<script type="application/json" id="hw-data">${json}<\/script>
+</body></html>`;
+}
+function readData(text){
+  const m = text.match(/<script type="application\/json" id="hw-data">([\s\S]*?)<\/script>/);
+  if(!m) throw new Error("작성 도우미로 만든 파일이 아닙니다");
+  return JSON.parse(m[1]);
+}
+function readSubmission(text){ const d=readData(text); if(d.schema!==SCHEMA) throw new Error(d.schema===PLAN_SCHEMA?"12주차 계획서 파일입니다. 위의 [계획서 파일 불러오기]를 쓰십시오":"다른 과제의 파일입니다"); return d; }
+function importPlan(text){
+  const d=readData(text); if(d.schema!==PLAN_SCHEMA) throw new Error(d.schema===SCHEMA?"기말 보고서 파일입니다. 아래의 [백업·제출 파일 불러오기]를 쓰십시오":"12주차 계획서 파일이 아닙니다");
+  const p=d.state||{}; const n=blank();
+  Object.assign(n, {cls:p.cls||"", sid:p.sid||"", name:p.name||"", nonMajor:!!p.nonMajor, lang:p.lang||"", compLang:p.compLang||"",
+    dirFrom:p.dirFrom||"", dirTo:p.dirTo||"", question:p.question||"", content:Object.assign(n.content, p.content||{}, p.content&&p.content.genre ? {what:`${p.content.what||""} (${p.content.genre})`.trim(), genre:""} : {}),
+    sources:p.sources||""});
+  (p.diag||[]).forEach((x,i)=>{ if(n.diag[i]) n.diag[i].text = x.na ? `미실행. ${x.plan||""}`.trim() : (x.text||""); });
+  if(p.corpus) n.corpus.design = p.corpus.design||"";
+  const rowMap = {"3-1":"2-2-1","3-2":"2-2-2","3-3":"2-2-3","3-4":"2-2-4","3-5":"2-2-5","3-6":"2-2-6","3-7":"2-2-7"};
+  (p.hyp||[]).forEach((h,i)=>{ if(n.hyp[i]) Object.assign(n.hyp[i], {text:h.text||"", row:rowMap[h.row]||""}); });
+  return n;
+}
+window.__buildReport = buildReport; window.__importPlan = importPlan;
+
+function fillDemo(){
+  S = Object.assign(blank(), {isDemo:true, step:1, cls:"AA", sid:"202512345", name:"홍길동", lang:"한국어", nonMajor:true, compLang:"영어", dirFrom:"한국어", dirTo:"영어",
+    task:"[예시] 신간이 나올 때마다 작가 소개문을 영어로 옮겨 해외 출판사에 보낸다", content:{what:"[예시] 작가 소개문, A4 1장", src:"[예시] 가상 출판사", genre:""}, market:"[예시] 해외 출판사와 독자", why:"[예시] 문학 소개문을 잘 알아서",
+    diag:WEEKS.map((w,i)=>({text:`[예시] ${w[1]} 결과`, use:USES[i%2]})), corpus:{design:"[예시] 3개 매체 10건씩", tool:"[예시] ChatGPT 통째 번역"},
+    hyp:[0,1,2].map(i=>({text:`[예시] 가설 ${i+1}`, row:WEEKS[i+2][0], result:"[예시] 6건 중 4건", verdict:VERDICTS[i]})),
+    cases:[0,1].map(i=>({src:"[예시] 원문", out:"[예시] AI", gloss:"[예시] 풀이"})), compare:"[예시] 비교", limits:"[예시] 한계",
+    sev:{c:"[예시] 회수", m:"[예시] 뜻이 바뀜", n:"[예시] 결이 다름"},
+    errors:[0,1,2,3,4].map(i=>({src:`[예시] 원문 ${i+1}`, out:"[예시] 번역", type:TYPE_OPTS[i], type2:"", sev:SEVS[i%3], why:"[예시] 이유"})),
+    risk:JUDGES.map((j,i)=>({zone:`[예시] 구간 ${i+1}`, judge:j, basis:"[예시] ② 가설 1"})),
+    rules:[0,1,2,3,4,5,6,7].map(i=>({rule:`[예시] 규칙 ${i+1}`, zone:`[예시] 구간 ${1+i%4}`, basis:"[예시] ③-1"})),
+    demo:[0,1,2].map(i=>({orig:"[예시] AI 원본", err:`③-${i+1}`, diag:"[예시] 진단", fix:"[예시] 수정", basis:"[예시] ⑤-1"})),
+    runs:[{what:"코퍼스", tool:"ChatGPT", date:"2026-12-10", prompt:"Translate..."}], verify:"[예시] 재판정",
+    summary:"[예시] 결론", sources:Array.from({length:30},(_,i)=>`[예시] 기사 ${i+1}`).join("\n"), raw:"[예시] 원자료", contentText:"[예시] 원문",
+    reviews:[{point:"[예시] 지적", kind:"고친다", why:"[예시] 이유", where:"② 가설 3"}], checks:{ai:true,cmp:true}});
+  save(); render(); toast("예시 입력으로 채웠습니다");
+}
+
+/* ---------- 공통: 단계 이동, 입력 저장, 내려받기 ---------- */
+function renderNav(){
+  document.getElementById("nav").innerHTML = STEPS.map((s,i)=>{
+    const m = s.missing(); const total = i===0||i===STEPS.length-1;
+    const cls = total ? "" : (m.length===0 ? "done" : (i<S.step||m.length<(s.max||0)) ? "part" : "");
+    return `<button data-go="${i}" ${i===S.step?'aria-current="step"':""}><span class="dot ${cls}">${cls==="done"?"✓":""}</span><span>${s.title}</span></button>`;
+  }).join("");
+  document.getElementById("bar").style.width = `${(S.step/(STEPS.length-1))*100}%`;
+}
+function render(focusId){
+  const s = STEPS[S.step];
+  document.getElementById("main").innerHTML = `
+    <div class="eyebrow">${S.step===0?"":`${S.step} / ${STEPS.length-1}`} ${tagChips(s.tags)}</div>
+    <h2>${s.title}</h2>
+    ${VIEW[s.id]()}
+    <div class="navbar">
+      <button class="btn" data-go="${S.step-1}" ${S.step===0?"disabled":""}>이전</button>
+      ${S.step<STEPS.length-1?`<button class="btn primary" data-go="${S.step+1}">${S.step===0?"시작하기":"다음"}</button>`:""}
+    </div>`;
+  renderNav();
+  document.getElementById("demoSlot").innerHTML = !SHOW_DEMO ? "" : S.isDemo ? `<span class="demo-badge">예시 입력으로 채운 상태</span>` : (S.step===0?`<button class="btn small" id="demo">예시로 채워 보기</button>`:"");
+  if(focusId){ const el=document.getElementById(focusId); if(el){ el.focus(); } }
+}
+document.addEventListener("change", async e=>{
+  if(e.target.id==="importFile" && e.target.files[0]){
+    if(hasWork() && !window.confirm("지금 이 브라우저에 있는 내용이 불러온 파일의 내용으로 바뀝니다. 계속할까요?")){ e.target.value=""; return; }
+    try{ const d = readSubmission(await e.target.files[0].text()); S = fix(Object.assign(blank(), d.state, {step:1, isDemo:false, mid:S.mid})); save(); render(); toast("불러왔습니다. 이어서 쓰세요"); }
+    catch(err){ toast("불러오지 못했습니다: "+err.message); }
+    e.target.value=""; return;
+  }
+  if(e.target.id==="midFile" && e.target.files[0]){
+    const f=e.target.files[0];
+    try{ if(/\.html?$/i.test(f.name)) throw new Error("html 파일입니다. 중간대체과제는 .docx 파일입니다");
+      S.mid = parseMidterm(await readDocxXml(await f.arrayBuffer()), f.name); save(); render(); toast("중간대체과제를 불러왔습니다. ② 진단 단계에서 펼쳐 보세요"); }
+    catch(err){ toast("불러오지 못했습니다: "+err.message); }
+    e.target.value=""; return;
+  }
+  if(e.target.id==="planFile" && e.target.files[0]){
+    if(hasWork() && !window.confirm("지금까지 입력한 내용을 지우고 계획서 내용으로 새로 시작합니다. 계속할까요?")){ e.target.value=""; return; }
+    try{ S = importPlan(await e.target.files[0].text()); S.step=1; save(); render(); toast("계획서 내용을 채웠습니다"); }
+    catch(err){ toast("불러오지 못했습니다: "+err.message); }
+    e.target.value=""; return;
+  }
+});
+document.addEventListener("input", e=>{
+  const k = e.target.dataset.k; if(!k) return;
+  if(e.target.type==="checkbox"||e.target.type==="radio") return;
+  set(k, e.target.value); save(); renderNav(); onInputExtra(k);
+});
+document.addEventListener("change", e=>{
+  const k = e.target.dataset.k; if(!k) return;
+  if(e.target.type==="checkbox") set(k, e.target.checked);
+  else if(e.target.type==="radio"){ if(e.target.checked) set(k, e.target.value); }
+  else set(k, e.target.value);
+  const dm=k.match(/^demo\.(\d+)\.err$/); if(dm && e.target.value){ const d=S.demo[+dm[1]], n=+e.target.value.split("-")[1]-1, er=S.errors[n];
+    if(er){ let filledNow=false; if(!filled(d.orig)&&filled(er.out)){ d.orig=er.out; filledNow=true; } if(!filled(d.diag)&&(er.type||er.sev)){ d.diag=[er.type,er.sev].filter(Boolean).join(", ")+". "; filledNow=true; }
+      if(filledNow){ save(); render(); toast("③에서 AI 결과물과 유형·심각도를 가져왔습니다. 진단을 이어 쓰세요"); return; } } }
+  save();
+  if(e.target.dataset.r) render(e.target.id||null); else renderNav();
+});
+const ROWF = {hyp:()=>({text:"", row:"", result:"", verdict:""}), cases:()=>({src:"",out:"",gloss:""}), errors:eRow, risk:rRow, rules:gRow, runs:()=>({what:"",tool:"",date:"",prompt:""}), reviews:()=>({point:"",kind:"",why:"",where:""})};
+document.addEventListener("click", async e=>{
+  const go = e.target.closest("[data-go]");
+  if(go && !go.disabled){ S.step = Math.max(0,Math.min(STEPS.length-1,+go.dataset.go)); save(); render(); window.scrollTo({top:0}); return; }
+  const add = e.target.closest("[data-add]");
+  if(add){ const l=add.dataset.add; if(S[l].length<(LIM[l]||[0,99])[1]){ S[l].push(ROWF[l]()); save(); render(); } return; }
+  const del = e.target.closest("[data-del]");
+  if(del){ const [l,i]=del.dataset.del.split("."); const r=S[l][+i]; const has=Object.values(r).some(filled);
+    if(has && !window.confirm("이 줄에 적은 내용이 지워집니다. 뺄까요?")) return;
+    S[l].splice(+i,1); save(); render(); return; }
+  if(e.target.id==="midClear"){ S.mid=null; save(); render(); toast("중간대체과제 참고 자료를 지웠습니다"); return; }
+  const ins = e.target.closest("[data-ins]");
+  if(ins){ const p=ins.dataset.ins, r=ins.dataset.ref, cur=String(get(p)||"").replace(/\s+$/,"");
+    const key=x=>x.trim().split(/[ (]/)[0]; if(cur.split(/,|\n/).some(x=>key(x)===key(r))){ toast("이미 넣은 근거입니다"); return; }
+    const v = cur ? `${cur}, ${r}` : r; set(p, v); save(); renderNav();
+    const el=document.getElementById("f-"+p); if(el){ el.value=v; el.focus(); el.setSelectionRange(v.length,v.length); } return; }
+  if(e.target.id==="backupNow"){ e.target.disabled=true; try{ await download(true); } finally{ e.target.disabled=false; } return; }
+  if(e.target.id==="saveNow"){ if(save()) toast("임시저장했습니다. 이 브라우저에서 이 파일을 다시 열면 이어서 쓸 수 있습니다"); else toast("저장하지 못했습니다. 시크릿 창이면 일반 창에서 여십시오"); return; }
+  if(e.target.id==="demo"){ fillDemo(); return; }
+  if(e.target.id==="reset"){ if(!window.confirm("이 브라우저에 저장된 입력 내용을 모두 지웁니다. 되돌릴 수 없습니다. 먼저 [파일로 백업]을 해 두었습니까? 지울까요?")) return; S = blank(); save(); render(); toast("입력 내용을 지웠습니다"); return; }
+  if(e.target.id==="dl"){ e.target.disabled=true; try{ await download(); } finally{ e.target.disabled=false; } }
+});
+let tt; function toast(m){ const t=document.getElementById("toast"); t.textContent=m; t.classList.add("on"); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove("on"),2800); }
+async function download(draft=false){
+  let html;
+  try{ html = buildReport(draft); }catch(err){ toast("파일을 만들지 못했습니다: "+err.message); return; }
+  const d0=new Date(), stamp=`${String(d0.getMonth()+1).padStart(2,"0")}${String(d0.getDate()).padStart(2,"0")}-${String(d0.getHours()).padStart(2,"0")}${String(d0.getMinutes()).padStart(2,"0")}`;
+  const name = draft ? "작성중백업_"+fileName().replace(/\.html$/,`_${stamp}.html`) : fileName(); const blob = new Blob([html],{type:"text/html;charset=utf-8"});
+  let dl = null;
+  try{ dl = window.claude?.use ? await window.claude.use("downloads") : null; }catch(e){ dl=null; }
+  const okMsg = draft ? "백업 파일을 저장했습니다. 제출용이 아닙니다" : "저장했습니다. e-class에 올리세요"; const mark=()=>{ if(draft){ try{ localStorage.setItem(KEY+"-backup", String(Date.now())); }catch(e){} showBackup(); } };
+  if(dl){ try{ await dl.save({filename:name, data:blob}); mark(); toast(okMsg); }
+    catch(err){ if(err?.code!=="declined") toast("저장하지 못했습니다. 잠시 뒤 다시 누르세요"); } return; }
+  const url = URL.createObjectURL(blob); const a = document.createElement("a");
+  a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(url),4000);
+  mark(); toast(draft ? "백업 파일을 내려받았습니다. 제출용이 아닙니다" : "내려받았습니다. e-class에 올리세요");
+}
+render();
+</script>
+
+</body></html>
