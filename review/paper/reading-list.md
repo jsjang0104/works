@@ -89,7 +89,7 @@
 - [ ] 2602 - TheoryCoder2 @@ Learning Abstractions for Hierarchical Planning in Program-Synthesis Agents
   - TheoryCoder가 hand-coded abstraction에 의존하던 한계를 줄이기 위해 LLM의 in-context learning으로 high-level PDDL abstraction도 학습한다. 경험에서 얻은 abstraction을 low-level world model과 연결해 sample-efficient hierarchical planning과 generalization을 수행한다. [원문](https://arxiv.org/html/2602.00929)
 
-- [ ] 2605 - **Pinductor** @@ Learning POMDP World Models from Observations with Language-Model Priors
+- [X] 2605 - **Pinductor** @@ Learning POMDP World Models from Observations with Language-Model Priors
   - ground-truth hidden state 없이 observation–action–reward trajectory로 executable POMDP model을 학습한다. 후보 model이 추정한 belief와 distance-kernel likelihood로 설명력을 평가하고 LLM이 program을 반복 수정한다. [원문](https://arxiv.org/html/2605.13740)
 
 - [X] 2611 - **ABC** @@ Abstract Beliefs for Code World Models
