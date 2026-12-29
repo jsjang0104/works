@@ -128,7 +128,31 @@ Philipp Hennig, Bernhard Schölkopf
     4. Planner: 어떤 행동을 수행할지 결정
 
 - Pinductor의 Planner: 기존 POMDP Coder 연구에서 사용한 Belief-space Planner 사용 (A* 기반)
+    - A*란?: 출발점에서 목적지까지 최소 비용 경로를 찾는 탐색 알고리즘
 
 ## 실험 결과
 
-- 실험 종류: MiniGrid, Blocks World, MineSweeper
+- 실험 환경: 
+    - MiniGrid (Empty, Corners, Lava, Unlock, Four Rooms), Blocks World (블록 재배치), MineSweeper (Easy, Medium, Hard)
+    - 사용 LLM: Qwen 3.6 Plus
+![alt text](image-4.png)
+
+- 주요 결과
+    1. Pinductor는 POMDP Coder보다 **적은 정보**를 제공받으면서 여러 환경에서 **비슷한 성능**을 달성
+    2. Sample Efficiency가 높음 (온라인 에피소드 기준)
+        - Pinductor: 3 episodes
+        - POMDP Coder: 3 episodes
+        - DreamerV3, PPO-GRU: 1000 episodes
+    3. LLM의 사전 지식만으로는 충분하지 않음. 실제 데이터를 이용한 반복적인 평가와 수정 과정이 상당히 중요하다는 결과. (LLM이 한 번 생성한 모델 vs 전체 pinductor)
+        - Lava: 8% -> 83%
+        - Four Rooms: 5% -> 80%
+        - Unlock: 11% -> 53%
+
+## 논문의 한계점
+
+- Symbolic State Schema - 상태를 어떤 변수로 표현할지는 사람이 미리 제공
+- Hand-designed Distance - 관측 간 거리 함수를 환경별로 직접 설계
+- Particle Degeneracy - 상태 공간이 커지면 일부 Particle에 가중치가 집중
+- Identifiability - 관측되지 않은 규칙을 정확하게 학습하기 어려움
+- Continous Environment - 연속적인 상태 공간에서 충분히 검증되지 않음
+- Long-horizon Planning - 장기 계획 문제에서 추론 및 탐색의 한계 발생
