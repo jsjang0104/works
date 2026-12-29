@@ -13,7 +13,7 @@
 - [x] 1912 - Dreamer @@ Dream to Control Learning Behaviors by Latent Imagination
   - image observation에서 world model을 학습하고, latent space에서 imagined trajectory를 생성해 long-horizon behavior를 학습한다. learned state value의 analytic gradient를 imagined trajectory를 통해 전달해 policy를 효율적으로 개선한다. [원문](https://arxiv.org/abs/1912.01603)
 
-- [ ] 2010 - DreamerV2 @@ Mastering Atari with Discrete World Models
+- [ ] 2010 - **DreamerV2** @@ Mastering Atari with Discrete World Models
   - discrete representation을 사용하는 world model을 policy와 별도로 학습하고, compact latent space의 prediction만으로 behavior를 학습한다. 이를 통해 Atari에서도 imagination으로 학습한 policy가 human-level performance에 도달하도록 한다. [원문](https://arxiv.org/abs/2010.02193)
 
 - [ ] 2202 - TSSM @@ Reinforcement Learning with Transformer World Models
@@ -24,7 +24,8 @@
 
 - [ ] 2206 - MWM @@ Masked World Models for Visual Control
   - 작은 object와 robot의 interaction을 더 정확히 모델링하기 위해 visual representation learning과 dynamics learning을 분리한다. masked convolutional feature에서 pixel을 복원하는 ViT autoencoder에 reward prediction objective를 더하고, 그 representation 위에서 latent dynamics model을 학습한다. [원문](https://arxiv.org/abs/2206.14244)
-- [ ] 2209 - IRIS @@ Transformers are Sample Efficient World Models
+
+- [ ] 2209 - **IRIS** @@ Transformers are Sample Efficient World Models
   - 적은 environment interaction으로도 장기간 정확한 imagination을 제공하도록 discrete autoencoder와 autoregressive Transformer를 결합한 world model을 학습한다. agent는 이 world model 안에서 behavior를 학습해 Atari 100k의 sample efficiency를 높인다. [원문](https://arxiv.org/abs/2209.00588)
 
 - [ ] 2210 - Transformer-Based World Models Are Happy With 100k Interactions
@@ -33,17 +34,17 @@
 - [ ] 2210 - TECO @@ Temporally Consistent Video Transformer for Long-Term Video Prediction
   - 화면 밖으로 나갔다 돌아온 scene이 달라지는 temporal inconsistency를 줄이기 위해 long-term video prediction을 다룬다. input sequence를 적은 embedding으로 압축한 뒤 temporal transformer와 spatial MaskGit으로 확장해 long-term consistency와 sampling efficiency를 개선한다. [원문](https://arxiv.org/abs/2210.02396)
 
-- [ ] 2301 - DreamerV3 @@ Mastering Diverse Domains through World Models
+- [ ] 2301 - **DreamerV3** @@ Mastering Diverse Domains through World Models
   - world model에서 future scenario를 imagination하며 behavior를 개선하되, normalization·balancing·transformation으로 다양한 domain에서 학습을 안정화한다. task별 tuning 없이 single configuration으로 150개 이상의 task를 해결하는 general RL algorithm을 제안한다. [원문](https://arxiv.org/abs/2301.04104)
 
 - [ ] 2311 - S4WM @@ Facing Off World Model Backbones: RNNs, Transformers, and S4
   - partial observability에서 필요한 long-term memory를 위해 parallelizable S4 계열 SSM과 latent variable modeling을 결합한 S4WM을 제안한다. RNN·Transformer·S4 world model을 비교하며 long-term imagination과 memory-based reasoning에서의 성능 및 학습 효율을 평가한다. [원문](https://arxiv.org/abs/2307.02064)
 
-- [ ] 2509 - DreamerV4 @@ Training Agents Inside of Scalable World Models
+- [ ] 2509 - **DreamerV4** @@ Training Agents Inside of Scalable World Models
   - 복잡한 object interaction을 정확하고 빠르게 예측하도록 shortcut forcing과 효율적인 transformer architecture를 사용하는 world model을 학습한다. unlabeled video와 소량의 action-labeled data로 world model을 구축하고, offline data에서 얻은 imagination 안에서 RL로 Minecraft의 long-horizon task를 해결한다. [원문](https://arxiv.org/abs/2509.24527)
 
 ## LLM-based World Models
-- [X] 2210 - ReAct @@ Synergizing Reasoning and Acting in Language Models
+- [X] 2210 - **ReAct** @@ Synergizing Reasoning and Acting in Language Models
   - LLM이 reasoning trace와 task-specific action을 번갈아 생성하도록 해 reasoning과 environment interaction을 연결한다. action으로 얻은 external information을 바탕으로 plan을 갱신하고 failure에 대응해 hallucination과 error propagation을 줄인다. [원문](https://arxiv.org/abs/2210.03629)
 
 - [ ] 2302 - DEPS @@ Describe, Explain, Plan and Select_ Interactive Planning with Large Language Models Enables Open-World Multi-Task Agents
@@ -58,10 +59,10 @@
 - [ ] 2407 - DiVE @@ Enhancing Agent Learning through World Dynamics Modeling
   - LLM의 prior knowledge와 실제 environment dynamics 사이의 gap을 줄이기 위해 소량의 demonstration에서 world dynamics를 발견하고 검증한다. Discover·Verify·Evolve 단계를 통해 부정확한 dynamics를 걸러내고 현재 상황에 맞는 지식으로 확장해 decision-making을 개선한다. [원문](https://arxiv.org/abs/2407.17695)
 
-- [ ] 2410 - WALL-E @@ World Alignment by Rule Learning Improves World Model-based LLM Agents
+- [ ] 2410 - **WALL-E** @@ World Alignment by Rule Learning Improves World Model-based LLM Agents
   - LLM의 prediction과 실제 exploration trajectory를 비교해 environment-specific rule을 gradient-free로 생성·수정·제거한다. LLM과 learned rule을 결합한 aligned world model에서 model-predictive control로 look-ahead action을 최적화한다. [원문](https://arxiv.org/abs/2410.07484)
 
-- [ ] 2504 - WALL-E 2.0 @@ World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents
+- [ ] 2504 - **WALL-E 2.0** @@ World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents
   - exploration trajectory에서 action rule·knowledge graph·scene graph를 추출하고 executable code로 변환해 LLM world model을 environment dynamics에 맞춘다. 이렇게 구성한 neurosymbolic world model과 LLM planner를 model-predictive control로 연결해 추가 training이나 RL 없이 look-ahead action을 개선한다. [원문](https://arxiv.org/abs/2504.15785)
 
 ## Neuro-Symbolic World Models
@@ -77,7 +78,7 @@
 - [X] 2505 - **PoE-World** @@ Compositional World Modeling with Products of Programmatic Experts
   - monolithic program 대신 작은 programmatic experts를 exponentially-weighted product로 결합해 stochastic world model을 학습한다. 짧은 demonstration으로 복잡한 Atari dynamics를 추정하고, model-based planning과 새로운 레벨로의 generalization을 지원한다. [원문](https://arxiv.org/html/2505.10819)
 
-- [X] 2505 - POMDP Coder @@ LLM-Guided Probabilistic Program Induction for POMDP Model Estimation
+- [X] 2505 - **POMDP Coder** @@ LLM-Guided Probabilistic Program Induction for POMDP Model Estimation
   - LLM을 prior로 사용해 initial state distribution·transition·observation·reward model을 짧은 probabilistic program으로 학습하고 belief-based planning에 활용한다. decision time에는 partial observability를 다루지만, 학습에는 post-hoc ground-truth state를 사용한다. [원문](https://arxiv.org/html/2505.02216)
 
 - [ ] 2510 - One Life to Learn, Inferring Symbolic World Models for Stochastic Environments from Unguided Exploration
@@ -93,3 +94,4 @@
   - ground-truth hidden state 없이 observation–action–reward trajectory로 executable POMDP model을 학습한다. 후보 model이 추정한 belief와 distance-kernel likelihood로 설명력을 평가하고 LLM이 program을 반복 수정한다. [원문](https://arxiv.org/html/2605.13740)
 
 - [X] 2611 - **ABC** @@ Abstract Beliefs for Code World Models
+  - belief를 concrete state가 아닌 distribution으로 표현
