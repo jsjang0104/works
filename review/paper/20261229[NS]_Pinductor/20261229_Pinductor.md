@@ -55,4 +55,11 @@ Philipp Hennig, Bernhard Schölkopf
 
 ## Distance Kernal은 왜 등장하는가?
 
-- LLM이 코드로 작성한 observation model
+- LLM이 코드로 작성한 observation model은 대체로 deterministic함
+- 근데 실제 관측과 예측 관측이 조금이라도 다르면 가중치를 0으로 만들어 버림 (아래 예시에서 불합리함) 
+    - 100칸 중 100칸 일치 -> 가중치 1
+    - 100칸 중 90칸 일치 -> 가중치 0
+    - 100칸 중 0칸 일치 -> 가중치 0
+- 따라서 Pinductor에서는 얼마나 비슷한지에 따라 부분 점수를 부여함
+
+![alt text](<Screenshot 2026-12-29 at 2.41.37 PM.png>)
