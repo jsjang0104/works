@@ -4,34 +4,6 @@
 - **Submission Date**: Sep. 2026
 ---
 
-- 한 줄 요약: 
+- 한 줄 요약: AI가 과거에 학습한 개념을 재사용하여 점점 더 복잡한 개념을 학습할 수 있는지 평가하기 위한 벤치마크를 자동 생성하는 프레임워크
 
-## 1. Introduction
-
-## 2. Abstraction and Reasoning Continuum Framework 
-
-## 2.1 World Structure
-
-## 2.2 Growing a World with The Designer
-
-## 3. The Designer: Director and Creator
-
-### 3.1 The Director
-
-### 3.2 The Creator
-
-## 4. Experiments
-
-### 4.1 Growing Worlds
-
-#### 4.1.1 Controlling World Growth
-
-#### 4.1.2 Design Choices
-
-### 4.2 Learning Across Worlds
-
-#### 4.2.1 Experimental Setup and Baseline
-
-#### 4.2.2 Results and Analysis
-
-#### 6. Conclusion
+## 2. 연구 배경 
