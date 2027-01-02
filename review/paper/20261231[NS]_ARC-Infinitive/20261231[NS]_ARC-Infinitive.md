@@ -106,10 +106,32 @@ ${L = (W_0 , W_1 , ... , W_T)}$
 
 ## 5. World의 수학적 구성
 
-하나의 World는 다음과 같이 구성됨: ${W = (G, D_train, D_test)}$
+하나의 World는 다음과 같이 구성됨: ${W = (G, D_{train}, D_{test})}$
 
 - G: Operation library
 - D_train: 학습에 사용할 입출력 관찰 데이터
 - D_test: 학습한 개념을 평가하는 문제
 
 ### 5.1 Operation Library G
+
+${G = \{f_1, f_2, ... , f_K\}}$
+
+- 각 f_i는 환경에서 사용되는 하나의 연산 (예시: f_move, f_rotate 등). G는 사용할 수 있는 f들의 모음
+- 새로운 World에서는 이전 환경의 연산을 불러와서 사용할 수 있음 (예시: f_open(x) = f_rotate(x))
+- Learner에게는 이 G가 직접 주어지지는 않음
+
+### 5.2 Task Program z
+
+- 각 World에 존재하는 Operation들을 조합해서 하나의 문제, 즉 Task Program z를 만들 수 있음
+- 예를 들어 물체를 오른쪽으로 이동시키고, 그 다음 빨간색으로 변경하는 task program z는
+    - $(f_{red} \circ f_{right}) = z $
+    - $z(x) = f_{red} (f_{right}(x)) $
+    - 즉 먼저 물체를 오른쪽으로 이동시키고 그 다음 빨간색으로 변경하는 프로그램
+
+### 5.3 Training Set
+
+- Learner에게 여러 개의 입력과 출력 쌍 제공
+- 중요: 각각의 학습 데이터가 서로 다른 Task Program을 제공해도 됨
+- 입,출력만 보고 이 환경에서는 어떠한 연산들이 존재하는지 추론해야함
+
+### 5.4 Test Set
