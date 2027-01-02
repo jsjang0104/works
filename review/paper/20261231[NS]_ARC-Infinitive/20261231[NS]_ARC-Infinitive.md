@@ -53,3 +53,63 @@ AI가 과거에 학습한 개념을 재사용하여 점점 더 복잡한 개념�
     3. Procedural Generation
         - 알고리즘으로 다수의 문제 생성
         - 생성되는 문제들이 서로 독립적일 수 있음
+    4. Continual Learning
+        - 순차적인 학습과 망각 측정
+        - 이후 개념이 이전 개념으로 구성되도록 설계된다는 보장이 없음
+    5. Open-ended Environment Design
+        - 지속적인 환경 및 난이도 생성
+        - 새로운 환경의 개념적 연속성이 보장되지 않음
+
+## 4. ARC-Infinitive의 핵심 아이디어
+
+- 핵심 RQ: Task A에서 획득한 개념 덕분에 Task B의 새로운 개념을 더 잘 학습할 수 있는가?
+
+- 이 논문에서의 ARC = Abstraction and Reasoning Continuum
+
+- 이 논문의 Framework에서 사용하는 용어들의 의미  
+    1. World (${W}$): 특정 규칙들이 존재하는 하나의 환경
+    2. Worldline (${L}$): 여러 World가 순차적으로 연결된 전체 환경의 흐름
+    3. Age (${t}$): Worldline에서 해당 World가 위치한 단계
+    4. Seed World (${W_0}$): 최초의 환경
+    5. Operation: 환경에서 작동하는 개별 연산 또는 규칙
+    6. Operation Library: 환경의 연산들을 모아 놓은 조합
+    7. Task Program: 여러 연산을 조합해 하나의 입력을 출력으로 변환하는 프로그램
+    8. Designer: 다음 World를 생성하는 agent system
+    9. Learner: 생성된 환경을 학습하고 문제를 푸는 에이전트
+    10. Growth Intent: 다음 환경에서 어떤 개념을 발전시킬지 정한 계획
+
+### 4.1 World와 Worldline
+
+${L = (W_0 , W_1 , ... , W_T)}$
+
+- 각 t (age)의 world는 이전 world에 존재하던 개념을 기반으로 생성됨 (W_5 생성시 W_0 부터 W_4 정보 활용)
+
+- 중요한 특징: Designer는 Learner의 score/behavior를 관찰하지 **않음** -> 특정 Learner가 잘하는 문제를 피하거나 실력에 맞춰 난이도를 조절하는 방식이 아님
+
+### 4.2 Worldline은 어떻게 성장하는가
+
+- 예시
+    1. Age 1 - support
+        - 물체를 받치고 있는 선반이 있음
+        - 선반이 있음 -> 물체는 안떨어짐
+        - 선반이 없음 -> 물체가 떨어지다가 바닥이나 다른 물체를 만나면 멈춤
+        - Learner는 이를 관찰해서 지지와 낙하 개념 학습
+    2. Age 2 - Contact
+        - 물체를 특정 방향으로 밀면 이동
+        - 다른 물체와 닿으면 이동이 중단
+    3. Age 3 - Stack of Blocks
+        - 여러 물체가 쌓여있을 때, 아래쪽에 있는 블록을 옆으로 밀어 제거하면 그 위에 있는 물체들이 떨어질 수 있음
+        - 이 문제는 Age 1의 Support와 Age 2의 Contact 개념을 조합 
+        - 추가 되는 개념: 지지 관계의 연쇄 작용 -> 물체 A가 B를 지지하고, B가 C를 지지하고 있다면 A 제거시 B,C가 둘 다 함께 떨어짐
+
+- 이후 물체의 종류가 달라져도 이전 Age에서 학습한 추상적인 규칙 (예를 들면 push_until_contact())이 유지됨 -> Conceptual Bootstrapping
+
+## 5. World의 수학적 구성
+
+하나의 World는 다음과 같이 구성됨: ${W = (G, D_train, D_test)}$
+
+- G: Operation library
+- D_train: 학습에 사용할 입출력 관찰 데이터
+- D_test: 학습한 개념을 평가하는 문제
+
+### 5.1 Operation Library G
